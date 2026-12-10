@@ -35,20 +35,27 @@ Implementados em [`coletor/validacao.py`](../coletor/validacao.py). O valor `INC
 
 | Estado | Quando |
 | --- | --- |
-| `REQUER_REVISAO` | Algum campo incerto, datas inconsistentes (fim antes do início ou da publicação), página ou PDF que não pôde ser lido ou interpretado |
+| `REQUER_REVISAO` | Título, instituição, número, início ou fim das inscrições incerto, datas inconsistentes (fim antes do início ou da publicação), prazo da página anterior ao do PDF, página ou PDF que não pôde ser lido ou interpretado |
 | `INCOMPLETO` | Falta campo obrigatório ou essencial (título ou fim das inscrições) |
-| `PENDENTE` | Nenhum problema detectado; aguarda revisão humana |
+| `PENDENTE` | Nenhum problema nos dados essenciais; ainda não conferido por uma pessoa |
 | `VALIDADO` | Atribuído somente por uma pessoa, nunca pelo coletor |
 
 `REQUER_REVISAO` prevalece sobre `INCOMPLETO`. Campos opcionais ausentes não geram pendência. Cada motivo fica registrado em `pendencias`.
 
+**Revisto em 10/12/2026.** Dois casos continuam nas `pendencias`, mas deixaram de levar a `REQUER_REVISAO`, porque não atrapalham o uso do edital:
+
+- descrição, data de publicação ou valor global incerto (o campo aparece como "Não confirmado" na interface);
+- prazo da página **posterior** ao do PDF, que é uma prorrogação normal.
+
+As tabelas de resultados abaixo são da regra anterior.
+
 ## Regras de extração e normalização
 
 - **Rótulo junto do valor.** As expressões regulares exigem o rótulo e o valor lado a lado. "até a data limite para submissão da proposta" aparece em todos os editais nos critérios de elegibilidade, mas só a linha do cronograma, seguida de uma data, é aceita como prazo. Sem o rótulo, o campo fica ausente em vez de ser deduzido.
-- **Página × PDF.** A página da chamada é atualizada com as retificações, e o PDF é a versão original. Por isso o valor da página é mantido. Se os dois divergirem, o campo fica `incerto` e a observação registra as duas versões.
+- **Página × PDF.** A página da chamada é atualizada com as retificações, e o PDF é a versão original. Por isso o valor da página é mantido. Se os dois divergirem, o campo continua `encontrado`, a observação registra as duas versões e, no prazo, o edital recebe uma pendência (regra revista em dezembro de 2026; antes o campo ficava `incerto`).
 - **Datas diferentes para o mesmo rótulo.** Se a página repete a linha "Inscrições" com outra data (uma prorrogação na errata, por exemplo) ou o PDF traz datas diferentes no cronograma, o campo fica `incerto` com todas as datas na observação. Um campo incerto na página não é confirmado pelo PDF, mesmo que o PDF repita uma das datas.
 - **Vários valores para o mesmo rótulo.** Se o PDF cita valores globais diferentes (um por linha de financiamento, por exemplo), o campo fica `incerto` e **sem valor**: nenhum deles é o total e a soma seria uma inferência.
-- **Datas:** `DD/MM/AAAA`, com validação do calendário (31/02 é rejeitado). Datas por extenso ("Março de 2027", "10 dias após o resultado") não são convertidas.
+- **Datas:** `DD/MM/AAAA`, com validação do calendário (31/02 é rejeitado). Datas por extenso ("Março de 2027", "10 dias após o resultado") não são convertidas aqui; o prazo dos editais da CAPES, escrito por extenso, tem regras próprias em [`PRAZO_PENDENCIAS_SPRINT_8.md`](PRAZO_PENDENCIAS_SPRINT_8.md#prazos-da-capes).
 - **Valores:** somente o formato brasileiro com centavos (`3.000.000,00`), convertido em `Decimal`.
 - **Textos:** espaços e quebras repetidos são reduzidos, os parágrafos da descrição são preservados e caracteres invisíveis são removidos. Também são desfeitas as ligaduras (`ﬁ` → `fi`) e os glifos trocados de PDFs gerados com a fonte Calibri: `Ɵ` → `ti` e `ơ` → `tí` ("Cienơfico" → "Científico"). Esses caracteres não existem em português, então a troca não altera texto legítimo.
 - **URLs:** absolutas e sem fragmento. Só links para arquivos (`.pdf`, `.docx`, `.xls` etc.) entram em `documentos`; links seguidos para o mesmo arquivo, como "Anexo III - Lista de" + "Territórios Priorizados", têm o título unido; um texto repetido ("Chamada" + "Chamada") não é acrescentado.
@@ -79,9 +86,9 @@ Na chamada 32/2026 (CNPq/ANR), o valor global ficou ausente. O PDF informa só a
 
 - **Retificações não são lidas.** Só o PDF principal é interpretado. Divergências como a da chamada 31 são detectadas, mas a pessoa que revisa precisa abrir a retificação para resolvê-las.
 - **A instituição vem do cadastro da fonte.** Parceiros citados no título (CNPq/MIR, CNPq/Petrobras) não são separados.
-- **Categoria e situação não são extraídas.** O banco tem esses campos, mas o texto não traz uma indicação direta e confiável de nenhum dos dois. A situação "aberta" é só implícita na listagem.
+- **Categoria e situação não são extraídas pelo coletor** (desde a Sprint 10, a categoria é classificada na importação: [`CLASSIFICACAO_SPRINT_10.md`](CLASSIFICACAO_SPRINT_10.md)). O banco tem esses campos, mas o texto não traz uma indicação direta e confiável de nenhum dos dois. A situação "aberta" é só implícita na listagem.
 - **Datas por extenso e prazos relativos** ("Março de 2027", "10 dias corridos após o resultado") ficam fora. Hoje eles só aparecem em etapas posteriores ao prazo de inscrição.
-- **O valor global não existe no banco.** Ele está no formato comum, mas `editais` ainda não tem coluna para ele.
+- **O valor global não existe no banco.** Ele está no formato comum, mas `editais` ainda não tem coluna para ele. (A coluna `valor_global` foi criada na Sprint 5.)
 - **As regras do PDF seguem o modelo de edital do CNPq.** Outras fontes tendem a usar rótulos diferentes. As funções de [`coletor/extracao.py`](../coletor/extracao.py) são genéricas, mas os padrões precisarão ser ampliados para cada nova fonte.
 - **A descrição depende da ordem da página.** Se a apresentação vier depois da lista de documentos, a descrição fica ausente.
 - **Anexos `.docx` e `.xls` não são lidos.**

@@ -17,7 +17,7 @@ Na primeira versão, o sistema deverá cadastrar fontes oficiais, localizar publ
 
 ### Fora do MVP
 
-- Oportunidades de emprego, eventos sem chamada de pesquisa, concursos e editais de compras públicas.
+- Oportunidades de emprego, eventos sem chamada de pesquisa, concursos e editais de compras públicas. (Em 10/12/2026, os concursos militares passaram a fazer parte do escopo; ver [`NOVAS_FONTES_SPRINT_11.md`](NOVAS_FONTES_SPRINT_11.md).)
 - Recomendação personalizada, contas de usuário e notificações.
 - Extração automática com IA como fonte de verdade, OCR obrigatório ou publicação automática de dados ambíguos.
 - Cobertura exaustiva de instituições ou garantia de elegibilidade; a fonte oficial permanece determinante.

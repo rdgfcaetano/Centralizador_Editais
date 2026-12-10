@@ -1,0 +1,1456 @@
+{
+  "fonte": "fapesp",
+  "execucao": "20261210T191537",
+  "url_fonte": "https://fapesp.br/chamadas/",
+  "cadastro": {
+    "nome": "Chamadas de propostas FAPESP",
+    "url": "https://fapesp.br/chamadas/",
+    "instituicao": "Fundação de Amparo à Pesquisa do Estado de São Paulo",
+    "sigla": "FAPESP",
+    "site_url": "https://fapesp.br/"
+  },
+  "opcoes": {
+    "detalhes": true,
+    "ler_pdf": true
+  },
+  "situacao": "sucesso",
+  "iniciada_em": "2026-12-10T19:16:16-03:00",
+  "concluida_em": "2026-12-10T19:16:52-03:00",
+  "total": 19,
+  "processados": 19,
+  "itens_com_falha": [],
+  "resumo": {
+    "campos": {
+      "titulo": {
+        "encontrado": 19,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "instituicao": {
+        "encontrado": 19,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "numero": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 19
+      },
+      "descricao": {
+        "encontrado": 19,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_publicacao": {
+        "encontrado": 18,
+        "incerto": 0,
+        "ausente": 1
+      },
+      "data_inicio_inscricoes": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 19
+      },
+      "data_fim_inscricoes": {
+        "encontrado": 13,
+        "incerto": 1,
+        "ausente": 5
+      },
+      "valor_global": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 19
+      }
+    },
+    "estados_validacao": {
+      "PENDENTE": 13,
+      "REQUER_REVISAO": 1,
+      "INCOMPLETO": 5
+    }
+  },
+  "editais": [
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18417",
+      "titulo": {
+        "valor": "Chamada de Propostas Bolsa Estágio de Pesquisa no Exterior (BEPE) Mestrado",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Considerando as alterações nas normas da Bolsa Estágio de Pesquisa no Exterior (BEPE), vigentes a partir de 1º de setembro de 2026, segundo as quais as solicitações de BEPE de Mestrado deixaram de ser recebidas em fluxo contínuo, a FAPESP lança a presente Chamada de Propostas, destinada a bolsistas de Mestrado da FAPESP cuja Bolsa no País tenha sido aprovada até 31 de agosto de 2026.\nÁreas: todas. Modalidade: BEPE",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026",
+        "trecho": "Considerando as alterações nas normas da Bolsa Estágio de Pesquisa no Exterior (BEPE), vigentes a partir de 1º de setembro de 2026, segundo as quais as solicitações de BEPE de Mestrado deixaram de ser recebidas em fluxo contínuo, a FAPESP lança a presente Chamada de Propostas, destinada a bolsistas de Mestrado da FAPESP cuja Bolsa no País tenha sido aprovada até 31 de agosto de 2026.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-25",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026",
+        "trecho": "Publicada em 25/09/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-11",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite para submissão de proposta: 11/12/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/formularios/doc/modeloprocuracao.doc",
+          "titulo": "fapesp.br/formularios/doc/modeloprocuracao.doc",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://fapesp-my.sharepoint.com/personal/marcio_fapesp_br/Documents/Fom_Recurso_Administrativo.docx",
+          "titulo": "formulário específico",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18416",
+      "titulo": {
+        "valor": "Chamada de Propostas Bolsa Estágio de Pesquisa no Exterior (BEPE) Iniciação Científica",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Considerando as alterações nas normas da Bolsa Estágio de Pesquisa no Exterior (BEPE), vigentes a partir de 1º de setembro de 2026, segundo as quais as solicitações de BEPE de Iniciação Científica da FAPESP deixaram de ser recebidas em fluxo contínuo, a FAPESP lança a presente Chamada de Propostas, destinada a bolsistas de Iniciação Científica da FAPESP cuja Bolsa no País tenha sido aprovada até 31 de agosto de 2026.\nÁreas: todas. Modalidade: BEPE",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18416/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-iniciacao-cientifica-2026",
+        "trecho": "Considerando as alterações nas normas da Bolsa Estágio de Pesquisa no Exterior (BEPE), vigentes a partir de 1º de setembro de 2026, segundo as quais as solicitações de BEPE de Iniciação Científica da FAPESP deixaram de ser recebidas em fluxo contínuo, a FAPESP lança a presente Chamada de Propostas, destinada a bolsistas de Iniciação Científica da FAPESP cuja Bolsa no País tenha sido aprovada até 31 de agosto de 2026.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-25",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18416/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-iniciacao-cientifica-2026",
+        "trecho": "Publicada em 25/09/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-11",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite para submissão de proposta: 11/12/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/formularios/doc/modeloprocuracao.doc",
+          "titulo": "fapesp.br/formularios/doc/modeloprocuracao.doc",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://fapesp-my.sharepoint.com/personal/marcio_fapesp_br/Documents/Fom_Recurso_Administrativo.docx",
+          "titulo": "formulário específico",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18498",
+      "titulo": {
+        "valor": "Edital Comunicar Ciência – 2026",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Este é o segundo edital do Comunicar Ciência, uma iniciativa da Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)1 em parceria com o Canal Futura da Fundação Roberto Marinho (FRM)2, com o objetivo de estimular e qualificar estudantes de graduação para atuar na difusão da informação científica e tecnológica, fomentar seu engajamento nas atividades de pesquisa em sua própria universidade e ampliar o acervo de conteúdos sobre ciência e tecnologia veiculados nas multitelas do Canal Futura e nas plataformas da FAPESP.\nÁrea: divulgação científica. Modalidade: Bolsa de Jornalismo Científico nível 1 (JC-I)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/comunicarciencia",
+        "trecho": "Este é o segundo edital do Comunicar Ciência, uma iniciativa da Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)1 em parceria com o Canal Futura da Fundação Roberto Marinho (FRM)2, com o objetivo de estimular e qualificar estudantes de graduação para atuar na difusão da informação científica e tecnológica, fomentar seu engajamento nas atividades de pesquisa em sua própria universidade e ampliar o acervo de conteúdos sobre ciência e tecnologia veiculados nas multitelas do Canal Futura e nas plataformas da FAPESP.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-05",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/comunicarciencia",
+        "trecho": "Publicada em 05/11/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-06",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo para submissão de propostas: 06/01/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18434",
+      "titulo": {
+        "valor": "PIPE Jornada Tecnológica Tecnologias Educacionais – Fase 1",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.\nÁrea: inovação. Modalidade: PIPE - Fase 1",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+        "trecho": "A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-05",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+        "trecho": "Publicada em 05/10/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-13",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo para apresentação da proposta completa para propostas enquadradas: 13/01/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/files/upload/18434/anexo1.docx",
+          "titulo": "Anexo 1 - Tecnologias Educacionais, Gestão de Dados e Ciclos de Aprendizagem",
+          "tipo": "ANEXO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://fapesp.br/files/upload/18434/anexo2.docx",
+          "titulo": "Anexo 2 - Modelo: Projeto de Pesquisa para inovação",
+          "tipo": "ANEXO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://fapesp.br/files/upload/18434/anexo3.docx",
+          "titulo": "Anexo 3 - Termo de Compromisso de Ética e Conduta contra Corrupção e Mau Uso de Recursos",
+          "tipo": "ANEXO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18515",
+      "titulo": {
+        "valor": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 2ª Rodada (2026) – Fase 1",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.\nÁrea: inovação. Modalidade: PIPE - Fase 1",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+        "trecho": "A presente Chamada visa a apoiar, com a concessão de recursos não reembolsáveis, a execução de pesquisa científica e tecnológica inovativa, de qualquer grau de maturidade, em pequenas empresas do estado de São Paulo.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-12",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+        "trecho": "Publicada em 12/11/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-26",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data limite para submissão da pré-proposta: 26/01/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/files/upload/18515/anexo-1projeto-de-pesquisa-jornada.docx",
+          "titulo": "Anexo 1 – Modelo de Projeto de Pesquisa",
+          "tipo": "ANEXO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://fapesp.br/files/upload/18515/anexo-2-termo-de-compromisso-de-etica-e-conduta.docx",
+          "titulo": "Anexo 2 – Termo de Compromisso de Ética e Conduta Contra Corrupção e Mau Uso de Recursos",
+          "tipo": "ANEXO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18256",
+      "titulo": {
+        "valor": "Chamada Conjunta de Propostas FAPESP / CONFAP / RAMP (Raw Materials Partnership for the Green and Digital Transition)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Raw Materials Partnership – RAMP é uma parceria europeia cofinanciada, desenvolvida no âmbito do Programa Horizonte Europa que reúne uma rede de instituições parceiras em diferentes países.\nÁrea: consultar a chamada. Modalidade: Auxílio à Pesquisa - Regular",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+        "trecho": "A Raw Materials Partnership – RAMP é uma parceria europeia cofinanciada, desenvolvida no âmbito do Programa Horizonte Europa que reúne uma rede de instituições parceiras em diferentes países.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-06-30",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18256/chamada-conjunta-de-propostas-fapespconfapramp",
+        "trecho": "Publicada em 30/06/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-15",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo para submissão de propostas completas: 15/02/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://media.ramprawmaterials.eu/uploads/assets/Call_Text_2026_V1_7_6d346c5478.pdf",
+          "titulo": "https://media.ramprawmaterials.eu/uploads/assets/Call_Text_2026_V1_7_6d346c5478.pdf",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://ramprawmaterials.eu/uploads/assets/call_2026_pre_proposal_template_technical_description_37b4bb13e2.docx",
+          "titulo": "Pre-proposal Technical Description Template",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18444",
+      "titulo": {
+        "valor": "Chamada Pesquisa e Desenvolvimento de Plataformas Digitais Baseadas em Software Livre e Protocolos Abertos",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Colaboração entre a Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP), o Ministério da Ciência, Tecnologia e Inovação (MCTI), o Ministério das Comunicações (MCom) e o Comitê Gestor da Internet no Brasil (CGI.br)\nÁrea: computação. Modalidade: Auxílio à Pesquisa - Regular e Auxílio à Pesquisa - Temático",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+        "trecho": "Colaboração entre a Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP), o Ministério da Ciência, Tecnologia e Inovação (MCTI), o Ministério das Comunicações (MCom) e o Comitê Gestor da Internet no Brasil (CGI.br)",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-22",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo para submissão de propostas completas: 22/02/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/files/upload/1485/formulario-solicitacao-de-reconsideracao-sage.docx",
+          "titulo": "Formulário de Solicitação de Reconsideração",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18456",
+      "titulo": {
+        "valor": "Chamada de Programa BIOTA-FAPESP – Biota Síntese e Transformação",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O Programa BIOTA-FAPESP (biota.org.br) tem como missão principal expandir o conhecimento sobre a biodiversidade, estabelecendo as bases para sua conservação, restauração e uso sustentável.\nÁrea: interdisciplinaridade entre Ciências Naturais e Sociais. Modalidade: Auxílio à Pesquisa - Regular",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+        "trecho": "O Programa BIOTA-FAPESP (biota.org.br) tem como missão principal expandir o conhecimento sobre a biodiversidade, estabelecendo as bases para sua conservação, restauração e uso sustentável.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+        "trecho": "Publicada em 20/10/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-22",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite para submissão da proposta completa: 22/02/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.biota.org.br/wp-content/uploads/2022/10/biota_2022_v5_compressed.pdf",
+          "titulo": "biota.org.br/wp-content/uploads/2022/10/biota_2022_v5_compressed.pdf",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18407",
+      "titulo": {
+        "valor": "SPRINT 2026",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O SPRINT tem por missão ajudar os pesquisadores do estado de São Paulo na sua jornada de internacionalização. Esta trajetória pode ser facilitada pelas possibilidades que a Chamada propõe, que vão desde a mobilidade internacional inicial até a obtenção de um financiamento (seed funding) para a formação de redes de pesquisa. Sendo assim, nesta jornada, a proposta SPRINT inicial tem vigência de 12 meses, que pode ser prorrogada por até mais 24 meses, com aditivos de orçamento, em função dos resultados obtidos e da evolução da colaboração. Como resultado, espera-se que a maior flexibilidade de colaboração promova o avanço qualitativo nos projetos de pesquisa em andamento e também que os pesquisadores parceiros trabalhem cooperativamente visando à elaboração de projetos de pesquisa conjuntos de médio e longo prazo.\nÁreas: todas. Modalidade: mobilidade de pesquisadores",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/sprint/chamada2026",
+        "trecho": "O SPRINT tem por missão ajudar os pesquisadores do estado de São Paulo na sua jornada de internacionalização. Esta trajetória pode ser facilitada pelas possibilidades que a Chamada propõe, que vão desde a mobilidade internacional inicial até a obtenção de um financiamento (seed funding) para a formação de redes de pesquisa. Sendo assim, nesta jornada, a proposta SPRINT inicial tem vigência de 12 meses, que pode ser prorrogada por até mais 24 meses, com aditivos de orçamento, em função dos resultados obtidos e da evolução da colaboração. Como resultado, espera-se que a maior flexibilidade de colaboração promova o avanço qualitativo nos projetos de pesquisa em andamento e também que os pesquisadores parceiros trabalhem cooperativamente visando à elaboração de projetos de pesquisa conjuntos de médio e longo prazo.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-21",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/sprint/chamada2026",
+        "trecho": "Publicada em 21/09/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-22",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite para submissão de propostas: 22/02/2027 (Edição 2)",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18238",
+      "titulo": {
+        "valor": "Edital do Programa FICA-SP (Fixação e Incentivo à Carreira Acadêmica em São Paulo)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A FAPESP, em parceria com o CNPq e a CAPES, torna pública a Chamada FICA-SP, que financiará até 100 projetos em todas as áreas do conhecimento, com o objetivo de atrair e fixar pesquisadores qualificados em universidades e institutos de pesquisa no estado de São Paulo. A iniciativa integra o âmbito do Programa PROFIX do CNPq, de caráter nacional, no qual outras Fundações Estaduais de Amparo à Pesquisa também poderão lançar chamadas próprias. Caso a proposta do mesmo proponente seja submetida a chamadas correlatas de outras unidades da federação, a concessão obtida primeiro implicará no encerramento da análise da proposta submetida nesta Chamada.\nÁreas: todas. Modalidade: Auxílio à Pesquisa Projeto Geração",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18238/chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-programa-fica-sp-fixacao-e-incentivo-a-carreira-academica-em-sao-paulo",
+        "trecho": "A FAPESP, em parceria com o CNPq e a CAPES, torna pública a Chamada FICA-SP, que financiará até 100 projetos em todas as áreas do conhecimento, com o objetivo de atrair e fixar pesquisadores qualificados em universidades e institutos de pesquisa no estado de São Paulo. A iniciativa integra o âmbito do Programa PROFIX do CNPq, de caráter nacional, no qual outras Fundações Estaduais de Amparo à Pesquisa também poderão lançar chamadas próprias. Caso a proposta do mesmo proponente seja submetida a chamadas correlatas de outras unidades da federação, a concessão obtida primeiro implicará no encerramento da análise da proposta submetida nesta Chamada.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-06-22",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18238/chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-programa-fica-sp-fixacao-e-incentivo-a-carreira-academica-em-sao-paulo",
+        "trecho": "Publicada em 22/06/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-26",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Datas-limite para submissão de proposta: 26/02/2027 (Ciclo 2)",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/publicacoes/2026/temasestrategicos.pdf",
+          "titulo": "alinhados aos eixos estratégicos de ciência, tecnologia e inovação para o período de 2026–2028 da FAPESP",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18455",
+      "titulo": {
+        "valor": "Chamada de Propostas FAPESP e Instituto Pasteur de Montevideo 2026",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Jovens Pesquisadores altamente qualificados, com pelo menos dois anos de experiência bem-sucedida em pós-doutorado, são convidados a apresentar propostas de pesquisa vinculadas a universidades ou institutos de pesquisa no estado de São Paulo, Brasil, em forte colaboração com pesquisadores do Instituto Pasteur de Montevideo, Uruguai.\nÁrea: Biomedicina. Modalidade: Auxílio à Pesquisa Jovem Pesquisador",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18455/chamada-de-propostas-fapesp-e-instituto-pasteur-de-montevideo-2026",
+        "trecho": "Jovens Pesquisadores altamente qualificados, com pelo menos dois anos de experiência bem-sucedida em pós-doutorado, são convidados a apresentar propostas de pesquisa vinculadas a universidades ou institutos de pesquisa no estado de São Paulo, Brasil, em forte colaboração com pesquisadores do Instituto Pasteur de Montevideo, Uruguai.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18455/chamada-de-propostas-fapesp-e-instituto-pasteur-de-montevideo-2026",
+        "trecho": "Publicada em 20/10/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-03-04",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite para submissão de proposta: 04/03/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/files/upload/18455/formulario-recurso-administrativo-ipmon.docx",
+          "titulo": "formulário específico",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18378",
+      "titulo": {
+        "valor": "Chamada de Propostas para o Programa \"Generic Call for Proposals 2027\"",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "ATENÇÃO: Os pesquisadores do estado de São Paulo deverão submeter o pré-cadastro à FAPESP por meio do SAGe até 13 14 de outubro de 2026, às 23h59. Os pesquisadores que não cumprirem essa etapa do edital até a data indicada não terão suas propostas consideradas para análise completa. Não serão admitidas exceções e nem submissões fora do prazo.\nÁrea: Consulte a chamada. Modalidade: Auxílio à Pesquisa – Regular e Auxílio à Pesquisa – Temático",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18378/fapesp-anr-agence-nationale-de-la-recherche-chamada-de-propostas-para-o-programa-generic-call-for-proposals-2027",
+        "trecho": "ATENÇÃO: Os pesquisadores do estado de São Paulo deverão submeter o pré-cadastro à FAPESP por meio do SAGe até 13 14 de outubro de 2026, às 23h59. Os pesquisadores que não cumprirem essa etapa do edital até a data indicada não terão suas propostas consideradas para análise completa. Não serão admitidas exceções e nem submissões fora do prazo.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-08",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18378/fapesp-anr-agence-nationale-de-la-recherche-chamada-de-propostas-para-o-programa-generic-call-for-proposals-2027",
+        "trecho": "Publicada em 08/09/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite para submissão da proposta completa: fim de março de 2027",
+        "observacao": "a fonte não informa o dia: \"fim de março de 2027\""
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo incerto: data_fim_inscricoes (a fonte não informa o dia: \"fim de março de 2027\")"
+      ],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18531",
+      "titulo": {
+        "valor": "Chamada de Propostas FAPESP - CERN 2026",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Organização Europeia para a Pesquisa Nuclear (CERN) é um dos principais centros mundiais de pesquisa em física fundamental e de desenvolvimento de tecnologias avançadas associadas à ciência. Fundado em 1954 e sediado na região de Genebra, o CERN reúne uma ampla comunidade científica internacional dedicada à investigação da estrutura fundamental da matéria, das partículas elementares e das interações que governam o Universo. Suas instalações incluem o Large Hadron Collider (LHC), o maior e mais poderoso acelerador de partículas em operação no mundo, além de um amplo complexo de aceleradores, detectores, laboratórios e infraestruturas computacionais.\nÁreas: Física, instrumentação científica, ciência de dados, computação. Modalidade: Auxílio à Pesquisa - Temático e Auxílio à Pesquisa Jovem Pesquisador - Fase 1",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+        "trecho": "A Organização Europeia para a Pesquisa Nuclear (CERN) é um dos principais centros mundiais de pesquisa em física fundamental e de desenvolvimento de tecnologias avançadas associadas à ciência. Fundado em 1954 e sediado na região de Genebra, o CERN reúne uma ampla comunidade científica internacional dedicada à investigação da estrutura fundamental da matéria, das partículas elementares e das interações que governam o Universo. Suas instalações incluem o Large Hadron Collider (LHC), o maior e mais poderoso acelerador de partículas em operação no mundo, além de um amplo complexo de aceleradores, detectores, laboratórios e infraestruturas computacionais.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-23",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+        "trecho": "Publicada em 23/11/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-03-30",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Data-limite de submissão: 30/03/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/18365",
+      "titulo": {
+        "valor": "UNESCO-TWAS/FAPESP para Bolsas de Pós-Doutorado a Pesquisadores de Países em Desenvolvimento",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Com o objetivo de promover a cooperação científica e tecnológica entre países em desenvolvimento, a Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP) e a Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO) — por meio de seu programa, The World Academy of Sciences (TWAS) oferecerão até 20 Bolsas de Pós-Doutorado a pesquisadores de países em desenvolvimento, em todas as áreas das ciências naturais, aplicadas e sociais.\nÁrea: todas. Modalidade: Bolsa de Pós-doutorado",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
+        "trecho": "Com o objetivo de promover a cooperação científica e tecnológica entre países em desenvolvimento, a Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP) e a Organização das Nações Unidas para a Educação, a Ciência e a Cultura (UNESCO) — por meio de seu programa, The World Academy of Sciences (TWAS) oferecerão até 20 Bolsas de Pós-Doutorado a pesquisadores de países em desenvolvimento, em todas as áreas das ciências naturais, aplicadas e sociais.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-02",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
+        "trecho": "Publicada em 02/09/2026",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-04-01",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo de submissão da proposta completa: 01/04/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://fapesp.br/files/upload/18365/twassupervisores2026a.xlsx",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "http://www.fapesp.br/11999",
+      "titulo": {
+        "valor": "FAPESP-BBSRC Pump-Priming Award (FAPPA)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A FAPESP e o UK Research and Innovation (do qual faz parte o BBSRC) assinaram, em setembro de 2009, um Memorando de Entendimento visando estimular a colaboração científica entre pesquisadores do Reino Unido e do estado de São Paulo. No contexto deste acordo o UKRI e a FAPESP lançam agora a Chamada conjunta FAPESP-BBSRC Pump-Priming Award (FAPPA).\nÁreas: Temas científicos das ciências biológicas e biotecnologia, mas propostas nos temas segurança alimentar, bioenergia ou biotecnologia industrial terão prioridade. Modalidade: Auxílio à Pesquisa Regular",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/11999/instrucoes-para-submissao-em-fluxo-continuo-fapesp-bbsrc-pump-priming-award-fappa",
+        "trecho": "A FAPESP e o UK Research and Innovation (do qual faz parte o BBSRC) assinaram, em setembro de 2009, um Memorando de Entendimento visando estimular a colaboração científica entre pesquisadores do Reino Unido e do estado de São Paulo. No contexto deste acordo o UKRI e a FAPESP lançam agora a Chamada conjunta FAPESP-BBSRC Pump-Priming Award (FAPPA).",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2018-09-04",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/11999/instrucoes-para-submissao-em-fluxo-continuo-fapesp-bbsrc-pump-priming-award-fappa",
+        "trecho": "Publicada em 04/09/2018",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Submissão de propostas: fluxo contínuo",
+        "observacao": "submissão em fluxo contínuo, sem data-limite"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ],
+      "ressalvas": [
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ]
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/17293",
+      "titulo": {
+        "valor": "Chamada FAPESP - National Science Foundation, Diretoria de Geociências",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Sob o acordo de cooperação entre a FAPESP e a Diretoria de Geociências da National Science Foundation (NSF), pesquisadores do estado de São Paulo e pesquisadores dos Estado Unidos podem submeter projetos de pesquisa colaborativos.\nÁrea: Geociências. Modalidade: Auxílio à Pesquisa - Regular e Temático",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/17293/submissoes-fapespnsf-national-science-foundation-estados-unidos",
+        "trecho": "Sob o acordo de cooperação entre a FAPESP e a Diretoria de Geociências da National Science Foundation (NSF), pesquisadores do estado de São Paulo e pesquisadores dos Estado Unidos podem submeter projetos de pesquisa colaborativos.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2024-12-10",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/17293/submissoes-fapespnsf-national-science-foundation-estados-unidos",
+        "trecho": "Publicada em 10/12/2024",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Submissão de propostas: fluxo contínuo",
+        "observacao": "submissão em fluxo contínuo, sem data-limite"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.nsf.gov/od/oise/IntlCollaborations/docs/NSF-GEO_FAPESP_EOI_Form.pdf",
+          "titulo": "LINK",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://fapesp.br/files/upload/17293/fapespnsf-budget.xlsx",
+          "titulo": "planilha de orçamento",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ],
+      "ressalvas": [
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ]
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/16466",
+      "titulo": {
+        "valor": "Chamada FAPESP/Confap/Horizon Europe",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O Horizon Europe é uma iniciativa de pesquisa científica da União Europeia com duração de 7 anos, sucessora do Programa Horizon 2020. É o nono programa-quadro europeu de Pesquisa e Inovação (2021-2027). A expectativa é que este programa ajude a fortalecer a base de conhecimento europeia por meio de pesquisas de fronteira, estimular inovações e apoiar o desenvolvimento e a demonstração de soluções inovadoras.\nÁreas: todas as áreas do conhecimento. Modalidade: Auxílios à Pesquisa Regular, Temático e Jovem Pesquisador",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/16466/chamada-conjunta-de-propostas-fapespconfaphorizon-europe",
+        "trecho": "O Horizon Europe é uma iniciativa de pesquisa científica da União Europeia com duração de 7 anos, sucessora do Programa Horizon 2020. É o nono programa-quadro europeu de Pesquisa e Inovação (2021-2027). A expectativa é que este programa ajude a fortalecer a base de conhecimento europeia por meio de pesquisas de fronteira, estimular inovações e apoiar o desenvolvimento e a demonstração de soluções inovadoras.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2023-12-06",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/16466/chamada-conjunta-de-propostas-fapespconfaphorizon-europe",
+        "trecho": "Publicada em 06/12/2023",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Submissão de propostas: fluxo contínuo",
+        "observacao": "submissão em fluxo contínuo, sem data-limite"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ],
+      "ressalvas": [
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ]
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "https://fapesp.br/acordos-dfg",
+      "titulo": {
+        "valor": "DFG",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A cooperação entre a FAPESP e a Deutsche Forschungsgemeinschaft (DFG) apoia a realização de projetos conjuntos conduzidos por cientistas, estudantes ou grupos de pesquisa do estado de São Paulo e da Alemanha; atividades de intercâmbio que ajudem a preparar bases para a elaboração de projetos de pesquisa cooperativos; e a mobilidade de jovens cientistas.\nÁreas: Todas as áreas do conhecimento. Modalidades: Auxílio à Pesquisa Regular e Projeto Temático",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/acordos-dfg",
+        "trecho": "A cooperação entre a FAPESP e a Deutsche Forschungsgemeinschaft (DFG) apoia a realização de projetos conjuntos conduzidos por cientistas, estudantes ou grupos de pesquisa do estado de São Paulo e da Alemanha; atividades de intercâmbio que ajudem a preparar bases para a elaboração de projetos de pesquisa cooperativos; e a mobilidade de jovens cientistas.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2007-01-09",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/acordos-dfg",
+        "trecho": "Publicada em 09/01/2007",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo: fluxo contínuo",
+        "observacao": "submissão em fluxo contínuo, sem data-limite"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ],
+      "ressalvas": [
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ]
+    },
+    {
+      "fonte": "fapesp",
+      "url_origem": "http://www.fapesp.br/10273",
+      "titulo": {
+        "valor": "UK Research and Innovation (UKRI)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação de Amparo à Pesquisa do Estado de São Paulo (FAPESP)",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Resumo: O acordo de cooperação entre a FAPESP e os Conselhos de Pesquisa (Research Councils) do Reino Unido (UKRI, na sigla em inglês) tem como objetivo apoiar o desenvolvimento de projetos conjuntos de pesquisa propostos por pesquisadores vinculados a instituições de pesquisa do Reino Unido e do estado de São Paulo.\nÁreas: conforme Conselhos de Pesquisa do Reino Unido. Modalidades: Auxílio à Pesquisa Regular, Jovem Pesquisador ou Projeto Temático",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/10273/submissoes-em-fluxo-continuo-fapesp-e-ukri",
+        "trecho": "Resumo: O acordo de cooperação entre a FAPESP e os Conselhos de Pesquisa (Research Councils) do Reino Unido (UKRI, na sigla em inglês) tem como objetivo apoiar o desenvolvimento de projetos conjuntos de pesquisa propostos por pesquisadores vinculados a instituições de pesquisa do Reino Unido e do estado de São Paulo.",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2016-05-19",
+        "situacao": "encontrado",
+        "origem": "https://fapesp.br/10273/submissoes-em-fluxo-continuo-fapesp-e-ukri",
+        "trecho": "Publicada em 19/05/2016",
+        "observacao": "data da página no portal"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": "https://fapesp.br/chamadas/",
+        "trecho": "Prazo: fluxo contínuo",
+        "observacao": "submissão em fluxo contínuo, sem data-limite"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ],
+      "ressalvas": [
+        "a fonte informa submissão em fluxo contínuo, sem data-limite"
+      ]
+    }
+  ],
+  "erros": [],
+  "avisos": []
+}

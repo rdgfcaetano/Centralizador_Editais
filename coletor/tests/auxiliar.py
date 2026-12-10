@@ -1,6 +1,24 @@
-"""PDFs gerados em memória para os testes, sem arquivos binários no repositório."""
+"""PDFs gerados em memória e cliente HTTP falso para os testes, sem rede nem arquivos binários."""
 
 import pymupdf
+
+from rede import ErroColeta
+
+
+class ClienteFalso:
+    """Responde com conteúdo fixo por URL; URLs ausentes simulam falha de acesso."""
+
+    def __init__(self, paginas):
+        self.paginas = paginas
+        self.acessos = []
+
+    def obter_html(self, url):
+        self.acessos.append(url)
+        if url not in self.paginas:
+            raise ErroColeta(f"HTTP 503 ao acessar {url}")
+        return self.paginas[url]
+
+    obter_pdf = obter_html
 
 
 def gerar_pdf(paginas: list[str]) -> bytes:

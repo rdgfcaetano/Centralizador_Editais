@@ -1,0 +1,49 @@
+.envoltorio {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--esp-1);
+}
+
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-1);
+  padding: 2px var(--esp-3) 2px var(--esp-2);
+  border-radius: var(--raio-pilula);
+  font-size: var(--texto-xs);
+  font-weight: var(--peso-forte);
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.confirmado {
+  color: var(--cor-confirmado);
+  background: var(--cor-confirmado-fundo);
+  border: 2px solid var(--cor-confirmado);
+}
+
+/* Caso comum, sem problema detectado: sem contorno, para não disputar atenção com os outros */
+.automatico {
+  padding-inline: 0;
+  color: var(--cor-texto-suave);
+  font-weight: var(--peso-normal);
+}
+
+/* Incerteza: contorno tracejado, nunca a cor de urgência */
+.revisao {
+  color: var(--cor-revisao);
+  background: var(--cor-revisao-fundo);
+  border: 2px dashed var(--cor-revisao);
+}
+
+.incerto {
+  color: var(--cor-incerto);
+  background: var(--cor-incerto-fundo);
+  border: 2px dashed var(--cor-incerto);
+}
+
+.explicacao {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}

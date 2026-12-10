@@ -1,0 +1,3315 @@
+{
+  "fonte": "faperj",
+  "execucao": "20261210T191537",
+  "url_fonte": "https://www.faperj.br/?id=28.5.7",
+  "cadastro": {
+    "nome": "Lista de editais FAPERJ",
+    "url": "https://www.faperj.br/?id=28.5.7",
+    "instituicao": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro",
+    "sigla": "FAPERJ",
+    "site_url": "https://www.faperj.br/"
+  },
+  "opcoes": {
+    "detalhes": true,
+    "ler_pdf": true
+  },
+  "situacao": "sucesso",
+  "iniciada_em": "2026-12-10T19:15:37-03:00",
+  "concluida_em": "2026-12-10T19:16:15-03:00",
+  "total": 37,
+  "processados": 37,
+  "itens_com_falha": [],
+  "resumo": {
+    "campos": {
+      "titulo": {
+        "encontrado": 37,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "instituicao": {
+        "encontrado": 37,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "numero": {
+        "encontrado": 37,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "descricao": {
+        "encontrado": 32,
+        "incerto": 0,
+        "ausente": 5
+      },
+      "data_publicacao": {
+        "encontrado": 35,
+        "incerto": 0,
+        "ausente": 2
+      },
+      "data_inicio_inscricoes": {
+        "encontrado": 36,
+        "incerto": 0,
+        "ausente": 1
+      },
+      "data_fim_inscricoes": {
+        "encontrado": 36,
+        "incerto": 1,
+        "ausente": 0
+      },
+      "valor_global": {
+        "encontrado": 21,
+        "incerto": 0,
+        "ausente": 16
+      }
+    },
+    "estados_validacao": {
+      "PENDENTE": 36,
+      "REQUER_REVISAO": 1
+    }
+  },
+  "editais": [
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_01_2026_-_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 01/2026 - Apoio à Recuperação e Modernização da Infraestrutura de Hospitais Universitários Sediados no Estado do Rio de Janeiro",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "1/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 01/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar projetos Científicos e Tecnológicos no Estado do Rio de Janeiro que visam a recuperação ou modernização da infraestrutura dos Hospitais Universitários sediados no Estado do Rio de Janeiro, bem como a aquisição e manutenção de equipamentos para a execução de projetos de pesquisa clínica em humanos, tendo em vista a medicina translacional e melhoria do atendimento à população, no prognóstico e tratamento de enfermidades",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_01_2026_-_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf#page=1",
+        "trecho": "Apoiar projetos Científicos e Tecnológicos no Estado do Rio de Janeiro que visam a recuperação ou modernização da infraestrutura dos Hospitais Universitários sediados no Estado do Rio de Janeiro, bem como a aquisição e manutenção de equipamentos para a execução de projetos de pesquisa clínica em humanos, tendo em vista a medicina translacional e melhoria do atendimento à população, no prognóstico e tratamento de enfermidades",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-02-12",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 12/02/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-02-19",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 19/02/2026 a 19/03/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-03-19",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 19/02/2026 a 19/03/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "25000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_01_2026_-_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf#page=7",
+        "trecho": "recursos alocados para financiamento do PROGRAMA DE APOIO À RECUPERAÇÃO E MODERNIZAÇÃO DA INFRAESTRUTURA DE HOSPITAIS UNIVERSITÁRIOS SEDIADOS NO ESTADO DO RIO DE JANEIRO — 2026 são da ordem de R$ 25.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_01_2026_-_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf",
+          "titulo": "Edital FAPERJ Nº 01/2026 - Apoio à Recuperação e Modernização da Infraestrutura de Hospitais Universitários Sediados no Estado do Rio de Janeiro",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_01_2026_-_Programa_de_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf",
+          "titulo": "Edital FAPERJ Nº 01 2026 - Programa de Apoio à Recuperação e Modernização da Infraestrutura de Hospitais Universitários Sediados no RJ",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_01_2026_–_Programa_de_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 01 2026 – Programa de Apoio à Recuperação e Modernização da Infraestrutura de Hospitais Universitários Sediados no RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_01_2026_-_Apoio_à_Recuperação_e_Modernização_da_Infraestrutura_de_Hospitais_Universitários_Sediados_no_RJ.pdf",
+        "sha256": "31844cd517c515e7964368b8334db2049ef9baec618ce897a7fc2fd965980032",
+        "paginas": 24,
+        "caracteres": 58124
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública_-_Ciências_Forenses,_Ciências_Policiais_e_Saúde_Policial.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 02/2026 – Programa de Apoio a Projetos de Inovação no Campo da Segurança Pública – Ciências Forenses, Ciências Policiais e Saúde Policial",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "2/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 02/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar projetos de inovação aplicados à Segurança Pública, integrando as Ciências Forenses, Ciências Policiais e Saúde do policial",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública_-_Ciências_Forenses,_Ciências_Policiais_e_Saúde_Policial.pdf#page=1",
+        "trecho": "Apoiar projetos de inovação aplicados à Segurança Pública, integrando as Ciências Forenses, Ciências Policiais e Saúde do policial",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-03-04",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 04/03/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-03-05",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 05/03/2026 a 12/05/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-05-12",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 05/03/2026 a 12/05/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "35000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública_-_Ciências_Forenses,_Ciências_Policiais_e_Saúde_Policial.pdf#page=6",
+        "trecho": "recursos alocados para financiamento do EDITAL FAPERJ Nº 02/2026 – PROGRAMA DE APOIO A PROJETOS DE INOVAÇÃO NO CAMPO DA SEGURANÇA PÚBLICA - CIÊNCIAS FORENSES, CIÊNCIAS POLICIAIS E SAÚDE POLICIAL – 2026 são da ordem de R$ 35.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública_-_Ciências_Forenses,_Ciências_Policiais_e_Saúde_Policial.pdf",
+          "titulo": "Edital FAPERJ Nº 02/2026 – Programa de Apoio a Projetos de Inovação no Campo da Segurança Pública – Ciências Forenses, Ciências Policiais e Saúde Policial",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 02 2026 – Programa de Apoio a Projetos de Inovação no Campo da Segurança Pública",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_N°_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública_–_Ciências_Forenses,_Ciências_Policiais_e_Saúde_Policial.pdf",
+          "titulo": "Resultado Final Edital FAPERJ N° 02 2026 – Programa de Apoio a Projetos de Inovação no Campo da Segurança Pública – Ciências Forenses, Ciências Policiais e Saúde Policial",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_02_2026_–_Programa_de_Apoio_a_Projetos_de_Inovação_no_Campo_da_Segurança_Pública_-_Ciências_Forenses,_Ciências_Policiais_e_Saúde_Policial.pdf",
+        "sha256": "9cc01b3be6987f6394fbc7c1bd1be1459ed12c4982a0de351dc4af13da090776",
+        "paginas": 22,
+        "caracteres": 48148
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_03_2026_–_Programa_de_Apoio_à_Editoração.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 03/2026 – Programa de Apoio à Editoração",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "3/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 03/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar a difusão e divulgação de pesquisas e/ou estudos desenvolvidos no Estado do Rio de Janeiro, fomentando a sua edição em formato de livro, coletânea, publicação periódica temática, obra de referência, produção audiovisual e e-book, compreendendo, assim, os suportes impresso, digital e virtual (disponível para acesso remoto e download), incluindo obras no Sistema Braile.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_03_2026_–_Programa_de_Apoio_à_Editoração.pdf#page=1",
+        "trecho": "Apoiar a difusão e divulgação de pesquisas e/ou estudos desenvolvidos no Estado do Rio de Janeiro, fomentando a sua edição em formato de livro, coletânea, publicação periódica temática, obra de referência, produção audiovisual e e-book, compreendendo, assim, os suportes impresso, digital e virtual (disponível para acesso remoto e download), incluindo obras no Sistema Braile.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-02-25",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 25/02/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-02-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 01/04/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-04-01",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 01/04/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "3000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_03_2026_–_Programa_de_Apoio_à_Editoração.pdf#page=7",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 3.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_03_2026_–_Programa_de_Apoio_à_Editoração.pdf",
+          "titulo": "Edital FAPERJ Nº 03/2026 – Programa de Apoio à Editoração",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_03_2026_–_PROGRAMA_DE_APOIO_À_EDITORAÇÃO.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 03 2026 – PROGRAMA DE APOIO À EDITORAÇÃO",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_03_2026_–_Programa_de_Apoio_à_Editoração.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 03 2026 – Programa de Apoio à Editoração",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_03_2026_–_Programa_de_Apoio_à_Editoração.pdf",
+        "sha256": "64880a86e59d392d39f1422bb44ad480b64543e4f1fdbb0e138134b6a9ef10b2",
+        "paginas": 21,
+        "caracteres": 48625
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_04_2026_–_Bolsa_Nota_10_Mestrado_e_Doutorado.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 04/2026 – Programa Bolsa Nota 10 Mestrado e Doutorado",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "4/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 04/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Incentivar os Programas de Pós-Graduação do Estado do Rio de Janeiro de significativa excelência, mediante a concessão de bolsas especiais a alunos de mestrado e doutorado com destacado desempenho acadêmico",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_04_2026_–_Bolsa_Nota_10_Mestrado_e_Doutorado.pdf#page=1",
+        "trecho": "Incentivar os Programas de Pós-Graduação do Estado do Rio de Janeiro de significativa excelência, mediante a concessão de bolsas especiais a alunos de mestrado e doutorado com destacado desempenho acadêmico",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-02-25",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 25/02/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-02-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 20/03/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-03-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 20/03/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "12040800.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_04_2026_–_Bolsa_Nota_10_Mestrado_e_Doutorado.pdf#page=8",
+        "trecho": "recursos alocados para financiamento do presente Edital são da ordem R$ 12.040.800,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_04_2026_–_Bolsa_Nota_10_Mestrado_e_Doutorado.pdf",
+          "titulo": "Edital FAPERJ Nº 04/2026 – Programa Bolsa Nota 10 Mestrado e Doutorado",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_04_2025_–_Bolsa_Nota_10_Mestrado_(2026.1).pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 04 2025 – Bolsa Nota 10 Mestrado (2026.1)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_FAPERJ_Nº_04_2025_–_Bolsa_Nota_10_Doutorado_(2026.1).pdf",
+          "titulo": "Resultado Preliminar FAPERJ Nº 04 2025 – Bolsa Nota 10 Doutorado (2026.1)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_N°_04_2026_Bolsa_Nota_10_Mestrado_2026.1.pdf",
+          "titulo": "Resultado Final Edital FAPERJ N° 04 2026 Bolsa Nota 10 Mestrado 2026.1",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_N°_04_2026_Bolsa_Nota_10_Doutorado_2026.1.pdf",
+          "titulo": "Resultado Final Edital FAPERJ N° 04 2026 Bolsa Nota 10 Doutorado 2026.1",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Programa_Bolsa_Nota_10_-_Mestrado_2026.2.pdf",
+          "titulo": "Resultado Preliminar Programa Bolsa Nota 10 - Mestrado 2026.2",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Programa_Bolsa_Nota_10_-_Doutorado_2026.2.pdf",
+          "titulo": "Resultado Preliminar Programa Bolsa Nota 10 - Doutorado 2026.2",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_04_2025_–_Bolsa_Nota_10_Mestrado_(2026.2).pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 04 2025 – Bolsa Nota 10 Mestrado (2026.2)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_04_2025_–_Bolsa_Nota_10_Doutorado_(2026.2).pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 04 2025 – Bolsa Nota 10 Doutorado (2026.2)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_04_2026_–_Bolsa_Nota_10_Mestrado_e_Doutorado.pdf",
+        "sha256": "5c45586a9a38a7848043fb33c596b2bc0ca7e88a3b11fe0016fa4f9d3dace35e",
+        "paginas": 22,
+        "caracteres": 46285
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_05_2026_-_Programa_Pesquisador_Visitante_(PV).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 05/2026 – Pesquisador Visitante (PV)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "5/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 05/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Propiciar condições para pesquisadores de reconhecida excelência, prioritariamente do exterior ou de outros estados, desenvolverem atividades de ensino e pesquisa em instituição sediada no estado do Rio de Janeiro.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_05_2026_-_Programa_Pesquisador_Visitante_(PV).pdf#page=1",
+        "trecho": "Propiciar condições para pesquisadores de reconhecida excelência, prioritariamente do exterior ou de outros estados, desenvolverem atividades de ensino e pesquisa em instituição sediada no estado do Rio de Janeiro.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-02-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 26/02/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-02-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 27/03/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-03-27",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 27/03/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_05_2026_-_Programa_Pesquisador_Visitante_(PV).pdf",
+          "titulo": "Edital FAPERJ Nº 05/2026 – Pesquisador Visitante (PV)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_05_2026_–_Programa_Pesquisador_Visitante_(PV).pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 05 2026 – Programa Pesquisador Visitante (PV)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_Nº_05_2026_Pesquisador_Visitante_PV.pdf",
+          "titulo": "Resultado Final Edital Nº 05 2026 Pesquisador Visitante PV",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_05_2026_-_Programa_Pesquisador_Visitante_(PV).pdf",
+        "sha256": "8b683c57c5d6e20f14d04cc3b9e90d0db5516baccf62e2935bccd8f817bb4e5b",
+        "paginas": 14,
+        "caracteres": 30521
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_06_2026_-_Programa_Pesquisador_Visitante_Emérito_(PVE).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 06/2026 – Pesquisador Visitante Emérito (PVE)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "6/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 06/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Propiciar condições para que pesquisadores, apresentando elevada produtividade de pesquisa e reconhecida liderança em sua área de conhecimento, em regime de aposentadoria compulsória ou aposentados em outro regime de trabalho, e que tenham idade igual ou superior a 70 (setenta) anos, residentes no estado do Rio de Janeiro , e que possam continuar desenvolvendo atividades de ensino e pesquisa em instituição sediada no mesmo estado.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_06_2026_-_Programa_Pesquisador_Visitante_Emérito_(PVE).pdf#page=1",
+        "trecho": "Propiciar condições para que pesquisadores, apresentando elevada produtividade de pesquisa e reconhecida liderança em sua área de conhecimento, em regime de aposentadoria compulsória ou aposentados em outro regime de trabalho, e que tenham idade igual ou superior a 70 (setenta) anos, residentes no estado do Rio de Janeiro , e que possam continuar desenvolvendo atividades de ensino e pesquisa em instituição sediada no mesmo estado.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-02-25",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 25/02/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-02-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 27/03/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-03-27",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 26/02/2026 a 27/03/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_06_2026_-_Programa_Pesquisador_Visitante_Emérito_(PVE).pdf",
+          "titulo": "Edital FAPERJ Nº 06/2026 – Pesquisador Visitante Emérito (PVE)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_06_2026_–_Programa_Pesquisador_Visitante_Emérito_(PVE).pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 06 2026 – Programa Pesquisador Visitante Emérito (PVE)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_Nº_06_2026_Pesquisador_Visitante_Emerito_PVE.pdf",
+          "titulo": "Resultado Final Edital Nº 06 2026 Pesquisador Visitante Emerito PVE",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_06_2026_-_Programa_Pesquisador_Visitante_Emérito_(PVE).pdf",
+        "sha256": "f167c201eadc07185cc69168e226c460dc433f90532f663b0b953f7a88317f2d",
+        "paginas": 15,
+        "caracteres": 31570
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N°07_2026_Programa_Agro_do_Futuro_–_Tecnologia_e_Soberania_Alimentar_(Foodtechs_e_Agritechs).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 07/2026 – Programa Agro do Futuro – Tecnologia e Soberania Alimentar (FoodTechs e Agritechs)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "7/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 07/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-03-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 03/03/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-04-06",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 06/04/2026 a 04/05/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-05-04",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 06/04/2026 a 04/05/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "25000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N°07_2026_Programa_Agro_do_Futuro_–_Tecnologia_e_Soberania_Alimentar_(Foodtechs_e_Agritechs).pdf#page=8",
+        "trecho": "recursos alocados para financiamento do presente Edital, definidos na Programação Orçamentária da FAPERJ e/ou na Programação Orçamentária do Fundo de Apoio ao Desenvolvimento Tecnológico - FATEC, são de R$ 25.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N°07_2026_Programa_Agro_do_Futuro_–_Tecnologia_e_Soberania_Alimentar_(Foodtechs_e_Agritechs).pdf",
+          "titulo": "Edital FAPERJ Nº 07/2026 – Programa Agro do Futuro – Tecnologia e Soberania Alimentar (FoodTechs e Agritechs)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_07_2026_–_Programa_Agro_do_Futuro_–_Tecnologia_e_Soberania_Alimentar_(FoodTechs_e_Agritechs).pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 07 2026 – Programa Agro do Futuro – Tecnologia e Soberania Alimentar (FoodTechs e Agritechs)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_07_2026_-_Programa_Agro_do_Futuro_-_Tecnologia_e_soberania.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 07 2026 - Programa Agro do Futuro - Tecnologia e soberania",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N°07_2026_Programa_Agro_do_Futuro_–_Tecnologia_e_Soberania_Alimentar_(Foodtechs_e_Agritechs).pdf",
+        "sha256": "80d76b88ac572a9e2f0b01d99857fbb823af95dcf2f3d8ec01caca738373cf33",
+        "paginas": 22,
+        "caracteres": 57653
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_08_2026_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 08/2026 – Programa de Apoio à Jovem Cientista Mulher – Dra Tatiana Sampaio",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "8/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 08/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar projetos científicos de excelência liderados por jovens cientistas mulheres em Instituições de Ciência e Tecnologia (ICTs) do Estado do Rio de Janeiro, contribuindo diretamente para o cumprimento do Objetivo de Desenvolvimento Sustentável 5 (ODS 5) da Organização das Nações Unidas, por meio da promoção da igualdade de gênero, do fortalecimento da liderança de mulheres na ciência e da redução de desigualdades estruturais no sistema de ciência, tecnologia e inovação",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_08_2026_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf#page=1",
+        "trecho": "Apoiar projetos científicos de excelência liderados por jovens cientistas mulheres em Instituições de Ciência e Tecnologia (ICTs) do Estado do Rio de Janeiro, contribuindo diretamente para o cumprimento do Objetivo de Desenvolvimento Sustentável 5 (ODS 5) da Organização das Nações Unidas, por meio da promoção da igualdade de gênero, do fortalecimento da liderança de mulheres na ciência e da redução de desigualdades estruturais no sistema de ciência, tecnologia e inovação",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-03-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 03/03/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-03-12",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 12/03/2026 a 17/04/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-04-17",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 12/03/2026 a 17/04/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_08_2026_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+          "titulo": "Edital FAPERJ Nº 08/2026 – Programa de Apoio à Jovem Cientista Mulher – Dra Tatiana Sampaio",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_08_2026_–_Faixa_A_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 08 2026 – Faixa A – Programa de Apoio à Jovem Cientista Mulher Dra Tatiana Sampaio",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_08_2026_–_Faixa_B_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 08 2026 – Faixa B – Programa de Apoio à Jovem Cientista Mulher Dra Tatiana Sampaio",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_08_2026_–_Faixa_A_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 08 2026 – Faixa A – Programa de Apoio à Jovem Cientista Mulher Dra Tatiana Sampaio",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_08_2026_–_Faixa_B_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 08 2026 – Faixa B – Programa de Apoio à Jovem Cientista Mulher Dra Tatiana Sampaio",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_08_2026_–_Programa_de_Apoio_à_Jovem_Cientista_Mulher_Dra_Tatiana_Sampaio.pdf",
+        "sha256": "1d10807d1a71be1417227a5627ae1e4d4dd527e89aae95c94fdc81b2ece18948",
+        "paginas": 23,
+        "caracteres": 50072
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_09_2026_–_Prêmio_Transforma.RJ_Reconhecimento_à_Inovação_–_2026.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 09/2026 – Prêmio Transforma.RJ: Reconhecimento à Inovação",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "9/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 09/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-05-04",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das Propostas: de 4 de maio a 3 de julho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das Propostas: de 4 de maio a 3 de julho de 2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_09_2026_–_Prêmio_Transforma.RJ_Reconhecimento_à_Inovação_–_2026.pdf",
+          "titulo": "Edital FAPERJ Nº 09/2026 – Prêmio Transforma.RJ: Reconhecimento à Inovação",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/resultado-preliminar-Premio-Transforma-RJ-edital-9-2026.pdf",
+          "titulo": "resultado-preliminar-Premio-Transforma-RJ-edital-9-2026",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_09_2026_–_Prêmio_Transforma.RJ_Reconhecimento_à_Inovação.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 09 2026 – Prêmio Transforma.RJ Reconhecimento à Inovação",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_09_2026_–_Prêmio_Transforma.RJ_Reconhecimento_à_Inovação_–_2026.pdf",
+        "sha256": "1b90af938023d4b28a5c2d7f5729b1cc5f0bdc9ca8deaa5243c024025f3ba37f",
+        "paginas": 7,
+        "caracteres": 14979
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_10_2026_–_Programa_Jovens_Talentos.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 10/2026 – Programa Jovens Talentos",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "10/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 10/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O Programa Jovens Talentos para a Ciência (JTs) 2026 é uma modalidade que se destina a incentivar os alunos do ensino médio de escolas públicas do Estado do Rio de Janeiro a desenvolverem pesquisas científicas vinculadas às Universidades Públicas e/ou Privadas, Institutos Federais de Ciência e Tecnologia e Colégio Público de Nível Médio Técnico do Estado do Rio de Janeiro, mediante a concessão de bolsas Jovens Talentos/Pré-Iniciação Científica.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_10_2026_–_Programa_Jovens_Talentos.pdf#page=1",
+        "trecho": "O Programa Jovens Talentos para a Ciência (JTs) 2026 é uma modalidade que se destina a incentivar os alunos do ensino médio de escolas públicas do Estado do Rio de Janeiro a desenvolverem pesquisas científicas vinculadas às Universidades Públicas e/ou Privadas, Institutos Federais de Ciência e Tecnologia e Colégio Público de Nível Médio Técnico do Estado do Rio de Janeiro, mediante a concessão de bolsas Jovens Talentos/Pré-Iniciação Científica.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-06-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das propostas online: 03 a 30 de junho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-06-30",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das propostas online: 03 a 30 de junho de 2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "4320000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_10_2026_–_Programa_Jovens_Talentos.pdf#page=6",
+        "trecho": "recursos alocados para financiamento do presente Edital são da ordem de R$ 4.320.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_10_2026_–_Programa_Jovens_Talentos.pdf",
+          "titulo": "Edital FAPERJ Nº 10/2026 – Programa Jovens Talentos",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_N°10_2026_–_Programa_Jovens_Talentos.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ N°10 2026 – Programa Jovens Talentos",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_N°10_2026_–_Programa_Jovens_Talentos.pdf",
+          "titulo": "Resultado Final Edital FAPERJ N°10 2026 – Programa Jovens Talentos",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_10_2026_–_Programa_Jovens_Talentos.pdf",
+        "sha256": "a989057de15577a1c29108c40445f24c499a35ad62f96d24710ad3b0ee23b909",
+        "paginas": 14,
+        "caracteres": 27730
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_11_2026_–_Chamada_Pública_Para_Composição_de_Listas_Tríplices_Para_o_Conselho_Superior_da_FAPERJ.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 11/2026 – Chamada Pública Para Composição de Listas Tríplices para o Conselho Superior da FAPERJ",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "11/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 11/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-08",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 08/05/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-05-08",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Período de Inscrições: 08/05/2026 e 01/06/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-06-01",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Período de Inscrições: 08/05/2026 e 01/06/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_11_2026_–_Chamada_Pública_Para_Composição_de_Listas_Tríplices_Para_o_Conselho_Superior_da_FAPERJ.pdf",
+          "titulo": "Edital FAPERJ Nº 11/2026 – Chamada Pública Para Composição de Listas Tríplices para o Conselho Superior da FAPERJ",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_11_2026_–_Chamada_Pública_Para_Composição_de_Listas_Tríplices_Para_o_Conselho_Superior_da_FAPERJ.pdf",
+        "sha256": "6ec216fb1b94db84da68c1a03d6ebdeab3078ed027331e7dbc3d5ad24be38b26",
+        "paginas": 3,
+        "caracteres": 4793
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_12_2026_Programa_CENTELHA_3_16_jun_2026.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 12/2026 – Programa Nacional de Apoio à Geração de Empreendimentos Inovadores (Programa Centelha 3 RJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "12/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 12/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-06-16",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicado em DO em 16/06/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-22",
+        "situacao": "incerto",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Fase 1 – Submissão das ideias inovadoras: até 22/07/2026",
+        "observacao": "o edital tem mais de uma etapa de submissão; data da primeira"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_12_2026_Programa_CENTELHA_3_16_jun_2026.pdf",
+          "titulo": "Edital FAPERJ Nº 12/2026 – Programa Nacional de Apoio à Geração de Empreendimentos Inovadores (Programa Centelha 3 RJ)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_12_2026_-_Programa_Nacional_de_Apoio_à_Geração_de_Empreendimentos_Inovadores_(Programa_Centelha_3_RJ)_.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 12 2026 - Programa Nacional de Apoio à Geração de Empreendimentos Inovadores (Programa Centelha 3 RJ)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_12_2026_–_Programa_Nacional_de_Apoio_à_Geração_de_Empreendimentos_Inovadores_(Programa_Centelha_3_RJ)_Fase_1.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 12 2026 – Programa Nacional de Apoio à Geração de Empreendimentos Inovadores (Programa Centelha 3 RJ) Fase 1",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_12_2026_–_Lista_Preliminar_das_100_ideias_aprovadas_na_Fase_II_do_Programa_Centelha_RJ_III.pdf",
+          "titulo": "Edital FAPERJ Nº 12 2026 – Lista Preliminar das 100 ideias aprovadas na Fase II do Programa Centelha RJ III",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_12_2026_Programa_CENTELHA_3_16_jun_2026.pdf",
+        "sha256": "82a63ae476ff918e66646dee43835ed6548c2cf5f758bb64c48717ffee18cfe2",
+        "paginas": 40,
+        "caracteres": 115845
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo incerto: data_fim_inscricoes (o edital tem mais de uma etapa de submissão; data da primeira)"
+      ],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 13/2026 - Programa de Apoio às Academias Nacionais Sediadas no Estado do Rio de Janeiro",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "13/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 13/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar atividades de editoração e publicação de revistas, periódicos científicos e tecnológicos, livros impressos e eletrônicos, mantidos e editados por Academias Nacionais sediadas no Estado do Rio de Janeiro, de forma a ampliar a difusão de seus acervos e da produção científica, técnica e cultural a eles associada",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf#page=1",
+        "trecho": "Apoiar atividades de editoração e publicação de revistas, periódicos científicos e tecnológicos, livros impressos e eletrônicos, mantidos e editados por Academias Nacionais sediadas no Estado do Rio de Janeiro, de forma a ampliar a difusão de seus acervos e da produção científica, técnica e cultural a eles associada",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-06-18",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 18/06/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-06-18",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 18/06/2026 a 17/07/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-17",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 18/06/2026 a 17/07/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "5000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf#page=7",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 5.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+          "titulo": "Edital FAPERJ Nº 13/2026 - Programa de Apoio às Academias Nacionais Sediadas no Estado do Rio de Janeiro",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_preliminar_do_Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_sediadas_no_Estado_do_RJ.pdf",
+          "titulo": "Resultado preliminar do Edital FAPERJ Nº 13 2026 – Programa de Apoio às Academias Nacionais sediadas no Estado do RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_Sediadas_no_Estado_do_RJ.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 13 2026 – Programa de Apoio às Academias Nacionais Sediadas no Estado do RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_13_2026_–_Programa_de_Apoio_às_Academias_Nacionais_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+        "sha256": "3cf096f31d7bd7c4d25b220a57a269d45d6acdd96ef3144e3bb326ca0873fbea",
+        "paginas": 19,
+        "caracteres": 43187
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_14_2026_–_Treinamento_e_Capacitação_Técnica_(TCT).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 14/2026 – Programa Treinamento e Capacitação Técnica (TCT)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "14/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 14/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Treinar e aperfeiçoar técnicos de níveis médio e superior que participem de atividades de apoio a projetos financiados pela FAPERJ, desenvolvidos por pesquisadores, visando à valorização da formação educacional obtida e inserção no mercado de trabalho",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_14_2026_–_Treinamento_e_Capacitação_Técnica_(TCT).pdf#page=1",
+        "trecho": "Treinar e aperfeiçoar técnicos de níveis médio e superior que participem de atividades de apoio a projetos financiados pela FAPERJ, desenvolvidos por pesquisadores, visando à valorização da formação educacional obtida e inserção no mercado de trabalho",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-06-25",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 25/06/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-06-25",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 25/06/2026 a 05/08/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-08-05",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 25/06/2026 a 05/08/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "7999999.92",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_14_2026_–_Treinamento_e_Capacitação_Técnica_(TCT).pdf#page=10",
+        "trecho": "recursos alocados para financiamento do PROGRAMA TREINAMENTO E CAPACITAÇÃO TÉCNICA - TCT 2026 são da ordem de R$ 7.999.999,92",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_14_2026_–_Treinamento_e_Capacitação_Técnica_(TCT).pdf",
+          "titulo": "Edital FAPERJ Nº 14/2026 – Programa Treinamento e Capacitação Técnica (TCT)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar__Edital_FAPERJ_Nº_14_2026_–_Treinamento_e_Capacitação_Técnica_(TCT).pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 14 2026 – Treinamento e Capacitação Técnica (TCT)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_14_2026_–_Treinamento_e_Capacitação_Técnica_(TCT).pdf",
+        "sha256": "9ac6c50d538946a0381a61354da43899deec845eceab121f630d7bc8c52595e2",
+        "paginas": 23,
+        "caracteres": 37807
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº15_2026_–_Programa_Prioridade_Indústria_RJ_4.0.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº15/2026 – Programa Prioridade Indústria RJ 4.0",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "15/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº15/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Objetivos Gerais Apoiar projetos de transformação digital e adoção de tecnologias habilitadoras da Indústria 4.0 por startups e empresas industriais sediadas no Estado do Rio de Janeiro, promovendo ganhos de produtividade, eficiência, sustentabilidade e competitividade do parque produtivo fluminense.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº15_2026_–_Programa_Prioridade_Indústria_RJ_4.0.pdf#page=1",
+        "trecho": "Objetivos Gerais Apoiar projetos de transformação digital e adoção de tecnologias habilitadoras da Indústria 4.0 por startups e empresas industriais sediadas no Estado do Rio de Janeiro, promovendo ganhos de produtividade, eficiência, sustentabilidade e competitividade do parque produtivo fluminense.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-07-02",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do edital: 02/07/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-08-06",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 06/08/2026 a 25/09/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-09-25",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 06/08/2026 a 25/09/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "6000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº15_2026_–_Programa_Prioridade_Indústria_RJ_4.0.pdf#page=8",
+        "trecho": "recursos alocados para financiamento do presente Edital, definidos na Programação Orçamentária da FAPERJ e/ou na Programação Orçamentária do Fundo de Apoio ao Desenvolvimento Tecnológico - FATEC, são de R$ 6.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº15_2026_–_Programa_Prioridade_Indústria_RJ_4.0.pdf",
+          "titulo": "Edital FAPERJ Nº15/2026 – Programa Prioridade Indústria RJ 4.0",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_15_2026_–_Programa_Prioridade_indústria_RJ_4.0.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 15 2026 – Programa Prioridade indústria RJ 4.0",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_Nº_15_2026_-_Programa_Prioridade_Indústria_RJ_4.0.pdf",
+          "titulo": "Resultado Final Edital Nº 15 2026 - Programa Prioridade Indústria RJ 4.0",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº15_2026_–_Programa_Prioridade_Indústria_RJ_4.0.pdf",
+        "sha256": "704a300ca601a9d3b5106887f35d1b62869c1e9848f574fad526474f0182c2b8",
+        "paginas": 23,
+        "caracteres": 58360
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_16_2026_–_Raízes_Estudos_sobre_a_diversidade_étnico-racial_e_religiosa_no_Estado_do_RJ.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 16/2026 – Programa Raízes - Estudos sobre a Diversidade Étnico-Racial e Religiosa no Estado do Rio de Janeiro",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "16/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 16/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar pesquisas que promovam a valorização da diversidade étnico-racial e religiosa no Estado do Rio de Janeiro, com foco na população negra e de povos e comunidades tradicionais, nos saberes ancestrais, territorialidade, educação, direitos e políticas públicas voltadas a esses grupos. Serão priorizados estudos que enfrentem o racismo e as desigualdades étnico- raciais, que investiguem as religiosidades afro-brasileiras e indígenas, bem como abordagens baseadas em epistemologias e metodologias decoloniais. Ao apoiar essas linhas, o edital busca contribuir para a construção de uma ciência mais plural, comprometida com a justiça social, o enfrentamento das discriminações e o fortalecimento das identidades e resistências históricas presentes na sociedade brasileira.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_16_2026_–_Raízes_Estudos_sobre_a_diversidade_étnico-racial_e_religiosa_no_Estado_do_RJ.pdf#page=1",
+        "trecho": "Apoiar pesquisas que promovam a valorização da diversidade étnico-racial e religiosa no Estado do Rio de Janeiro, com foco na população negra e de povos e comunidades tradicionais, nos saberes ancestrais, territorialidade, educação, direitos e políticas públicas voltadas a esses grupos. Serão priorizados estudos que enfrentem o racismo e as desigualdades étnico- raciais, que investiguem as religiosidades afro-brasileiras e indígenas, bem como abordagens baseadas em epistemologias e metodologias decoloniais. Ao apoiar essas linhas, o edital busca contribuir para a construção de uma ciência mais plural, comprometida com a justiça social, o enfrentamento das discriminações e o fortalecimento das identidades e resistências históricas presentes na sociedade brasileira.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-07-02",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do edital: 02/07/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-07-02",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 02/07/2026 a 18/08/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-08-18",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 02/07/2026 a 18/08/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_16_2026_–_Raízes_Estudos_sobre_a_diversidade_étnico-racial_e_religiosa_no_Estado_do_RJ.pdf",
+          "titulo": "Edital FAPERJ Nº 16/2026 – Programa Raízes - Estudos sobre a Diversidade Étnico-Racial e Religiosa no Estado do Rio de Janeiro",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_16_2026_–_Programa_Raízes_-_Estudos_sobre_a_Diversidade_Étnico-Racial_e_Religiosa_no_RJ.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 16 2026 – Programa Raízes - Estudos sobre a Diversidade Étnico-Racial e Religiosa no RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_16_2026_–_Programa_Raízes_-_Estudos_sobre_a_Diversidade_Étnico-Racial_e_Religiosa_no_Estado_do_Rio_de_Janeiro.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 16 2026 – Programa Raízes - Estudos sobre a Diversidade Étnico-Racial e Religiosa no Estado do Rio de Janeiro",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_16_2026_–_Raízes_Estudos_sobre_a_diversidade_étnico-racial_e_religiosa_no_Estado_do_RJ.pdf",
+        "sha256": "3d44df7889c1d3600bc80b815bef586b3c8ef9f0469a35b0d096b1ce97148134",
+        "paginas": 29,
+        "caracteres": 59225
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_17_2026_–_Programa_de_Apoio_ao_Observatório_Fluminense_de_Políticas_Sociais_Carlos_Walter_Porto-Gonçalves_da_UFF.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 17/2026 – Programa de Apoio ao Observatório Fluminense de Políticas Sociais Carlos Walter Porto-Gonçalves da UFF",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "17/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 17/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Atendimento à Emenda Individual Impositiva Nº 643/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_17_2026_–_Programa_de_Apoio_ao_Observatório_Fluminense_de_Políticas_Sociais_Carlos_Walter_Porto-Gonçalves_da_UFF.pdf#page=1",
+        "trecho": "Atendimento à Emenda Individual Impositiva Nº 643/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-07-23",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 23/07/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-07-23",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 23/07/2026 a 27/07/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-27",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 23/07/2026 a 27/07/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "100000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_17_2026_–_Programa_de_Apoio_ao_Observatório_Fluminense_de_Políticas_Sociais_Carlos_Walter_Porto-Gonçalves_da_UFF.pdf#page=5",
+        "trecho": "recursos alocados para financiamento do presente Edital são da ordem de R$ 100.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_17_2026_–_Programa_de_Apoio_ao_Observatório_Fluminense_de_Políticas_Sociais_Carlos_Walter_Porto-Gonçalves_da_UFF.pdf",
+          "titulo": "Edital FAPERJ Nº 17/2026 – Programa de Apoio ao Observatório Fluminense de Políticas Sociais Carlos Walter Porto-Gonçalves da UFF",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_17_2026_–_Programa_de_Apoio_ao_Observatório_Fluminense_de_Políticas_Sociais_Carlos_Walter_Porto-Gonçalves_da_UFF.pdf",
+        "sha256": "0fa11400e549db10111e836057a6b952a8104be0b7dc36f070d3df7ae7a639f0",
+        "paginas": 13,
+        "caracteres": 36066
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_18_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_CNE-FAPERJ_ou_CNPq_Níveis_A_ou_B.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 18/2026 – Programa de Auxílio à Pesquisa em Obesidade Para Pesquisadores CNE/FAPERJ ou CNPq Níveis A ou B com Experiência Comprovada em Redes de Pesquisas Consolidadas com no Mínimo 5 Pesquisadores Associados",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "18/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 18/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Fomentar pesquisas científicas e de inovação, com potencial de gerar conhecimentos, produtos e processos que qualifiquem a atenção à saúde em seus diversos níveis de cuidado, apoiem a tomada de decisão e subsidiem a formulação, implementação e avaliação de políticas públicas em doenças crônicas não transmissíveis (DCNT), com foco na obesidade.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_18_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_CNE-FAPERJ_ou_CNPq_Níveis_A_ou_B.pdf#page=1",
+        "trecho": "Fomentar pesquisas científicas e de inovação, com potencial de gerar conhecimentos, produtos e processos que qualifiquem a atenção à saúde em seus diversos níveis de cuidado, apoiem a tomada de decisão e subsidiem a formulação, implementação e avaliação de políticas públicas em doenças crônicas não transmissíveis (DCNT), com foco na obesidade.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 24/09/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 12/10/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-10-12",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 12/10/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_18_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_CNE-FAPERJ_ou_CNPq_Níveis_A_ou_B.pdf",
+          "titulo": "Edital FAPERJ Nº 18/2026 – Programa de Auxílio à Pesquisa em Obesidade Para Pesquisadores CNE/FAPERJ ou CNPq Níveis A ou B com Experiência Comprovada em Redes de Pesquisas Consolidadas com no Mínimo 5 Pesquisadores Associados",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_18_2026_-_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_CNE_ou_CNPq_Níveis_A_ou_B.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 18 2026 - Programa de Auxílio à Pesquisa em Obesidade Para Pesquisadores CNE ou CNPq Níveis A ou B",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_18_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_para_Pesquisadores_CNE_FAPERJ_ou_CNPq_NÍVEIS_A_OU_B_com_experiência_comprovada_em_redes_de_pesquisa_consolidadas.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 18 2026 – Programa de Auxílio à Pesquisa em Obesidade para Pesquisadores CNE FAPERJ ou CNPq NÍVEIS A OU B com experiência comprovada em redes de pesquisa consolidadas",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_18_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_CNE-FAPERJ_ou_CNPq_Níveis_A_ou_B.pdf",
+        "sha256": "1b3b2b7a3013f6a646ebb105a2a5b1397cc78ab3c320c3abb992fc24f6154793",
+        "paginas": 26,
+        "caracteres": 53606
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/EDITAL_FAPERJ_Nº_19_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_JCNE-FAPERJ_ou_CNPq_Níveis_C_ou_D.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 19/2026 – Programa de Auxílio à Pesquisa em Obesidade Para Pesquisadores JCNE/FAPERJ ou CNPq Níveis C ou D com Experiência Comprovada e no Mínimo 3 Pesquisadores Associados",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "19/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 19/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Fomentar pesquisas científicas e de inovação, com potencial de gerar conhecimentos, produtos e processos que qualifiquem a atenção à saúde em seus diversos níveis de cuidado, apoiem a tomada de decisão e subsidiem a formulação, implementação e avaliação de políticas públicas em doenças crônicas não transmissíveis (DCNT), com foco na obesidade.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/EDITAL_FAPERJ_Nº_19_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_JCNE-FAPERJ_ou_CNPq_Níveis_C_ou_D.pdf#page=1",
+        "trecho": "Fomentar pesquisas científicas e de inovação, com potencial de gerar conhecimentos, produtos e processos que qualifiquem a atenção à saúde em seus diversos níveis de cuidado, apoiem a tomada de decisão e subsidiem a formulação, implementação e avaliação de políticas públicas em doenças crônicas não transmissíveis (DCNT), com foco na obesidade.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 24/09/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 12/10/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-10-12",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 12/10/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/EDITAL_FAPERJ_Nº_19_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_JCNE-FAPERJ_ou_CNPq_Níveis_C_ou_D.pdf",
+          "titulo": "Edital FAPERJ Nº 19/2026 – Programa de Auxílio à Pesquisa em Obesidade Para Pesquisadores JCNE/FAPERJ ou CNPq Níveis C ou D com Experiência Comprovada e no Mínimo 3 Pesquisadores Associados",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_nº_19_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_para_Pesquisadores_JCNE_ou_CNPq,_níveis_C_ou_D.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ nº 19 2026 – Programa de Auxílio à Pesquisa em Obesidade para Pesquisadores JCNE ou CNPq, níveis C ou D",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_19_2026_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_para_Pesquisadores_JCNE_ou_CNPq_Níveis_C_ou_D.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 19 2026 Programa de Auxílio à Pesquisa em Obesidade para Pesquisadores JCNE ou CNPq Níveis C ou D",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/EDITAL_FAPERJ_Nº_19_2026_–_Programa_de_Auxílio_à_Pesquisa_em_Obesidade_Para_Pesquisadores_JCNE-FAPERJ_ou_CNPq_Níveis_C_ou_D.pdf",
+        "sha256": "f9fbeea8732fcf65d2384967aacd51c6f1eda33549170bcdd56c73fbb463f68f",
+        "paginas": 26,
+        "caracteres": 51974
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_20_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_CNE-FAPERJ_OU_CNPq_Níveis_A_ou_B.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 20/2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida Para Pesquisadores CNE/FAPERJ OU CNPq Níveis A ou B com Experiência Comprovada em Redes de Pesquisas Consolidadas com no Mínimo 5 Pesquisadores Associados",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "20/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 20/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O presente Edital tem por objetivo apoiar projetos de pesquisa básica, aplicada, translacional e clínica, em políticas públicas nas áreas de envelhecimento com qualidade de vida, contribuindo para a redução da carga de perda funcional associada à idade e para a qualificação do cuidado em saúde no Estado do Rio de Janeiro.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_20_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_CNE-FAPERJ_OU_CNPq_Níveis_A_ou_B.pdf#page=1",
+        "trecho": "O presente Edital tem por objetivo apoiar projetos de pesquisa básica, aplicada, translacional e clínica, em políticas públicas nas áreas de envelhecimento com qualidade de vida, contribuindo para a redução da carga de perda funcional associada à idade e para a qualificação do cuidado em saúde no Estado do Rio de Janeiro.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 24/09/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 19/10/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-10-19",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 19/10/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_20_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_CNE-FAPERJ_OU_CNPq_Níveis_A_ou_B.pdf",
+          "titulo": "Edital FAPERJ Nº 20/2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida Para Pesquisadores CNE/FAPERJ OU CNPq Níveis A ou B com Experiência Comprovada em Redes de Pesquisas Consolidadas com no Mínimo 5 Pesquisadores Associados",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_20_2026_-_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_CNE_ou_CNPq_Níveis_A_ou_B.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 20 2026 - Programa de Apoio ao Envelhecimento com Qualidade de Vida Para Pesquisadores CNE ou CNPq Níveis A ou B",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_Nº_20_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_para_Pesquisadores_CNE_ou_CNPQ_Níveis_A_ou_B.pdf",
+          "titulo": "Resultado Final Edital Nº 20 2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida para Pesquisadores CNE ou CNPQ Níveis A ou B",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_20_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_CNE-FAPERJ_OU_CNPq_Níveis_A_ou_B.pdf",
+        "sha256": "554c9ff7e281fbe7c2f3e0ac5381019e321c11377b1ff82e08819110f944d8c0",
+        "paginas": 26,
+        "caracteres": 53065
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_21_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_JCNE-FAPERJ_OU_CNPq_Níveis_C_ou_D.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 21/2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida Para Pesquisadores JCNE/FAPERJ OU CNPq Níveis C ou D com Experiência Comprovada e com no Mínimo 3 Pesquisadores Associados",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "21/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 21/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O presente Edital tem por objetivo apoiar projetos de pesquisa básica, aplicada, translacional e clínica, em políticas públicas nas áreas de envelhecimento com qualidade de vida, contribuindo para a redução da carga de perda funcional associada à idade e para a qualificação do cuidado em saúde no Estado do Rio de Janeiro.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_21_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_JCNE-FAPERJ_OU_CNPq_Níveis_C_ou_D.pdf#page=1",
+        "trecho": "O presente Edital tem por objetivo apoiar projetos de pesquisa básica, aplicada, translacional e clínica, em políticas públicas nas áreas de envelhecimento com qualidade de vida, contribuindo para a redução da carga de perda funcional associada à idade e para a qualificação do cuidado em saúde no Estado do Rio de Janeiro.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 24/09/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-24",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 19/10/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-10-19",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: 24/09/2026 a 19/10/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_21_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_JCNE-FAPERJ_OU_CNPq_Níveis_C_ou_D.pdf",
+          "titulo": "Edital FAPERJ Nº 21/2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida Para Pesquisadores JCNE/FAPERJ OU CNPq Níveis C ou D com Experiência Comprovada e com no Mínimo 3 Pesquisadores Associados",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_21_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_JCNE_ou_CNPq_Níveis_C_ou_D.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 21 2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida Para Pesquisadores JCNE ou CNPq Níveis C ou D",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_N°_21_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_para_Pesquisadores_JCNE-FAPERJ_ou_CNPQ_NÍVEIS_C_ou_D_com_Experiência_Comprovada_e_com_no_mínimo_3_Pesquisadores_Associados.pdf",
+          "titulo": "Resultado Final Edital N° 21 2026 – Programa de Apoio ao Envelhecimento com Qualidade de Vida para Pesquisadores JCNE-FAPERJ ou CNPQ NÍVEIS C ou D com Experiência Comprovada e com no mínimo 3 Pesquisadores Associados",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_21_2026_–_Programa_de_Apoio_ao_Envelhecimento_com_Qualidade_de_Vida_Para_Pesquisadores_JCNE-FAPERJ_OU_CNPq_Níveis_C_ou_D.pdf",
+        "sha256": "ee518f72b557dee4e31a5f6989bf9a90de9db2b4de4a28a800e3b25bb27218e0",
+        "paginas": 26,
+        "caracteres": 51182
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_22_2026_–_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_de_Geociências.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 22/2026 – Programa de Apoio às Mudanças Climáticas, Impacto Ambiental na Indústria de Alimentos e Difusão de Geociências",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "22/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 22/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Atendimento à Emenda Individual Impositiva Nº 54/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_22_2026_–_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_de_Geociências.pdf#page=1",
+        "trecho": "Atendimento à Emenda Individual Impositiva Nº 54/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O: 11/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-09-15",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "160000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_22_2026_–_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_de_Geociências.pdf#page=7",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 160.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_22_2026_–_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_de_Geociências.pdf",
+          "titulo": "Edital FAPERJ Nº 22/2026 – Programa de Apoio às Mudanças Climáticas, Impacto Ambiental na Indústria de Alimentos e Difusão de Geociências",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_22_2026_-_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_das_Geociências.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 22 2026 - Programa de Apoio às Mudanças Climáticas, Impacto Ambiental na Indústria de Alimentos e Difusão das Geociências",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_22_2026_-_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_das_Geociências.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 22 2026 - Programa de Apoio às Mudanças Climáticas, Impacto Ambiental na Indústria de Alimentos e Difusão das Geociências",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_22_2026_–_Programa_de_Apoio_às_Mudanças_Climáticas,_Impacto_Ambiental_na_Indústria_de_Alimentos_e_Difusão_de_Geociências.pdf",
+        "sha256": "af442ac963c3534f63711574ba3d2127248aff0e4a0e62cb6253b721d2a5d0a8",
+        "paginas": 17,
+        "caracteres": 44374
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_23_2026_–_Programa_de_Apoio_ao_Desenvolvimento_e_Validação_de_Protocolo_Integrado_de_Intervenção_em_Saúde_Mental.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 23/2026 – Programa de Apoio ao Desenvolvimento e Validação de Protocolo Integrado de Intervenção em Saúde Mental",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "23/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 23/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Atendimento à Emenda Individual Impositiva Nº 57/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_23_2026_–_Programa_de_Apoio_ao_Desenvolvimento_e_Validação_de_Protocolo_Integrado_de_Intervenção_em_Saúde_Mental.pdf#page=1",
+        "trecho": "Atendimento à Emenda Individual Impositiva Nº 57/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O: 11/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-09-15",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "57155.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_23_2026_–_Programa_de_Apoio_ao_Desenvolvimento_e_Validação_de_Protocolo_Integrado_de_Intervenção_em_Saúde_Mental.pdf#page=6",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 57.155,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_23_2026_–_Programa_de_Apoio_ao_Desenvolvimento_e_Validação_de_Protocolo_Integrado_de_Intervenção_em_Saúde_Mental.pdf",
+          "titulo": "Edital FAPERJ Nº 23/2026 – Programa de Apoio ao Desenvolvimento e Validação de Protocolo Integrado de Intervenção em Saúde Mental",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_23_2026_-_Programa_de_Apoio_ao_Desenvolvimento_e_validação_de_protocolo_integrado_de_intervenção_em_saúde_mental.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 23 2026 - Programa de Apoio ao Desenvolvimento e validação de protocolo integrado de intervenção em saúde mental",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_N°_23_2026_Programa_de_Apoio_ao_Desenvolvimento_e_validação_de_protocolo_integrado_de_intervenção_em_saúde_mental.pdf",
+          "titulo": "Resultado Final Edital FAPERJ N° 23 2026 Programa de Apoio ao Desenvolvimento e validação de protocolo integrado de intervenção em saúde mental",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_23_2026_–_Programa_de_Apoio_ao_Desenvolvimento_e_Validação_de_Protocolo_Integrado_de_Intervenção_em_Saúde_Mental.pdf",
+        "sha256": "4d2dc218909a6f86394882b40928f95f89573f304b20585aec274a909aa35adb",
+        "paginas": 17,
+        "caracteres": 42744
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_24_2026_–_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 24/2026 – Programa de Apoio à Escolarização Inclusiva de Crianças com Síndrome Congênita do Zika Vírus",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "24/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 24/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Atendimento à Emenda Individual Impositiva Nº 1775/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_24_2026_–_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf#page=1",
+        "trecho": "Atendimento à Emenda Individual Impositiva Nº 1775/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O: 11/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-09-15",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "100000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_24_2026_–_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf#page=7",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 100.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_24_2026_–_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf",
+          "titulo": "Edital FAPERJ Nº 24/2026 – Programa de Apoio à Escolarização Inclusiva de Crianças com Síndrome Congênita do Zika Vírus",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_24_2026_-_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 24 2026 - Programa de Apoio à Escolarização Inclusiva de Crianças com Síndrome Congênita do Zika Vírus",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_24_2026_-_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 24 2026 - Programa de Apoio à Escolarização Inclusiva de Crianças com Síndrome Congênita do Zika Vírus",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_24_2026_–_Programa_de_Apoio_à_Escolarização_Inclusiva_de_Crianças_com_Síndrome_Congênita_do_Zika_Vírus.pdf",
+        "sha256": "b7a881690e58660658ad22b2a74ab220851f0e5036c1d5f60fe5f9a513bd4633",
+        "paginas": 17,
+        "caracteres": 43934
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_25_2026_–_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 25/2026 – Programa de Apoio ao Observatório de Educação e Participação de Pessoas com Deficiência na RFEPCT-RJ",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "25/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 25/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Atendimento à Emenda Individual Impositiva Nº 1776/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_25_2026_–_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf#page=1",
+        "trecho": "Atendimento à Emenda Individual Impositiva Nº 1776/2026 previstas no inciso I, parágrafo 9º, do artigo 210 da Constituição Estadual, elaborada pelos parlamentares do estado do Rio de Janeiro no processo de votação da Lei Orçamentária Anual (LOA) para o exercício de 2026. Ressalta-se que essa emenda é de execução orçamentária e financeira obrigatória, exceto em casos de impedimento de ordem técnica",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O: 11/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-11",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-09-15",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas on-line: de 11/09/2026 a 15/09/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "100000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_25_2026_–_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf#page=7",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 100.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_25_2026_–_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf",
+          "titulo": "Edital FAPERJ Nº 25/2026 – Programa de Apoio ao Observatório de Educação e Participação de Pessoas com Deficiência na RFEPCT-RJ",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_25_2026_–_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 25 2026 – Programa de Apoio ao Observatório de Educação e Participação de Pessoas com Deficiência na RFEPCT-RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_25_2026_-_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 25 2026 - Programa de Apoio ao Observatório de Educação e Participação de Pessoas com Deficiência na RFEPCT-RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_25_2026_–_Programa_de_Apoio_ao_Observatório_de_Educação_e_Participação_de_Pessoas_com_Deficiência_na_RFEPCT-RJ.pdf",
+        "sha256": "95b3ee686dea1416f38de42150a1678aabf4376b3f8a88509f286980a9c08671",
+        "paginas": 17,
+        "caracteres": 44162
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPPERJ_Nº_26_2026_–_Bolsa_de_Inovação_Tecnológica_(INT).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 26/2026 – Bolsa de Inovação Tecnológica (INT)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "26/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 26/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Objetivo Geral: Estimular o envolvimento de profissionais técnicos, graduados e pós-graduados de qualquer área de conhecimento com projetos de Pesquisa, Desenvolvimento e Inovação (P,D&I) nas seguintes organizações: Micro, Pequenas e Médias Empresas (MPMEs), Ambientes de Inovação, e demais espaços de inovação destinadas ao desenvolvimento da Inovação e Empreendedorismo, que articulem a conexão entre diversos atores do ecossistema de inovação como empresas, governo, instituições científicas, tecnológicas e de inovações (ICTs), agências de fomento e a sociedade, obrigatoriamente sediadas no estado do Rio de Janeiro, com objetivo de estimular e apoiar suas atividades de P,D&I nestas organizações, ampliando sua competitividade e inserção nos mercados nacional e internacional.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPPERJ_Nº_26_2026_–_Bolsa_de_Inovação_Tecnológica_(INT).pdf#page=1",
+        "trecho": "Objetivo Geral: Estimular o envolvimento de profissionais técnicos, graduados e pós-graduados de qualquer área de conhecimento com projetos de Pesquisa, Desenvolvimento e Inovação (P,D&I) nas seguintes organizações: Micro, Pequenas e Médias Empresas (MPMEs), Ambientes de Inovação, e demais espaços de inovação destinadas ao desenvolvimento da Inovação e Empreendedorismo, que articulem a conexão entre diversos atores do ecossistema de inovação como empresas, governo, instituições científicas, tecnológicas e de inovações (ICTs), agências de fomento e a sociedade, obrigatoriamente sediadas no estado do Rio de Janeiro, com objetivo de estimular e apoiar suas atividades de P,D&I nestas organizações, ampliando sua competitividade e inserção nos mercados nacional e internacional.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-21",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 21/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das propostas e indicação dos bolsistas online: 26/10/2026 a 26/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das propostas e indicação dos bolsistas online: 26/10/2026 a 26/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPPERJ_Nº_26_2026_–_Bolsa_de_Inovação_Tecnológica_(INT).pdf",
+          "titulo": "Edital FAPERJ Nº 26/2026 – Bolsa de Inovação Tecnológica (INT)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPPERJ_Nº_26_2026_–_Bolsa_de_Inovação_Tecnológica_(INT).pdf",
+        "sha256": "0a9fee06ec0a99388b88d1b9e27d0264bd63349f46907a65b0eac219d5b0d377",
+        "paginas": 19,
+        "caracteres": 48721
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_27_2026_–_Bolsa_de_Iniciação_Tecnológica_(IT).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 27/2026 – Bolsa de Iniciação Tecnológica (IT)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "27/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 27/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Objetivo geral: Estimular a formação de estudantes de graduação em Pesquisa, Desenvolvimento e Inovação (PD&I), por meio da concessão de Bolsas de Iniciação Tecnológica (IT), incentivando sua atuação em projetos de inovação desenvolvidos por Instituições Científicas, Tecnológicas e de Inovação (ICTs), Instituições de Ensino Superior (IES), Ambientes Promotores de Inovação e Micro, Pequenas e Médias Empresas (MPMEs), contribuindo para o fortalecimento do ecossistema de inovação, da transferência de tecnologia e da competitividade do Estado do Rio de Janeiro.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_27_2026_–_Bolsa_de_Iniciação_Tecnológica_(IT).pdf#page=1",
+        "trecho": "Objetivo geral: Estimular a formação de estudantes de graduação em Pesquisa, Desenvolvimento e Inovação (PD&I), por meio da concessão de Bolsas de Iniciação Tecnológica (IT), incentivando sua atuação em projetos de inovação desenvolvidos por Instituições Científicas, Tecnológicas e de Inovação (ICTs), Instituições de Ensino Superior (IES), Ambientes Promotores de Inovação e Micro, Pequenas e Médias Empresas (MPMEs), contribuindo para o fortalecimento do ecossistema de inovação, da transferência de tecnologia e da competitividade do Estado do Rio de Janeiro.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-09-21",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 21/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das propostas e indicação dos bolsistas online: 26/10/2026 a 26/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-26",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão das propostas e indicação dos bolsistas online: 26/10/2026 a 26/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_27_2026_–_Bolsa_de_Iniciação_Tecnológica_(IT).pdf",
+          "titulo": "Edital FAPERJ Nº 27/2026 – Bolsa de Iniciação Tecnológica (IT)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_27_2026_–_Bolsa_de_Iniciação_Tecnológica_(IT).pdf",
+        "sha256": "fd63c01918df0666fee568523858657ca8480005f5099a0e7786c40c58cb6a3c",
+        "paginas": 18,
+        "caracteres": 47752
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_30_2026_–_Programa_de_Apoio_a_Projetos_para_Manutenção_de_Biotérios_de_Pesquisa_NB-3.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 30/2026 – Programa de Apoio a Projetos para Manutenção de Biotérios de Pesquisa NB-3",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "30/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 30/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar a infra-estrutura de pesquisa científica e tecnológica nas Instituições de Ensino e Pesquisa sediadas no Estado do Rio de Janeiro, visando garantir a manutenção e adequação física de Biotérios Multiusuários de Nível de Biossegurança 3 (NB-3), sediados no Estado do Rio de Janeiro, que tenham como finalidade o desenvolvimento de projetos científicos e tecnológicos no campo das doenças infecciosas envolvendo manipulação de células e animais infectados e Organismos Geneticamente Modificados (OGM) de classe de risco 3.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_30_2026_–_Programa_de_Apoio_a_Projetos_para_Manutenção_de_Biotérios_de_Pesquisa_NB-3.pdf#page=1",
+        "trecho": "Apoiar a infra-estrutura de pesquisa científica e tecnológica nas Instituições de Ensino e Pesquisa sediadas no Estado do Rio de Janeiro, visando garantir a manutenção e adequação física de Biotérios Multiusuários de Nível de Biossegurança 3 (NB-3), sediados no Estado do Rio de Janeiro, que tenham como finalidade o desenvolvimento de projetos científicos e tecnológicos no campo das doenças infecciosas envolvendo manipulação de células e animais infectados e Organismos Geneticamente Modificados (OGM) de classe de risco 3.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do programa: 20/10/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 20/10/2026 a 13/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-13",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 20/10/2026 a 13/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_30_2026_–_Programa_de_Apoio_a_Projetos_para_Manutenção_de_Biotérios_de_Pesquisa_NB-3.pdf",
+          "titulo": "Edital FAPERJ Nº 30/2026 – Programa de Apoio a Projetos para Manutenção de Biotérios de Pesquisa NB-3",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_N°_30_2026_–_Programa_de_Apoio_a_Projetos_para_Manutenção_de_Biotérios_de_Pesquisa_NB-3.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ N° 30 2026 – Programa de Apoio a Projetos para Manutenção de Biotérios de Pesquisa NB-3",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_30_2026_–_Programa_de_Apoio_a_Projetos_para_Manutenção_de_Biotérios_de_Pesquisa_NB3_FAIXAS_A_e_B.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 30 2026 – Programa de Apoio a Projetos para Manutenção de Biotérios de Pesquisa NB3 FAIXAS A e B",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_30_2026_–_Programa_de_Apoio_a_Projetos_para_Manutenção_de_Biotérios_de_Pesquisa_NB-3.pdf",
+        "sha256": "63ee5a6c82449dc8acd44e21c3698a03cd1733af55076073169d4306c5f7e837",
+        "paginas": 21,
+        "caracteres": 51245
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_31_2026_–_Programa_de_Apoio_à_Infraestrutura_de_Biotérios_em_Instituições_de_Ensino_e_Pesquisa_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 31/2026 – Programa de Apoio à Infraestrutura de Biotérios em Instituições de Ensino e Pesquisa Sediadas no Estado do Rio de Janeiro",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "31/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 31/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar a melhoria e manutenção da infraestrutura de pesquisa científica e tecnológica em Instituições de Ensino e Pesquisa sediadas no Estado do Rio de Janeiro, visando garantir a modernização, adequação e o funcionamento de biotérios que tenham como finalidade a produção, manutenção ou utilização de animais em projetos de pesquisas científicas e tecnológicas",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_31_2026_–_Programa_de_Apoio_à_Infraestrutura_de_Biotérios_em_Instituições_de_Ensino_e_Pesquisa_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf#page=1",
+        "trecho": "Apoiar a melhoria e manutenção da infraestrutura de pesquisa científica e tecnológica em Instituições de Ensino e Pesquisa sediadas no Estado do Rio de Janeiro, visando garantir a modernização, adequação e o funcionamento de biotérios que tenham como finalidade a produção, manutenção ou utilização de animais em projetos de pesquisas científicas e tecnológicas",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do programa: 20/10/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 20/10/2026 a 13/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-13",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 20/10/2026 a 13/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_31_2026_–_Programa_de_Apoio_à_Infraestrutura_de_Biotérios_em_Instituições_de_Ensino_e_Pesquisa_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+          "titulo": "Edital FAPERJ Nº 31/2026 – Programa de Apoio à Infraestrutura de Biotérios em Instituições de Ensino e Pesquisa Sediadas no Estado do Rio de Janeiro",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_31_2026_–_Programa_de_Apoio_à_Infraestrutura_de_Biotérios_em_Instituições_de_Ensino_e_Pesquisa_Sediadas_no_RJ_-_2026.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 31 2026 – Programa de Apoio à Infraestrutura de Biotérios em Instituições de Ensino e Pesquisa Sediadas no RJ - 2026",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_31_2026_–_Programa_de_Apoio_à_Infraestrutura_de_Biotérios_em_Instituições_de_Ensino_e_Pesquisa_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 31 2026 – Programa de Apoio à Infraestrutura de Biotérios em Instituições de Ensino e Pesquisa Sediadas no Estado do Rio de Janeiro",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_31_2026_–_Programa_de_Apoio_à_Infraestrutura_de_Biotérios_em_Instituições_de_Ensino_e_Pesquisa_Sediadas_no_Estado_do_Rio_de_Janeiro.pdf",
+        "sha256": "7b77d8c2de6f34d74887db5083732a5b722839f275bb7c9a70bdf2fe94cabb08",
+        "paginas": 23,
+        "caracteres": 53176
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 32/2026 – Programa de Apoio a Projetos de Pesquisa na Área de Humanidades",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "32/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 32/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Estimular o fortalecimento de linhas de pesquisa nas áreas e subáreas de Ciências Humanas, Ciências Sociais Aplicadas e Linguística, Letras e Artes, por meio do financiamento de projetos de pesquisa que contribuam para o desenvolvimento da área no estado do Rio de Janeiro, com impacto científico, cultural, econômico, ambiental e/ou social",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades.pdf#page=1",
+        "trecho": "Estimular o fortalecimento de linhas de pesquisa nas áreas e subáreas de Ciências Humanas, Ciências Sociais Aplicadas e Linguística, Letras e Artes, por meio do financiamento de projetos de pesquisa que contribuam para o desenvolvimento da área no estado do Rio de Janeiro, com impacto científico, cultural, econômico, ambiental e/ou social",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 20/10/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-20",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 20/10/2026 a 10/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-10",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 20/10/2026 a 10/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "7000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades.pdf#page=7",
+        "trecho": "recursos alocados para o financiamento do presente Edital são da ordem de R$ 7.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades.pdf",
+          "titulo": "Edital FAPERJ Nº 32/2026 – Programa de Apoio a Projetos de Pesquisa na Área de Humanidades",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades_–_FAIXA_A.pdf",
+          "titulo": "Resultado Preliminar Edital Nº 32 2026 – Programa de Apoio a Projetos de Pesquisa na Área de Humanidades – FAIXA A",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades_–_FAIXA_B.pdf",
+          "titulo": "Resultado Preliminar Edital Nº 32 2026 – Programa de Apoio a Projetos de Pesquisa na Área de Humanidades – FAIXA B",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_32_2026_–_Programa_de_Apoio_a_Projetos_de_Pesquisa_na_Área_de_Humanidades.pdf",
+        "sha256": "1eb9327c4a12a60d2543c8a072da2d940a079cbce68aaf6023ed10622f5521ad",
+        "paginas": 21,
+        "caracteres": 48398
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_33_2026_–_Apoio_à_Divulgação_Científica_e_Popularização_da_Ciência_no_Estado_do_Rio_de_Janeiro.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 33/2026 – Apoio à Divulgação Científica e Popularização da Ciência no Estado do Rio de Janeiro",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "33/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 33/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar projetos que promovam a Divulgação Científica e a Popularização da Ciência voltados à democratização do conhecimento científico, à disseminação dos principais resultados de pesquisas desenvolvidas no estado, visando o fortalecimento da cultura científica da população fluminense, por meio do incentivo à inclusão, à diversidade, à acessibilidade e à articulação entre instituições e diferentes áreas do conhecimento.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_33_2026_–_Apoio_à_Divulgação_Científica_e_Popularização_da_Ciência_no_Estado_do_Rio_de_Janeiro.pdf#page=1",
+        "trecho": "Apoiar projetos que promovam a Divulgação Científica e a Popularização da Ciência voltados à democratização do conhecimento científico, à disseminação dos principais resultados de pesquisas desenvolvidas no estado, visando o fortalecimento da cultura científica da população fluminense, por meio do incentivo à inclusão, à diversidade, à acessibilidade e à articulação entre instituições e diferentes áreas do conhecimento.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-10-21",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Lançamento do Programa: 21/10/2026",
+        "observacao": "data de lançamento do edital"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-21",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 21/10/2026 a 10/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-10",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 21/10/2026 a 10/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_33_2026_–_Apoio_à_Divulgação_Científica_e_Popularização_da_Ciência_no_Estado_do_Rio_de_Janeiro.pdf",
+          "titulo": "Edital FAPERJ Nº 33/2026 – Apoio à Divulgação Científica e Popularização da Ciência no Estado do Rio de Janeiro",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_33_2026_–_Programa_de_Apoio_à_Divulgação_Científica_e_Popularização_da_Ciência_no_Estado_do_RJ_atualizado_em_07_12_26.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 33 2026 – Programa de Apoio à Divulgação Científica e Popularização da Ciência no Estado do RJ atualizado em 07 12 26",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Final_Edital_FAPERJ_Nº_33_2026_–_Programa_de_Apoio_à_Divulgação_Científica_e_Popularização_da_Ciência_no_RJ.pdf",
+          "titulo": "Resultado Final Edital FAPERJ Nº 33 2026 – Programa de Apoio à Divulgação Científica e Popularização da Ciência no RJ",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_33_2026_–_Apoio_à_Divulgação_Científica_e_Popularização_da_Ciência_no_Estado_do_Rio_de_Janeiro.pdf",
+        "sha256": "efdffa34f8cffcad99df724ec19ceea59b53f4acfecd172d2f2ed4db989e032c",
+        "paginas": 40,
+        "caracteres": 78778
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_34_2026_-_Programa_de_Apoio_à_Fixação_de_Doutores_no_RJ_–_Conhecimento_Brasil_PROFIX-RJ_–_FAPERJ_CNPq_CAPES.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 34/2026 - Programa de Apoio à Fixação de Doutores no Estado do Rio De Janeiro – Conhecimento Brasil / PROFIX-RJ – FAPERJ/CNPq/CAPES",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "34/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 34/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-23",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 23/10/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-23",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 23/10/2026 a 12/11/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-11-12",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 23/10/2026 a 12/11/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "16000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_34_2026_-_Programa_de_Apoio_à_Fixação_de_Doutores_no_RJ_–_Conhecimento_Brasil_PROFIX-RJ_–_FAPERJ_CNPq_CAPES.pdf#page=10",
+        "trecho": "recursos alocados para financiamento do presente edital são da ordem de R$ 16.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_34_2026_-_Programa_de_Apoio_à_Fixação_de_Doutores_no_RJ_–_Conhecimento_Brasil_PROFIX-RJ_–_FAPERJ_CNPq_CAPES.pdf",
+          "titulo": "Edital FAPERJ Nº 34/2026 - Programa de Apoio à Fixação de Doutores no Estado do Rio De Janeiro – Conhecimento Brasil / PROFIX-RJ – FAPERJ/CNPq/CAPES",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Resultado_Preliminar_Edital_FAPERJ_Nº_34_2026_–_Programa_de_Apoio_à_Fixação_de_Doutores_no_Estado_do_Rio_De_Janeiro_–_Conhecimento_Brasil_PROFIX-RJ_–_FAPERJ_CNPq_CAPES.pdf",
+          "titulo": "Resultado Preliminar Edital FAPERJ Nº 34 2026 – Programa de Apoio à Fixação de Doutores no Estado do Rio De Janeiro – Conhecimento Brasil PROFIX-RJ – FAPERJ CNPq CAPES",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_34_2026_-_Programa_de_Apoio_à_Fixação_de_Doutores_no_RJ_–_Conhecimento_Brasil_PROFIX-RJ_–_FAPERJ_CNPq_CAPES.pdf",
+        "sha256": "4c79969d052400b3e42ed5b417cccc6fc8b4d54a31cd5e8c31ecc2c478a9ca01",
+        "paginas": 27,
+        "caracteres": 66859
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "35/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 35/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar projetos de pesquisa científica, tecnológica e de inovação coordenados por pesquisadores contemplados no Programa Jovem Cientista do Nosso Estado (JCNE/FAPERJ), visando à atração de pesquisadores vinculados a instituições sediadas em países da América do Sul Apoiar projetos de pesquisa científica, tecnológica e de inovação desenvolvidos em cooperação entre pesquisadores do Estado do Rio de Janeiro e pesquisadores vinculados a instituições sediadas em países da América do Sul",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf#page=1",
+        "trecho": "Apoiar projetos de pesquisa científica, tecnológica e de inovação coordenados por pesquisadores contemplados no Programa Jovem Cientista do Nosso Estado (JCNE/FAPERJ), visando à atração de pesquisadores vinculados a instituições sediadas em países da América do Sul Apoiar projetos de pesquisa científica, tecnológica e de inovação desenvolvidos em cooperação entre pesquisadores do Estado do Rio de Janeiro e pesquisadores vinculados a instituições sediadas em países da América do Sul",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-11-04",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 04/11/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-05",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 05/11/2026 a 21/12/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-21",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 05/11/2026 a 21/12/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "3435000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf#page=8",
+        "trecho": "recursos alocados para financiamento do presente Edital são da ordem de R$ 3.435.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
+          "titulo": "Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Errata_1_Edital_FAPERJ_Nº_35_2026_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_em_04_12_2026.pdf",
+          "titulo": "Errata 1 Edital FAPERJ Nº 35 2026 Programa de Atração de Grupos de Pesquisa do Cone Sul em 04 12 2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.faperj.br/rp/downloads/Errata_2_Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_em_04_12_2026.pdf",
+          "titulo": "Errata 2 Edital FAPERJ Nº 35 2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul em 04 12 2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
+        "sha256": "85200ec20730e3261049383ff7bb616d77c48a1d73f38cff04f3a55ea569dd60",
+        "paginas": 46,
+        "caracteres": 117970
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_36_2026_–_Bolsa_de_Iniciação_Científica_(IC).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 36/2026 – Bolsa de Iniciação Científica (IC)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "36/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 36/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Estimular pesquisadores produtivos a envolverem estudantes de graduação nas atividades científica, tecnológica, profissional e/ou artístico-cultural",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_36_2026_–_Bolsa_de_Iniciação_Científica_(IC).pdf#page=1",
+        "trecho": "Estimular pesquisadores produtivos a envolverem estudantes de graduação nas atividades científica, tecnológica, profissional e/ou artístico-cultural",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-11-19",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 19/11/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-19",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 19/11/2026 a 18/12/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-18",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: 19/11/2026 a 18/12/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "8400000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_36_2026_–_Bolsa_de_Iniciação_Científica_(IC).pdf#page=10",
+        "trecho": "recursos alocados para financiamento do PROGRAMA BOLSA DE INICIAÇÃO CIENTÍFICA 2026 são da ordem de R$ 8.400.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_36_2026_–_Bolsa_de_Iniciação_Científica_(IC).pdf",
+          "titulo": "Edital FAPERJ Nº 36/2026 – Bolsa de Iniciação Científica (IC)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_36_2026_–_Bolsa_de_Iniciação_Científica_(IC).pdf",
+        "sha256": "a109f68ef5725bf171dc7138ba11acb0062bb798c650ca1fea80b3a80b2afc23",
+        "paginas": 24,
+        "caracteres": 42978
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "37/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 37/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Incentivar os Programas de Pós-graduação Stricto sensu Sediados no Estado do Rio de Janeiro de (conceitos 4, 5, 6 ou 7 pela Capes), mediante a concessão de bolsas especiais a doutores seniores (mais de cinco anos de titulação contados a partir da data de lançamento do edital) com destacado desempenho acadêmico (avaliado por meio de publicações, prêmios obtidos, tempo médio de titulação e conceito do Programa de Pós-graduação de origem)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf#page=1",
+        "trecho": "Incentivar os Programas de Pós-graduação Stricto sensu Sediados no Estado do Rio de Janeiro de (conceitos 4, 5, 6 ou 7 pela Capes), mediante a concessão de bolsas especiais a doutores seniores (mais de cinco anos de titulação contados a partir da data de lançamento do edital) com destacado desempenho acadêmico (avaliado por meio de publicações, prêmios obtidos, tempo médio de titulação e conceito do Programa de Pós-graduação de origem)",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-12-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 03/12/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-12-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 03/12/2026 até 14/01/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-14",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 03/12/2026 até 14/01/2027",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "6864000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf#page=14",
+        "trecho": "recursos alocados para financiamento do PROGRAMA BOLSA DE PÓS-DOUTORADO SÊNIOR 2026 são da ordem de R$6.864.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf",
+          "titulo": "Edital FAPERJ Nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf",
+        "sha256": "195d55cf0f76c46e002e2e0523990e4b6793c51d06340de43538450e41fbaca8",
+        "paginas": 31,
+        "caracteres": 46156
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_38_2026_–_Programa_Apoio_à_Instituição_Estadual_de_Educação_Superior_a_Distância_e_Divulgação_Científica_–_CECIERJ_–_CEDERJ.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 38/2026 – Apoio à Instituição Estadual de Ensino Superior a Distância e Divulgação Científica – CECIERJ/CEDERJ",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "38/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 38/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar a modernização da oferta de cursos no Estado do Rio de Janeiro, por meio de projetos apresentados por pesquisadores com vínculo empregatício/funcional na Fundação Centro de Ciências e Educação Superior a Distância do Estado do Rio de Janeiro - CECIERJ, consorciados com o Centro de Educação Superior a Distância do Estado do Rio de Janeiro - CEDERJ",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_38_2026_–_Programa_Apoio_à_Instituição_Estadual_de_Educação_Superior_a_Distância_e_Divulgação_Científica_–_CECIERJ_–_CEDERJ.pdf#page=1",
+        "trecho": "Apoiar a modernização da oferta de cursos no Estado do Rio de Janeiro, por meio de projetos apresentados por pesquisadores com vínculo empregatício/funcional na Fundação Centro de Ciências e Educação Superior a Distância do Estado do Rio de Janeiro - CECIERJ, consorciados com o Centro de Educação Superior a Distância do Estado do Rio de Janeiro - CEDERJ",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-12-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 03/12/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-12-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 03/12/2026 a 10/12/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-10",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 03/12/2026 a 10/12/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "5000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_38_2026_–_Programa_Apoio_à_Instituição_Estadual_de_Educação_Superior_a_Distância_e_Divulgação_Científica_–_CECIERJ_–_CEDERJ.pdf#page=6",
+        "trecho": "recursos alocados para financiamento do presente Edital são da ordem de R$ 5.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_38_2026_–_Programa_Apoio_à_Instituição_Estadual_de_Educação_Superior_a_Distância_e_Divulgação_Científica_–_CECIERJ_–_CEDERJ.pdf",
+          "titulo": "Edital FAPERJ Nº 38/2026 – Apoio à Instituição Estadual de Ensino Superior a Distância e Divulgação Científica – CECIERJ/CEDERJ",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_38_2026_–_Programa_Apoio_à_Instituição_Estadual_de_Educação_Superior_a_Distância_e_Divulgação_Científica_–_CECIERJ_–_CEDERJ.pdf",
+        "sha256": "7ebab5a7d2590a3294a70f31fa51c870b07c4240001f5c87cc9bd50ecb8b72bc",
+        "paginas": 18,
+        "caracteres": 46036
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "faperj",
+      "url_origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_39_2026_–_Programa_de_Apoio_à_Melhoria_da_Infraestrutura_dos_Polos_–_CECIERJ_-_CEDERJ.pdf",
+      "titulo": {
+        "valor": "Edital FAPERJ Nº 39/2026 – Programa de Apoio à Melhoria da Infraestrutura dos Polos CECIERJ/CEDERJ",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro (FAPERJ)",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "39/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Nº 39/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Apoiar a recuperação, a adequação e a modernização da infraestrutura dos polos da rede Cecierj/Cederj no Estado do Rio de Janeiro, e da infraestrutura de apoio, com vistas à melhoria das condições de oferta da educação superior a distância.",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_39_2026_–_Programa_de_Apoio_à_Melhoria_da_Infraestrutura_dos_Polos_–_CECIERJ_-_CEDERJ.pdf#page=1",
+        "trecho": "Apoiar a recuperação, a adequação e a modernização da infraestrutura dos polos da rede Cecierj/Cederj no Estado do Rio de Janeiro, e da infraestrutura de apoio, com vistas à melhoria das condições de oferta da educação superior a distância.",
+        "observacao": "primeiro objetivo declarado no edital"
+      },
+      "data_publicacao": {
+        "valor": "2026-12-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Publicação em D.O.: 03/12/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-12-03",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 03/12/2026 a 10/12/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-10",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/?id=28.5.7",
+        "trecho": "Submissão de propostas online: de 03/12/2026 a 10/12/2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "5000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_39_2026_–_Programa_de_Apoio_à_Melhoria_da_Infraestrutura_dos_Polos_–_CECIERJ_-_CEDERJ.pdf#page=6",
+        "trecho": "recursos alocados para financiamento do presente Edital são da ordem de R$ 5.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_39_2026_–_Programa_de_Apoio_à_Melhoria_da_Infraestrutura_dos_Polos_–_CECIERJ_-_CEDERJ.pdf",
+          "titulo": "Edital FAPERJ Nº 39/2026 – Programa de Apoio à Melhoria da Infraestrutura dos Polos CECIERJ/CEDERJ",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_39_2026_–_Programa_de_Apoio_à_Melhoria_da_Infraestrutura_dos_Polos_–_CECIERJ_-_CEDERJ.pdf",
+        "sha256": "ce6ed86ec0c0243b16effcd140397133ab7f36c00d25393a747c555d5135ff19",
+        "paginas": 17,
+        "caracteres": 44245
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    }
+  ],
+  "erros": [],
+  "avisos": []
+}

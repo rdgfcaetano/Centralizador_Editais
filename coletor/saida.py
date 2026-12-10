@@ -1,4 +1,4 @@
-"""Gravação temporária dos resultados em JSON para inspeção da coleta."""
+"""Gravação dos resultados em JSON: o arquivo serve para inspeção e é a entrada do importador do banco."""
 
 import json
 from collections import Counter
@@ -21,17 +21,24 @@ def resumir(editais: list[Edital]) -> dict:
     }
 
 
-def salvar_json(resultado: ResultadoColeta, pasta: Path, inicio: datetime, fim: datetime) -> Path:
+def salvar_json(
+    resultado: ResultadoColeta, pasta: Path, inicio: datetime, fim: datetime, execucao: str | None = None
+) -> Path:
     """Grava o resultado em `<pasta>/<fonte>-<AAAAMMDDTHHMMSS>.json` e retorna o caminho."""
     pasta.mkdir(parents=True, exist_ok=True)
     caminho = pasta / f"{resultado.fonte}-{inicio:%Y%m%dT%H%M%S}.json"
     dados = {
         "fonte": resultado.fonte,
+        "execucao": execucao,  # identifica as linhas desta coleta em coletor/logs/
         "url_fonte": resultado.url_fonte,
+        "cadastro": asdict(resultado.cadastro),
+        "opcoes": {"detalhes": resultado.detalhes, "ler_pdf": resultado.ler_pdf},
         "situacao": resultado.situacao,
         "iniciada_em": inicio.isoformat(timespec="seconds"),
         "concluida_em": fim.isoformat(timespec="seconds"),
         "total": len(resultado.editais),
+        "processados": resultado.processados,
+        "itens_com_falha": resultado.itens_com_falha,
         "resumo": resumir(resultado.editais),
         "editais": [asdict(e) for e in resultado.editais],
         "erros": resultado.erros,

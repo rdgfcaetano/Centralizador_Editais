@@ -25,3 +25,8 @@ Thumbs.db
 # Resultados e logs locais do coletor (um exemplo versionado fica em coletor/exemplos/)
 coletor/saida/
 coletor/logs/
+coletor/cache/
+
+# Build da interface (recriado por `npm run build` em frontend/)
+frontend/dist/
+*.tsbuildinfo

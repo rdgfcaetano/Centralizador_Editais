@@ -3,6 +3,7 @@
 import { after, test } from "node:test";
 import assert from "node:assert/strict";
 import { prisma } from "../src/db.js";
+import { normalizarTitulo, normalizarUrl } from "../src/persistencia/normalizacao.js";
 
 class Desfazer extends Error {}
 
@@ -15,6 +16,11 @@ async function emTransacao(fn) {
   } catch (error) {
     if (!(error instanceof Desfazer)) throw error;
   }
+}
+
+// Chaves de comparação obrigatórias desde a Sprint 5, calculadas como no importador.
+function chaves(titulo, urlOrigem) {
+  return { tituloNormalizado: normalizarTitulo(titulo), urlOrigemNormalizada: normalizarUrl(urlOrigem) };
 }
 
 async function criarInstituicao(tx) {
@@ -44,6 +50,7 @@ test("representa um edital com um ou mais documentos", () =>
       data: {
         titulo: "Edital de teste",
         urlOrigem: "https://teste.invalid/edital",
+        ...chaves("Edital de teste", "https://teste.invalid/edital"),
         fonte: {
           create: { instituicaoId: instituicao.id, nome: "Fonte", url: "https://teste.invalid/fonte" },
         },
@@ -68,6 +75,7 @@ test("mantém ausentes os campos desconhecidos", () =>
       data: {
         titulo: "Edital mínimo",
         urlOrigem: "https://teste.invalid/minimo",
+        ...chaves("Edital mínimo", "https://teste.invalid/minimo"),
         fonte: {
           create: { instituicaoId: instituicao.id, nome: "Fonte", url: "https://teste.invalid/fonte" },
         },
@@ -101,6 +109,7 @@ test("aceita os estados de validação atribuídos pelo coletor", () =>
           fonteId: fonte.id,
           titulo: `Edital ${estadoValidacao}`,
           urlOrigem: `https://teste.invalid/${estadoValidacao}`,
+          ...chaves(`Edital ${estadoValidacao}`, `https://teste.invalid/${estadoValidacao}`),
           estadoValidacao,
         },
       });
@@ -142,6 +151,7 @@ test("restrições de valores rejeitam dados inconsistentes", async (t) => {
       data: {
         titulo: "Edital",
         urlOrigem: "https://teste.invalid/edital",
+        ...chaves("Edital", "https://teste.invalid/edital"),
         ...dados,
         fonte: {
           create: { instituicaoId: instituicao.id, nome: "Fonte", url: "https://teste.invalid/fonte" },
@@ -179,6 +189,7 @@ test("excluir um edital remove seus documentos", () =>
       data: {
         titulo: "Edital",
         urlOrigem: "https://teste.invalid/edital",
+        ...chaves("Edital", "https://teste.invalid/edital"),
         fonte: {
           create: { instituicaoId: instituicao.id, nome: "Fonte", url: "https://teste.invalid/fonte" },
         },

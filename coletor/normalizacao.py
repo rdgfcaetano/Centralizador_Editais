@@ -6,6 +6,8 @@ from datetime import date
 from decimal import Decimal
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
+from bs4 import Tag
+
 _INVISIVEIS = re.compile("[​‌‍⁠﻿­]")
 
 # Ligaduras tipográficas e glifos que alguns PDFs (fonte Calibri) exportam no lugar de "ti" e "tí":
@@ -46,6 +48,20 @@ def limpar_texto(texto: str | None) -> str | None:
         return None
     linhas = (limpar_titulo(linha) for linha in texto.splitlines())
     return "\n".join(linha for linha in linhas if linha) or None
+
+
+def marcar_linhas(elemento: Tag, blocos: tuple[str, ...]) -> None:
+    """Altera `elemento` para que seu texto tenha uma linha por `<br>` e por elemento de `blocos`.
+
+    As quebras de linha do código-fonte não aparecem na página e viram espaços.
+    """
+    for texto in elemento.find_all(string=True):
+        if "\n" in texto or "\r" in texto:
+            texto.replace_with(type(texto)(re.sub(r"[\r\n]+", " ", texto)))
+    for quebra in elemento.find_all("br"):
+        quebra.replace_with("\n")
+    for bloco in elemento.find_all(blocos):
+        bloco.append("\n")
 
 
 def normalizar_url(href: str | None, base: str) -> str | None:

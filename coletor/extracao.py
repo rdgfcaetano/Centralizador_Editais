@@ -30,10 +30,14 @@ PDF_VALOR_GLOBAL = re.compile(
     re.IGNORECASE,
 )
 
+# A ordem importa: "Alteração do Resultado" é resultado, "Edital nº 17/2026 - Prorrogação" altera o
+# edital, e "Edital nº 13/2026 - Lista de Inscritos" não é o edital, embora comece por "Edital".
 _TIPOS_DOCUMENTO = (
-    (re.compile(r"retifica|errata", re.IGNORECASE), "RETIFICACAO"),
     (re.compile(r"resultado", re.IGNORECASE), "RESULTADO"),
+    (re.compile(r"\b(?:lista(?:gem)?|rela[çc][ãa]o)\b.*\b(?:inscri|projetos|programas)", re.IGNORECASE), "OUTRO"),
+    (re.compile(r"retifica|errata|altera[çc][ãa]o|prorroga", re.IGNORECASE), "RETIFICACAO"),
     (re.compile(r"anexo", re.IGNORECASE), "ANEXO"),
+    (re.compile(r"termo de outorga|\bmodelo\b|declara[çc][ãa]o de", re.IGNORECASE), "OUTRO"),
     (re.compile(r"^(?:chamada|edital)\b", re.IGNORECASE), "EDITAL"),
 )
 EXTENSOES_DOCUMENTO = (".pdf", ".doc", ".docx", ".odt", ".xls", ".xlsx", ".ods", ".zip")
@@ -86,10 +90,10 @@ def _primeira_data(datas: dict, fonte: str) -> Campo:
     return campo
 
 
-def extrair_valor_global(pdf: TextoPdf) -> Campo:
+def extrair_valor_global(pdf: TextoPdf, padrao: re.Pattern = PDF_VALOR_GLOBAL) -> Campo:
     """Valor global dos recursos; sem valor se o PDF citar mais de um (por exemplo, um por linha)."""
     valores = {}
-    for encontrado in pdf.buscar(PDF_VALOR_GLOBAL):
+    for encontrado in pdf.buscar(padrao):
         valores.setdefault(interpretar_valor(encontrado.group(1)), encontrado)
     valores.pop(None, None)
     if not valores:
@@ -109,9 +113,9 @@ def extrair_valor_global(pdf: TextoPdf) -> Campo:
 def conciliar(pagina: Campo, pdf: Campo, rotulo: str) -> Campo:
     """Combina o valor da página com o do PDF.
 
-    A página é preferida porque é atualizada com as retificações; se os dois divergirem, o campo
-    fica incerto e a observação registra as duas versões. Um campo já incerto na página continua
-    incerto, com o valor do PDF acrescentado à observação.
+    Se os dois divergirem, vale a página, que é onde saem as prorrogações (o PDF é a versão
+    original); a observação registra as duas versões. Um campo já incerto na página
+    continua incerto, com o valor do PDF acrescentado à observação.
     """
     if pagina.situacao == INCERTO:
         if pdf.situacao != AUSENTE:
@@ -121,15 +125,19 @@ def conciliar(pagina: Campo, pdf: Campo, rotulo: str) -> Campo:
         if pagina.valor == pdf.valor:
             pagina.observacao = f"confirmado no PDF ({pdf.origem})"
             return pagina
-        pagina.situacao = INCERTO
         pagina.observacao = (
             f"{rotulo} diverge: a página informa {_formatar(pagina.valor)} e o PDF ({pdf.origem}) "
-            f"informa {_formatar(pdf.valor)}; pode haver retificação"
+            f"informa {_formatar(pdf.valor)}; possível prorrogação"
         )
         return pagina
     if pagina.situacao == ENCONTRADO:
         return pagina
     return pdf if pdf.situacao != AUSENTE else pagina
+
+
+def divergencia(pagina: Campo, pdf: Campo) -> bool:
+    """Se a página e o PDF trazem, sem ambiguidade em nenhum dos dois, valores diferentes."""
+    return pagina.situacao == pdf.situacao == ENCONTRADO and pagina.valor != pdf.valor
 
 
 def classificar_documento(titulo: str | None) -> str:

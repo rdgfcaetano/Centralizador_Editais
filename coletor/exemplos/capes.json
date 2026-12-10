@@ -1,0 +1,3578 @@
+{
+  "fonte": "capes",
+  "url_fonte": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+  "cadastro": {
+    "nome": "Editais e resultados CAPES",
+    "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes/",
+    "instituicao": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+    "sigla": "CAPES",
+    "site_url": "https://www.gov.br/capes/pt-br"
+  },
+  "opcoes": {
+    "detalhes": true,
+    "ler_pdf": true
+  },
+  "situacao": "sucesso",
+  "iniciada_em": "2026-12-10T13:16:02-03:00",
+  "concluida_em": "2026-12-10T13:17:03-03:00",
+  "total": 32,
+  "resumo": {
+    "campos": {
+      "titulo": {
+        "encontrado": 32,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "instituicao": {
+        "encontrado": 32,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "numero": {
+        "encontrado": 2,
+        "incerto": 29,
+        "ausente": 1
+      },
+      "descricao": {
+        "encontrado": 31,
+        "incerto": 0,
+        "ausente": 1
+      },
+      "data_publicacao": {
+        "encontrado": 25,
+        "incerto": 0,
+        "ausente": 7
+      },
+      "data_inicio_inscricoes": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 32
+      },
+      "data_fim_inscricoes": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 32
+      },
+      "valor_global": {
+        "encontrado": 4,
+        "incerto": 0,
+        "ausente": 28
+      }
+    },
+    "estados_validacao": {
+      "REQUER_REVISAO": 30,
+      "INCOMPLETO": 2
+    }
+  },
+  "editais": [
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+      "titulo": {
+        "valor": "Programa Cátedra Jorge Amado",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "11/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Programa Cátedra Jorge Amado financia a seleção de bolsistas nas modalidades Cátedra e Professor Visitante no Brasil para promover a colaboração em educação e pesquisa entre Cuba e o Brasil, assim como em aperfeiçoar o conhecimento sobre o Brasil em Cuba, conforme as diretrizes constantes no Acordo de cooperação entre a CAPES e a Universidade de Havana (UH).",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-04-23",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+        "trecho": "23/04/2026 Edital nº 11/2026 - Programa Cátedra Jorge Amado",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 11/2026 - Programa Cátedra Jorge Amado",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2666388_5Modelo_carta_do_orientador_brasileiro___proficiencia.pdf/@@display-file/file",
+          "titulo": "Modelo carta do orientador brasileiro proficiência",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_Edital_2746912_6Declaracao_Fluencia_Orient_Brasileiro_2.pdf/@@display-file/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2666390_6Modelo_carta_do_orientador_estrangeiro___proficiencia.pdf/@@display-file/file",
+          "titulo": "Modelo carta do orientador estrangeiro proficiência",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2666499_Anexo_VII_Termo_evento_catedra.pdf/@@display-file/file",
+          "titulo": "Termo evento cátedra",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2666367_TERMO_DE_OUTORGA_E_ACEITE_DE_BOLSA__r1.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga Bolsa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2666384_3Termo_de_Outorga_PVE__exterior_brasil_.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga PVE exterior",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file",
+        "sha256": "80e4e43717472b245413b83f971218f03271a5cc4c47eb39739e9c8721c778a8",
+        "paginas": 21,
+        "caracteres": 69521
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+      "titulo": {
+        "valor": "Programa Capes/MES-Cuba - Projetos",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "12/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Informamos que a Capes passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-04-23",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+        "trecho": "23/04/2026 Edital nº 12/2026 - Programa CAPES/MES-CUBA - Projetos",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2857109_lista_de_inscritos_projetos.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos do Edital nº 12/2026 - Programa CAPES/MES-CUBA - Projetos",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-07-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2850452_sei_2849222_edital_n__12_2026___alteracao-1.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 12/2026 - Programa CAPES/MES-CUBA - Projetos",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-07-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/25052026_Edital_2826296_SEI_2825183_Edital_12_2026___ALTERACAO.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 12/2026 - Programa CAPES/MES-CUBA - Projetos",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-05-25"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806973_SEI_2806062_Edital_12_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 12/2026 - Programa CAPES/MES-CUBA - Projetos",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2634042_Termo_de_outorga_e_aceite_de_projeto_r.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga e Aceite Projeto",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2634043_TERMO_DE_OUTORGA_E_ACEITE_DE_BOLSA_r.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga e aceite de Bolsa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2634046_Modelo_de_Projeto_de_Pesquisa.pdf/@@display-file/file",
+          "titulo": "Modelo de Projeto de Pesquisa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2634047_Declaracao_Fluencia_Orient_Brasileiro_2.pdf/@@display-file/file",
+          "titulo": "Declaração Fluência orientador brasileiro",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2639218_Termo_de_Outorga_PVE__exterior_brasil_r.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga PVE exterior",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-23"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806973_SEI_2806062_Edital_12_2026.pdf/@@display-file/file",
+        "sha256": "85a41509c2afa3b2dc82d0ed572019c4dbd69281d1e9e27b015685eb20f6cdfd",
+        "paginas": 25,
+        "caracteres": 85723
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+      "titulo": {
+        "valor": "Programa Capes/MES/Cuba - Docentes",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "13/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Informamos que a Capes passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-08",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+        "trecho": "08/07/2026 Edital nº 13/2026 - Lista de Inscritos, formarto",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2854147_lista_de_inscritos_docentes.pdf/@@display-file/file",
+          "titulo": "Edital nº 13/2026 - Lista de Inscritos, formarto",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-08"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2850494_sei_2849670_edital_n__13_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 13/2026 - Programa CAPES/MES-CUBA - Docentes",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-07-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/25052026_Edital_2826299_SEI_2825184_Edital_13_2026___ALTERACAO.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 13/2026 - Programa CAPES/MES-CUBA - Docentes",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-05-25"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806981_SEI_2806195_Edital_13_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 13/2026 - Programa CAPES/MES-CUBA - Docentes",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-04-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/342014-47-2013-mes-cuba-docentes-resultado-xls/@@download/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2014-04-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/342014-47-2013-mes-cuba-docentes-resultado-pdf/@@display-file/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2014-04-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/edital-047-2013-mes-cuba-docentes-doc/@@download/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2013-07-12"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/edital-047-2013-mes-cuba-docentes-pdf/@@display-file/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2013-07-12"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/edital-047-2013-mes-cuba-docentes-sxw/@@download/file",
+          "titulo": "SXW 90kb",
+          "tipo": "OUTRO",
+          "data_publicacao": "2013-07-12"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2854147_lista_de_inscritos_docentes.pdf/@@display-file/file",
+        "sha256": "97564e1bc5f8e7e81444f801bfba64d076fba19b2a49e8187116af92b8d933ed",
+        "paginas": 2,
+        "caracteres": 2419
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+      "titulo": {
+        "valor": "Prêmio CAPES de Tese",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O Prêmio CAPES de Tese reconhece os melhores trabalhos de conclusão de doutorado defendidos em programas de pós-graduação brasileiros de acordo com os seguintes critérios: originalidade do trabalho, relevância para o desenvolvimento científico, tecnológico, cultural, social e de inovação e o valor agregado pelo sistema educacional ao candidato.\nCriado em 2005 e entregue pela primeira vez em 2006, ele abrange todas as áreas de conhecimento que têm um representante na avaliação da pós-graduação stricto sensu. Um dos objetivos da iniciativa é aumentar a visibilidade das ações positivas e indutoras da CAPES na pós-graduação brasileira.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/premios/premio-capes-de-tese",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "página de programa sem edital vigente identificado; documentos não associados",
+        "campo essencial ausente: data_fim_inscricoes"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
+      "titulo": {
+        "valor": "Probral",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "8/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Programa CAPES/PROBRAL, desenvolvido em parceria com o Serviço Alemão de Intercâmbio Acadêmico (DAAD), tem por finalidade ampliar a cooperação entre programas de pós-graduação de Instituições de Ensino Superior (IES) do Brasil e da Alemanha, visando o desenvolvimento e publicação de pesquisas de maior impacto acadêmico.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-04-01",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/probral",
+        "trecho": "01/04/2026 Edital CAPES/DAAD Probral nº 08/2026",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2841542_lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Lista de Inscritos - Edital nº 08/2026",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-06-26"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13042026_Edital_2801456_SEI_2800616_Edital_8_2026.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital CAPES/DAAD Probral nº 08/2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-04-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2795382_SEI_2794361_Edital_8__de_2026.pdf/@@display-file/file",
+          "titulo": "Edital CAPES/DAAD Probral nº 08/2026",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-04-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2484758_2Modelo_Termo_de_Outorga_Bolsista__1_.pdf/@@display-file/file",
+          "titulo": "Anexo - Termo de Outorga Bolsista",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-04-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2484757_Anexo_III_Termo_de_Outorga_e_Aceite_de_Projeto.pdf/@@display-file/file",
+          "titulo": "Anexo - Termo de Outorga e Aceite de Projeto",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-04-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/10042023_Edital_1905412_Modelo_de_Projeto_de_Pesquisa.pdf/@@display-file/file",
+          "titulo": "Anexo V - Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-04-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2484761_Modelo_de_Projeto_de_Pesquisa.pdf/@@display-file/file",
+          "titulo": "Anexo - Modelo de Projeto de Pesquisa",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-04-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2484762_6Declaracao_Fluencia_Orient_Brasileiro_2.pdf/@@display-file/file",
+          "titulo": "Anexo - Declaração de Reconhecimento da Fluência Orientador Brasileiro",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-04-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2484763_7Anexo_VII.pdf/@@display-file/file",
+          "titulo": "Anexo - Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-04-01"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/01042026_Edital_2795382_SEI_2794361_Edital_8__de_2026.pdf/@@display-file/file",
+        "sha256": "b13aea3278a9b7d185e4cbe45bd6e3d787d67e09ebb4891a3245e0c17f6a094e",
+        "paginas": 22,
+        "caracteres": 77487
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+      "titulo": {
+        "valor": "Programa CAPES/Cofecub",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "7/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Informamos que a CAPES passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-04-13",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+        "trecho": "13/04/2026 Edital nº 07/2026 - CAPES/Cofecub",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Lista_Listagem_2841501_Lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos no Edital n° 7/2026 - Programa CAPES/COFECUB",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-06-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2832325_EDITAL_7_2026___ALTERACAO.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital nº 07/2026 - CAPES/Cofecub",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-06-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13042026_Edital_2801443_SEI_2800633_Edital_7_2026.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital nº 07/2026 - CAPES/Cofecub",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-04-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_EDITAL72026CAPESCOFECUB.pdf/@@display-file/file",
+          "titulo": "Edital nº 07/2026 - CAPES/Cofecub",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-04-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_Edital_2746912_6Declaracao_Fluencia_Orient_Brasileiro_2.pdf/@@display-file/file",
+          "titulo": "Declaração fluência brasileiro",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-30"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_Edital_2746907_1Termo_de_Outorga_e_Aceite_de_Projeto.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga e Aceite Projeto",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-30"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_Edital_2746913_7Anexo_VII.pdf/@@display-file/file",
+          "titulo": "Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-30"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_Edital_2746908_2Modelo_Termo_de_Outorga_Bolsista.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga Bolsista",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-30"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_Edital_2746911_5Modelo_de_Projeto_de_Pesquisa.pdf/@@display-file/file",
+          "titulo": "Modelo de Projeto de Pesquisa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-30"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/30032026_EDITAL72026CAPESCOFECUB.pdf/@@display-file/file",
+        "sha256": "7e8fd029376a8c6e02264676862a2735ba22b79d3ad77c1a1c510afc081497b8",
+        "paginas": 25,
+        "caracteres": 82329
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+      "titulo": {
+        "valor": "Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "6/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Contribuir para a redução das assimetrias regionais no âmbito do Sistema Nacional de Pós-Graduação (SNPG) com foco na formação, fixação e internacionalização de recursos humanos de alto nível para o desenvolvimento de pesquisa e inovação, produção científica e fortalecimento de redes de colaboração em eixos estratégicos prioritários que promovam soluções sustentáveis e inclusivas para os desafios da Amazônia Legal.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-03-20",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+        "trecho": "20/03/2026 Edital nº 06/2026 Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "114861794.40",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/20032026_Edital_2787827_SEI_2787352_Edital_6_2026.pdf/@@display-file/file#page=9",
+        "trecho": "valor global estimado de R$ 114.861.794,40",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2925238_sei_2924200_edital_n__6_2026.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 6/2026 Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-11-10"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2879953_alteracao_edital_6_2026.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 6/2026 Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-08-18"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/20032026_Edital_2787827_SEI_2787352_Edital_6_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 06/2026 Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-20"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/20032026_Edital_2787827_SEI_2787352_Edital_6_2026.pdf/@@display-file/file",
+        "sha256": "b2ee9f6152c007e6c432ada411a23e4f8db571501e1f6757e8761b510c54ee38",
+        "paginas": 17,
+        "caracteres": 60082
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+      "titulo": {
+        "valor": "Programa CAPES/PURDUE para projetos conjuntos de pesquisa",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "5/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O programa CAPES/Universidade de Purdue para projetos conjuntos de pesquisa tem por objeto a seleção de projetos conjunto de pesquisa, desenvolvidos por grupos brasileiros e estadunidenses vinculados a Instituições de Ensino Superior ou de Pesquisa, com o intuito de apoiar e fomentar o intercâmbio científico entre grupos de pesquisa e desenvolvimento brasileiros e da Universidade de Purdue.\nTipo de programa\nProjeto conjunto de pesquisa\nObjetivo\nI - aprofundar a cooperação acadêmica entre instituições de ensino superior brasileiras e a Universidade de Purdue;\nII - aprofundar a cooperação entre pesquisadores e educadores de instituições de pesquisa e ensino superior no Brasil e seus pares na Universidade de Purdue;\nIII - contribuir para a mobilidade de professores, pesquisadores e estudantes de pós-graduação entre a Universidade de Purdue e as instituições de ensino superior brasileiras;\nIV - apoiar projetos conjuntos de pesquisa desenvolvidos por grupos brasileiros e da Universidade de Purdue; e\nV - incentivar a criação de redes de pesquisa.\nModalidade de bolsas e benefícios\nMissão de trabalho\nBenefícios:\nA duração de uma missão de trabalho não poderá ser inferior a 7 (sete) ou superior a 10 (dez) dias, com os valores dos benefícios estabelecidos pelas normas vigentes.\nBolsa\nModalidades:\nBenefícios:\nRecurso de custeio: recursos concedidos por ano de projeto, não cumulativos, com vistas ao custeio de despesas com materiais de consumo.\nDuração máxima de financiamento do projeto: 4 anos.\nInscrição\nCalendário",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-03-09",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+        "trecho": "09/03/2026 Edital nº 5/2026 - Programa CAPES - PURDUE de Projetos conjuntos de pesquisa",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2930517_sei_2929327_edital_5_2026___resultado_final.pdf/@@display-file/file",
+          "titulo": "Resultado Final - Edital nº 5/2026 - Programa CAPES - PURDUE de Projetos conjuntos de pesquisa",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-18"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Lista_Listagem_2841625_Lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos do Edital nº 5/2026 - Programa CAPES - PURDUE de Projetos conjuntos de pesquisa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-06-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/15042026_Edital_2803256_SEI_2801466_Edital_5__de_2026.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital nº 5/2026 - Programa CAPES - PURDUE de Projetos conjuntos de pesquisa",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-04-15"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2780596_SEI_2779319_Edital_5__de_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 5/2026 - Programa CAPES - PURDUE de Projetos conjuntos de pesquisa",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2727058_TERMO_DE_OUTORGA_E_ACEITE_DE_BOLSA.pdf/@@display-file/file",
+          "titulo": "Edital nº 5/2026 - Termo de Outorga e Aceite de Bolsa",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2727057_Termo_de_outorga_e_aceite_de_projeto.pdf/@@display-file/file",
+          "titulo": "Edital nº 5/2026 - Termo de Outorga e Aceite de projeto",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/17092029_Anexo_III_LetterofRecommendationForm_SEI_n_2372884.pdf/@@display-file/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/17092024_Anexo_IV_Regulamento_para_Bolsas_no_Exterior.pdf/@@display-file/file",
+          "titulo": null,
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2727061_Modelo_de_Projeto_de_Pesquisa.pdf/@@display-file/file",
+          "titulo": "Edital nº 5/2026 - Modelo Projeto de Pesquisa",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2727062_Declaracao_Fluencia_Orient_Brasileiro.pdf/@@display-file/file",
+          "titulo": "Edital nº 5/2026 - Declaração de Reconhecimento da Fluência Linguística Instituição Brasileira",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2727063_Anexo_VII___Declaracao_de_Fluencia_Orientador_Estrangeiro.pdf/@@display-file/file",
+          "titulo": "Edital nº 5/2026 - Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-03-09"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09032026_Edital_2780596_SEI_2779319_Edital_5__de_2026.pdf/@@display-file/file",
+        "sha256": "c5436cb6a087d83903acd87fcea8b2366afb861f817de86e334804ffa5dc92fe",
+        "paginas": 23,
+        "caracteres": 80107
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+      "titulo": {
+        "valor": "Pé-de-Meia Licenciaturas",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "2/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Prezado(a) estudante, informamos que a Plataforma Freire estará disponível, a partir de 20 de fevereiro de 2026, para a realização da pré-inscrição dos candidatos ao Programa Pé-de-Meia Licenciaturas – edição 2026.\nBolsa de Atratividade e Formação para a Docência\nPé-de-Meia Licenciaturas\nO Pé-de-Meia Licenciaturas é uma ação executada pela CAPES, no âmbito do Programa Mais Professores para o Brasil, instituído pelo Ministério da Educação por meio do Decreto Nº 12.358 de 14 janeiro de 2025.\nObjetivos do Programa\nPúblico-Alvo\nBenefícios do Programa\nO Programa concede apoio financeiro aos estudantes dos cursos de licenciatura, nas seguintes modalidades:\nCronograma 2026\nComo Participar?\nConsulte o regulamento e o edital nos links abaixo para verificar os procedimentos e os critérios de elegibilidade.\nPlataforma Freire.\nTutorial de inscrição no Pé de Meia Licenciaturas\nHotsite do programa no site do MEC.\nResumo Mais Professores\nApresentação de slides Mais Professores\nDocumentos MEC\nExplicações\nOs estudantes receberão o recurso pelo Banco do Brasil, por meio da Poupança Social. A abertura da conta é feita de forma automática, mediante solicitação da Capes para o pagamento da bolsa. O beneficiário precisa, apenas, ativar a conta. Para isso, deve baixar o aplicativo do Banco do Brasil no smartphone e selecionar a opção “Poupança Social”. Depois, deve inserir o número do CPF, atualizar os dados cadastrais e incluir a foto do seu documento e uma selfie. Para tirar dúvidas, o banco preparou um vídeo tutorial.\nApresentação\nhttps://youtu.be/ibPHMygNyco?si=qMnF0KAPr23uNyrJ\nComo acessar pela primeira vez\nhttps://youtu.be/FF7NmzR9nAU?si=hxz23DXl3MqIXv8C\nCartão Digital\nhttps://youtu.be/VX8cKfUxxGE?si=LKYYyiZwOU_oepSA\nSaque móvel\nhttps://youtu.be/ILmZVVy1n-c?si=3V4IMDNX3c7ESYlI\nContato\npdm.licenciaturas@capes.gov.br",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-02-19",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+        "trecho": "19/02/2026 Edital nº 2/2026 - Pé-de-Meia Licenciaturas",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2942662_sei_2942187_edital_2_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 2/2026 - Pé-de-Meia Licenciaturas",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19022026_Edital_2769828_SEI_2769557_Edital__2_2026.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 2/2026 - Pé-de-Meia Licenciaturas",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-02-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/16012026_Edital_2753123_SEI_2753038_Edital_2_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 2/2026 - Pé-de-Meia Licenciaturas",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-02-19"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/16012026_Edital_2753123_SEI_2753038_Edital_2_2026.pdf/@@display-file/file",
+        "sha256": "31861852e201901c23af09cd83dbf909a34887b8ac58b5dabc383ce99b59adc7",
+        "paginas": 6,
+        "caracteres": 19290
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "titulo": {
+        "valor": "Política de Novação para Bolsistas e Ex-Bolsistas no Exterior",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+        "trecho": null,
+        "observacao": "a página do programa cita vários editais de 2025 (10/2025, 26/2025); não há indicação do vigente"
+      },
+      "descricao": {
+        "valor": "O Edital selecionará propostas de bolsistas e/ou ex-bolsistas no âmbito da Portaria nº 287/2023, para possibilitar a novação da obrigação referente ao retorno e à permanência no Brasil por período equivalente ao da bolsa no exterior.\nTipo de política\nNovação\nObjetivo\nSão objetivos da Política de Novação:\nI - continuidade da contribuição dos ex-bolsistas para a Educação, a pesquisa científica, a tecnologia e a inovação do Brasil;\nII - formação de redes de cooperação em Educação e em Ciência, Tecnologia e Inovação;\nIII - incentivo ao intercâmbio de informações entre instituições brasileiras e estrangeiras, bem como entre outros atores do sistema de Ciência, Tecnologia e Inovação, por meio de colaboração de ex-bolsistas residentes no exterior;\nIV - promoção da cooperação e da interação entres os entes públicos e entre setores públicos e privados internacionais;\nV - promoção da troca de conhecimento e experiências entre profissionais da ciência e da educação e ex-bolsistas residentes no Brasil e no exterior;\nVI - regularização da situação de ex-bolsistas residentes no exterior com obrigação de retorno pendente junto à CAPES.\nRequisitos do Pedido de Novação\nO pedido de Novação deverá atender os requisitos constantes No Art. 6º da Portaria nº 287, de 19 de dezembro de 2023 e no item 4 do edital.\nInscrição\nLinks disponíveis\nContato\nCronograma\nO Edital será realizado conforme os cronogramas a seguir:\nEdital nº 26/2025 - Primeira Chamada",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "página de programa sem edital vigente identificado; documentos não associados",
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (a página do programa cita vários editais de 2025 (10/2025, 26/2025); não há indicação do vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+      "titulo": {
+        "valor": "Programa Bolsas para Pesquisa CAPES/Humboldt",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "14/2022",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "\"Informamos que a CAPES passará a exigir de todos os candidatos e beneficiários dos programas de fomento da Diretoria de Relações Internacionais o registro no ORCID (orcid.org). Essa exigência será feita não só nas candidaturas a novos editais, como também de todos os beneficiários ativos.\"\n\"Informamos que o programa sofreu alterações em seu edital. Informações publicadas nessa página.\"",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2022-06-08",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+        "trecho": "08/06/2022 Edital n° 14/2022",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2935231_edital_n__14.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 26 do Edital n° 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-26"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Lista_de_inscritos_26_chamada.pdf/@@display-file/file",
+          "titulo": "Lista de Inscritos no Edital nº 14/2022 do Programa de Bolsas para Pesquisa CAPES/Humboldt - 26° chamada",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-06-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2837178_SEI_2835873_Edital_14_2022___ALTERACAO.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-06-11"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/Edital_2831949_SEI_2830144_Edital_N__14_2022.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 25 do Edital nº 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-06-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/06042026_Edital_2797322_SEI_2796265_Edital_14__de_2022.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-04-06"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/09022026_Edital_2765300_SEI_2764819_Edital_14_2022___Alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-02-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/17122025_Lista_Listagem_2735806_SEI___23038.004870_2021_69_25__chamada.pdf/@@display-file/file",
+          "titulo": "Lista de Inscritos - Chamada nº 25 do Edital nº 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2025-12-17"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/24112025_Edital_2725839_SEI_2725510_Edital_N__14_2022___RESULTADO_24__CHAMADA.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 24 do Edital nº 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2025-11-24"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/06102025_Edital_2695458_SEI_2693771_Edital_N__14_2022___ALTERACAO.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2025-10-06"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/09072025_Edital_2633413_SEI_2632125_Edital_N__14_2022___Retificacao_de_Resultado.pdf/@@display-file/file",
+          "titulo": "Retificação do Resultado do Edital nº 14/2022 - Programa Bolsas para Pesquisa CAPES/Humboldt, 23ª Chamada",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2025-07-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/17062025_Lista_Listagem_2616980_Lista_de_inscritos_24_chamada.pdf/@@display-file/file",
+          "titulo": "Lista de Inscritos - Chamada nº 24 do Edital nº 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2025-06-17"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/29052025_Edital_2607680_SEI_2607305_Edital_N__14_2022___RESULTADO.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 23 do Edital nº 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2025-05-29"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/18122024_SEI_CAPES___2508050___Edital_Minuta_ok.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos - Chamada nª 23 do Edital n° 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2024-12-18"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/02122024_Edital_2505258_SEI_2504279_Edital_N__14_2022___RESULTADO.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 22 do Edital nº 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2024-12-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/04072024_Edital_2411929_SEI_2410639_Edital_14_2022_Alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2024-07-04"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/17062024_Lista_Listagem_2395643_Lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos - Chamada nº 22 do Edital n° 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2024-06-17"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/29052024_Edital_2386975_SEI_2384660_Edital_14_2022.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 21 do Edital n° 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2024-05-29"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/24012024_Edital_2312531_EDITAL_N__14_2022___RESULTADO_20__CHAMADA___ALTERACAO_SITE.pdf/@@display-file/file",
+          "titulo": "Alteração do Resultado - Chamada nº 20 do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2024-01-24"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/22122023_Lista_Listagem_2297511_Lista_de_inscritos_21_.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos - Chamada nº 21 do Edital n° 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2023-12-22"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/24112023_Edital_2277071_SEI_2275202_Edital_14_2022.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 20 do Edital n° 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2023-11-24"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/12062023_Edital_1994207_Edital_14_resultado_site.pdf/@@display-file/file",
+          "titulo": "Resultado - Chamada 19 do Edital n° 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2023-06-12"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/12062023_Edital_1994206_Edital_14_alteracao_site.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2023-06-12"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/07022023_Edital142022HumboldtAlteraoII.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2023-03-07"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/13122022_Lista_Listagem_1874367_Lista_Inscritos_Humboldt__1_.pdf/@@display-file/file",
+          "titulo": "Relação final das inscrições recebidas - Chamada nº 19 do Edital n° 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2022-12-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/05122022_Edital_1871209_SEI_CAPES___1870768___Edital_14.2022.pdf/@@display-file/file",
+          "titulo": "Resultado final - Chamada 18 do Edital n° 14/2022",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2022-12-05"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/18112022_EDITAL142022ALTERAO.pdf/@@display-file/file",
+          "titulo": "Alteração do Edital n° 14/2022",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2022-11-18"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/20092022_Lista_Listagem_1805835_Lista_Final_Humboldt_pdf_para_word_edital_14_22.pdf/@@display-file/file",
+          "titulo": "Relação das inscrições recebidas do Edital n° 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2022-09-20"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/08062022_Lista_Listagem_1727316_Humboldt.pdf/@@display-file/file",
+          "titulo": "Edital n° 14/2022",
+          "tipo": "EDITAL",
+          "data_publicacao": "2022-06-08"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/07032022_Edital_1643974_SEI_CAPES___1641897___Edital_14_2022.pdf/@@display-file/file",
+          "titulo": "Edital n° 14/2022",
+          "tipo": "EDITAL",
+          "data_publicacao": "2022-03-07"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/07032022_Edital_1461769_Edital_Anexo___Termo_de_Outorga.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga e Aceite de bolsa do Edital nº 14/2022",
+          "tipo": "OUTRO",
+          "data_publicacao": "2022-03-07"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/08062022_Lista_Listagem_1727316_Humboldt.pdf/@@display-file/file",
+        "sha256": "c0bf2e41806b7df3b3d6cd988373fcfec106685d99532e1e632c972c4c5d9733",
+        "paginas": 3,
+        "caracteres": 2626
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+      "titulo": {
+        "valor": "Programa AURORA — Continuidade da Trajetória de Mães Cientistas",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "16/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "ATENÇÃO!\nEm razão do esgotamento orçamentário do Edital CAPES nº 16/2026, ficam encerrados os ciclos mensais de inscrição do Programa AURORA.\nPara mais informações, consulte o comunicado oficial publicado no Diário Oficial da União em 25/09/2026.\nO Programa AURORA, instituído pela CAPES, tem como missão oferecer suporte acadêmico-científico a professoras gestantes ou mães de crianças de até dois anos de idade, vinculadas a programas de pós-graduação stricto sensu recomendados pela CAPES. O Programa AURORA foi instituído pela portaria nº 129/2026.\nO programa busca promover a continuidade das atividades de pesquisa e ensino durante a gestação e o período pós-licença-maternidade, reconhecendo a maternidade como uma dimensão legítima da trajetória acadêmica. Por meio de iniciativas de apoio à parentalidade e da integração de pesquisadores em estágio pós-doutoral, o AURORA fortalece a equidade de gênero, fomenta práticas institucionais inclusivas e contribui para a permanência e valorização das mulheres na ciência.\nA participação no programa é realizada por meio de chamadas públicas, com critérios claros e definidos em edital, garantindo oportunidades de desenvolvimento acadêmico alinhadas às necessidades de professoras que conciliam carreira científica e maternidade.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-12",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+        "trecho": "12/05/2026 Edital nº 16/2026 - Programa AURORA — Continuidade da Trajetória de Mães Cientistas",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "37440000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2818271_SEI_2817084_Edital_16_2026__1_.pdf/@@display-file/file#page=1",
+        "trecho": "Valor global R$ 37.440.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2903386_sei_2902060_edital_16_2026___resultado_final.pdf/@@display-file/file",
+          "titulo": "Resultado Final do Edital nº 16/2026 - Programa AURORA - Continuidade da Trajetória de Mães Cientistas",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-09-28"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2881594_edital_16_2026___aurora___preliminar.pdf/@@display-file/file",
+          "titulo": "Resultado Preliminar Edital nº 16/2026 - Programa AURORA",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-08-20"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2853575_edital.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 16/2026 - Programa AURORA",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-07-07"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/resultado-da-analise-tecnica-1.pdf/@@display-file/file",
+          "titulo": "Resultado da Etapa de Análise Técnica referente ao primeiro ciclo (junho/2026) do Edital nº 16/2026 – Programa Aurora – Continuidade da Trajetória de Mães Cientistas",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-06-22"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2829258_Edital.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 16/2026 - Programa AURORA",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-05-28"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2818271_SEI_2817084_Edital_16_2026__1_.pdf/@@display-file/file",
+          "titulo": "Edital nº 16/2026 - Programa AURORA — Continuidade da Trajetória de Mães Cientistas",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-05-12"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2818271_SEI_2817084_Edital_16_2026__1_.pdf/@@display-file/file",
+        "sha256": "0b686c50ec536d9855b6cb33918dee9799de710cbf26b2e97b7aff3b3f80b068",
+        "paginas": 13,
+        "caracteres": 43737
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+      "titulo": {
+        "valor": "Programa Cátedra Maison Du Brésil",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "18/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O programa tem por objeto a seleção de bolsista da modalidade Cátedra, mediante critérios técnicos e objetivos de qualificação baseados na análise de Currículo, Declaração de Interesse e de Plano de Trabalho.\nTipo de programa:\nBolsa individual\nObjetivos:\nModalidade de bolsa e benefícios:\nModalidade:\nBenefícios custeados pela CAPES:\nDuração:\nCátedra: 2 (dois) anos, permitida uma única recondução por igual período\nInscrição:\nhttps://inscricao.capes.gov.br/\nCalendário:",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-15",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+        "trecho": "15/05/2026 Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2906273_sei_2905993_edital_18_2026___resultado_final.pdf/@@display-file/file",
+          "titulo": "Resultado final - Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-10-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2853883_lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Lista de inscritos Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-07-29"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2858421_sei_2857156_edital_18_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-07-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2851774_sei_2850584_edital_n__18__2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2837190_SEI_2835880_Edital_18__2026___Alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-06-11"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19052026_AnexoIIIPortaria_GAB_203.pdf/@@display-file/file",
+          "titulo": "Anexo III - Portaria CAPES nº 203/2026",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-06-11"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19052026_AnexoIModelo_Termo_de_Outorga_Bolsista.pdf/@@display-file/file",
+          "titulo": "Anexo I - Termo de Outorga e Aceite de Bolsa",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-05-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/15052026_Edital_2821031_SEI_2819915_Edital_18_2026.pdf/@@display-file/file",
+          "titulo": "Edital CAPES Nº 18/2026 - Programa Cátedra Maison Du Brésil",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-05-15"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/15052026_Edital_2821031_SEI_2819915_Edital_18_2026.pdf/@@display-file/file",
+        "sha256": "ba537dc65cfcc45a7427ac3c0d76659545409a15b9cc161a5cfba12b2cacda6b",
+        "paginas": 11,
+        "caracteres": 33611
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+      "titulo": {
+        "valor": "Programa CAPES/Brafitec",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "9/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Parceria Universitária",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-24",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+        "trecho": "24/07/2026 Edital n° 9/2026 - Lista de Inscritos",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2864548_sei_2863010_edital_minuta__.pdf/@@display-file/file",
+          "titulo": "Edital n° 9/2026 - Lista de Inscritos",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-24"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2800035_SEI_2799041_Edital_9__de_2026.pdf/@@display-file/file",
+          "titulo": "Edital Nº09/2026 - Programa CAPES/BRAFITEC",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-04-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-relacoes-internacionais/brafitec/Edital_2754344_Anexo_III_Termo_de_Outorga_e_Aceite_de_Projeto.pdf/@@display-file/file",
+          "titulo": "TERMO DE OUTORGA E ACEITE DE COORDENADOR(A) DE PROJETO",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-relacoes-internacionais/brafitec/Edital_2754345_Modelo_Termo_de_Outorga_Bolsista.pdf/@@display-file/file",
+          "titulo": "TERMO DE OUTORGA E ACEITE DE BOLSA",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-relacoes-internacionais/brafitec/Edital_2754348_Modelo_de_Projeto_de_Pesquisa___Brafitec.pdf/@@display-file/file",
+          "titulo": "Modelo de Projeto de Pesquisa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-relacoes-internacionais/brafitec/Edital_2754349_Declaracao_Fluencia_Orient_Brasileiro_2.pdf/@@display-file/file",
+          "titulo": "Declaração de Reconhecimento da Fluência Linguística Instituição Brasileira",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-relacoes-internacionais/brafitec/Edital_2754350_Anexo_VII.pdf/@@display-file/file",
+          "titulo": "Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-04-09"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2864548_sei_2863010_edital_minuta__.pdf/@@display-file/file",
+        "sha256": "bf05e8326540873de9ed876ca50d42a7a69e8e2f7485deb9d6b20c9594eef009",
+        "paginas": 2,
+        "caracteres": 3483
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+      "titulo": {
+        "valor": "Programa CAPES/AUGM",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "17/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O programa CAPES/AUGM tem por objeto a seleção de projetos conjuntos de pesquisa no âmbito do Programa CAPES - AUGM, para fomentar a pesquisa e a formação de recursos humanos de alto nível por meio do intercâmbio científico e da mobilidade acadêmica entre Instituições de Ensino Superior (IES) brasileiras e Universidades membros da AUGM, nos termos do Acordo de Cooperação assinado entre a Fundação Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES) e a Associação de Universidades do Grupo Montevidéu (AUGM), em 13 de março de 2024.\nTipo de programa\nProjeto conjunto de pesquisa\nObjetivos\nAmpliar a cooperação entre programas de pós-graduação de Instituições de Ensino Superior (IES) do Brasil e de universidades membros da AUGM, visando desenvolver e publicar pesquisas de maior impacto acadêmico.\nFomentar o intercâmbio científico entre grupos de pesquisa brasileiros e de universidades membros da AUGM para desenvolvimento de pesquisas de temas estratégicos nas diversas áreas de conhecimento.\nFomentar a mobilidade de docentes e pesquisadores vinculados a programas de pós-graduação no Brasil, no nível de pós-doutorado, bem como de discentes de pós-graduação no nível de doutorado.\nAuxiliar no processo de internacionalização da pós-graduação brasileira.\nCriar redes de pesquisa e colaboração internacional visando publicações em coautoria.\nModalidade de bolsas e benefícios\nBenefícios:\n· Auxílio deslocamento\n· Auxílio seguro saúde\n· Diárias\nA duração de uma missão de trabalho não poderá ser inferior a 7 (sete) ou superior a 10 (dez) dias, com os valores dos benefícios estabelecidos pelas normas vigentes.\nBolsas de Estudos\n· Doutorado Sanduíche\n· Pós-Doutorado\n· Mestrado Sanduiche\n· Doutorado Sanduíche\n· Pós-Doutorado\nBenefícios:\n· Mensalidade\n· Auxílio seguro saúde\n· Auxílio instalação\n· Auxílio deslocamento\n· Adicional localidade, quando for o caso\nRecurso de custeio: recursos concedidos por ano de projeto, não cumulativos, com vistas ao custeio de despesas com materiais de consumo.\nDuração máxima de financiamento do projeto: 4 anos.\nInscrição\n· As inscrições serão feitas junto à CAPES pelo proponente, de acordo com as exigências deste Edital e dentro dos prazos estabelecidos no Cronograma.\n· Além do atendimento a todas as condições de participação estipuladas no presente Edital, a proposta deverá respeitar as normas contidas no Regulamento Geral para Projetos Internacionais e Regulamento para Bolsas no Exterior, partes integrantes deste Edital, e:\nI - Ser apresentada pelo proponente junto à CAPES exclusivamente por meio do formulário de inscrição de projetos online, que estará disponível no endereço: https://inscricao.capes.gov.br;\nII - Ser redigida por meio do formulário de inscrição de projetos online em língua portuguesa (pt-BR) ou língua espanhola; e\nIII - Apresentar documentação e informações discriminadas neste Edital.\nCalendário",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-29",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+        "trecho": "29/07/2026 Edital nº 17/2026 - Relação das Inscrições Recebidas",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2865911_lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Edital nº 17/2026 - Relação das Inscrições Recebidas",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-29"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2850525_sei_2848632_edital_n__17_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 17/2026 - Prorrogação",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 17/2026 - seleção de projetos conjuntos de pesquisa por chamada no âmbito do Programa CAPES - AUGM",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-05-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13052026_Edital_2572138_Termo_de_Outorga__exterior_brasil_.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga Exterior",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-05-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_13052026_Edital_2572131_Anexo_I_Termo_de_Outorga_e_Aceite_de_Projeto.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga e Aceite de Bolsa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-05-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13052026_Edital_2572135_Modelo_de_Projeto_de_Pesquisa.pdf/@@display-file/file",
+          "titulo": "Modelo de Projeto de Pesquisa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-05-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13052026_Edital_2572136_Declaracao_Fluencia_Orient_Brasileiro_2.pdf/@@display-file/file",
+          "titulo": "Declaração de Reconhecimento da Fluência Linguística Instituição Brasileira",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-05-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/130552026_Edital_2572137_Anexo_VII.pdf/@@display-file/file",
+          "titulo": "Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-05-13"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2865911_lista_de_inscritos.pdf/@@display-file/file",
+        "sha256": "faa6b5ddbb0b18a4e01f9e06d39ee4fbde0d38783958d109553a0a71c950fab9",
+        "paginas": 3,
+        "caracteres": 5546
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+      "titulo": {
+        "valor": "Programa CAPES/MATH-AMSUD",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+        "trecho": null,
+        "observacao": "a página do programa cita vários editais de 2026 (10/2026, 26/2026); não há indicação do vigente"
+      },
+      "descricao": {
+        "valor": "CAPES/MATH-AMSUD é um programa de cooperação regional em ciência e tecnologia em que França, Argentina, Brasil, Bolívia, Chile, Colômbia, Equador, Paraguai, Peru, Uruguai e Venezuela participam. O objetivo do programa é implementar projetos conjuntos, a fim de promover e fortalecer a colaboração e a criação de redes de investigação e desenvolvimento no campo da matemática. Os projetos aprovados têm uma duração de dois anos e envolvem pelo menos dois países da região sul-americana e um ou mais equipe(s) de cientistas franceses.\nTipo de programa\nProjetos Conjuntos de Pesquisa",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "página de programa sem edital vigente identificado; documentos não associados",
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (a página do programa cita vários editais de 2026 (10/2026, 26/2026); não há indicação do vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+      "titulo": {
+        "valor": "Programa CAPES/STIC-AMSUD",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+        "trecho": null,
+        "observacao": "a página do programa cita vários editais de 2026 (10/2026, 26/2026); não há indicação do vigente"
+      },
+      "descricao": {
+        "valor": "CAPES/STIC-AMSUD é um programa de cooperação regional em ciência e tecnologia em que França, Argentina, Brasil, Chile, Colômbia, Equador, Paraguai, Peru, Uruguai e Venezuela participam. O objetivo do programa é implementar projetos conjuntos, a fim de promover e fortalecer a colaboração e a criação de redes de investigação e desenvolvimento no domínio das tecnologias de informação e comunicação (TIC). Os projetos aprovados têm uma duração de dois anos e envolvem pelo menos dois países da região sul-americana e uma ou mais equipe(s) de cientistas franceses.\nTipo de programa\nProjetos Conjuntos de Pesquisa",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "página de programa sem edital vigente identificado; documentos não associados",
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (a página do programa cita vários editais de 2026 (10/2026, 26/2026); não há indicação do vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
+      "titulo": {
+        "valor": "Programa CAPES/CLIMAT-AMSUD",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
+        "trecho": null,
+        "observacao": "a página do programa cita vários editais de 2026 (10/2026, 26/2026); não há indicação do vigente"
+      },
+      "descricao": {
+        "valor": "Tipo de programa\nProjetos Conjuntos de Pesquisa",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "página de programa sem edital vigente identificado; documentos não associados",
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (a página do programa cita vários editais de 2026 (10/2026, 26/2026); não há indicação do vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+      "titulo": {
+        "valor": "Programa de Desenvolvimento da Pós-Graduação (PDPG) – Formação Profissional de Nutricionistas",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "4/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Programa de Desenvolvimento da Pós-Graduação (PDPG) Formação Profissional de Nutricionistas tem como objetivo principal fomentar a qualificação de nutricionistas por meio da oferta de turmas de mestrado profissional em programas de pós-graduação stricto sensu, apoiando o desenvolvimento de soluções técnico-científicas, a inovação e o fortalecimento das políticas públicas nas áreas de saúde, alimentação e nutrição no Brasil.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-19",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+        "trecho": "19/05/2026 Edital Conjunto nº 4/2026",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "1200000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19052026_Edital_2823166_EDITAL_CONJUNTO_4_2026___CAPES_CFN.pdf/@@display-file/file#page=8",
+        "trecho": "valor global estimado de até R$ 1.200.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2932007_edital_conjunto.pdf/@@display-file/file",
+          "titulo": "Resultado Preliminar - Edital Conjunto nº 4/2026",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2888100_sei_2886868_edital_conjunto_n__4_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital Conjunto nº 4/2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-09-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/edital_2863852_sei_2863595_edital_conjunto_n__4_2026___prorrogacao.pdf/@@display-file/file",
+          "titulo": "Prorrogação - Edital Conjunto nº 4/2026",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-07-22"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2817811_Anexo_II___Memoria_de_Calculo_PDPG_Nuricao.xlsx/@@download/file",
+          "titulo": "Anexo II - Memória de Cálculo",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-05-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19052026_Edital_2823166_EDITAL_CONJUNTO_4_2026___CAPES_CFN.pdf/@@display-file/file",
+          "titulo": "Edital Conjunto nº 4/2026",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-05-19"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19052026_Edital_2823166_EDITAL_CONJUNTO_4_2026___CAPES_CFN.pdf/@@display-file/file",
+        "sha256": "ae5ef5a6570ef820630af8d02cb106d8781e858f552687d029de128d91596cad",
+        "paginas": 14,
+        "caracteres": 42956
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+      "titulo": {
+        "valor": "Programa Caminhos Amefricanos",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+        "trecho": null,
+        "observacao": "a página do programa cita vários editais de 2026 (1/2026, 3/2026); não há indicação do vigente"
+      },
+      "descricao": {
+        "valor": "Caminhos Amefricanos: Programa de Intercâmbios Sul-Sul - Edições Panamá, Angola e México\nO Caminhos Amefricanos: Programa de Intercâmbios Sul-Sul - Edições Panamá, Angola e México, desenvolvido em parceria com o Ministério da Igualdade Racial (MIR), Universidade Agostinho Neto, com sede em Luanda, na capital de Angola, a Faculdad Latinoamericana de Ciencias Sociales (FLACSO), com sede na Cidade do México, capital do México, e com a Universidad do Panamá, com sede em Cidade do Panamá, capital do Panamá, tem por finalidade estimular e promover a socialização de conhecimentos, de experiências e de políticas públicas que contribuam com o combate e a superação do racismo no Brasil e da História e Cultura Africana e da Diáspora Africana, para a Educação das Relações Étnico-Raciais, viabilizando a implementação de ações de intercâmbio internacional de curta duração.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "página de programa sem edital vigente identificado; documentos não associados",
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (a página do programa cita vários editais de 2026 (1/2026, 3/2026); não há indicação do vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+      "titulo": {
+        "valor": "Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "19/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O programa tem por objeto a seleção de bolsistas nas modalidades Professor Visitante Sênior e Professor Visitante Júnior no Exterior para o desenvolvimento de atividades de pesquisa, orientações, docência em cursos e aulas (guest lectures) e realização de visitas técnicas, destinando-se à professores ou pesquisadores com vínculo empregatício com Instituições de Ensino Superior, institutos e centros de pesquisa do Brasil e cuja formação e experiência profissional representem uma contribuição inovadora. As atividades serão realizadas na Universidade em Buffalo, nos Estados Unidos da América, nos termos do Acordo de Cooperação Internacional entre a CAPES e a Universidade em Buffalo - University at Buffalo, The State University of New York (UB) of the United States of America, assinado em 18 de dezembro de 2024.\nA universidade em Buffalo poderá custear a vinda de Professores Visitantes ao Brasil para as IES de origem dos Professores Visitantes no Exterior.\nTipo de programa\nBolsa individual\nObjetivo\nI - avançar no desenvolvimento de ações conjuntas que façam parte de programas que promovam a integração efetiva nas atividades de pesquisa e ensino entre as universidades brasileiras e a Universidade em Buffalo;\nII - contribuir para o estabelecimento e manutenção do intercâmbio científico por meio da contínua formação dos docentes e pesquisadores inseridos nas diversas áreas de pesquisa no país;\nIII - promover o aprimoramento dos docentes vinculados a Instituições de Ensino Superior e centros de pesquisa brasileiros;\nIV - desenvolver os centros de ensino e pesquisa brasileiros com o retorno dos pesquisadores;\nV - ampliar o nível de colaboração e de publicações conjuntas entre pesquisadores que atuam no Brasil e no exterior, por meio do fomento à execução de projetos conjuntos de pesquisa;\nVI - ampliar o acesso de pesquisadores brasileiros aos centros internacionais de excelência;\nVII - proporcionar maior visibilidade internacional à produção científica, tecnológica e cultural brasileira; e\nVIII - incentivar a criação de parcerias e o início ou consolidação de uma rede internacional de pesquisa existente.\nModalidade de bolsa e benefícios\nModalidades:\nDuração da bolsa:\nBenefícios custeados pela CAPES:\nInscrição\nCalendário",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-17",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+        "trecho": "17/09/2026 Edital nº 19/2026 - Lista de inscritos - Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2892345_lista_de_inscritos.pdf/@@display-file/file",
+          "titulo": "Edital nº 19/2026 - Lista de inscritos - Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-09-17"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2799129_2Modelo_Termo_de_Outorga_Bolsista__1_.pdf/@@display-file/file",
+          "titulo": "Termo de Outorga e Aceite de Bolsa",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-06-19"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/Edital_2843097_SEI_2842333_Edital_n__19_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 19/2026 - Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-06-19"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/lista_listagem_2892345_lista_de_inscritos.pdf/@@display-file/file",
+        "sha256": "168d5674c03ee46c4b83aaf07b660647b0adcb8ddc09fc27fa50d7e545838230",
+        "paginas": 3,
+        "caracteres": 4878
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "titulo": {
+        "valor": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "20/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": "nº 20/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+          "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+          "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026 - Alteração",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2941668_edital_20_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Chamada Pública para Envio de Proposta de Curso Novo - Edital nº 20/2026 - Alteração",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+        "sha256": "53ac829c76dc9fa139b1a6384d94b09aeba6a27924a22d4d8d46773935fe64ac",
+        "paginas": 7,
+        "caracteres": 19372
+      },
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
+      "titulo": {
+        "valor": "Programa Rede de Pesquisa e Desenvolvimento da Região Nordeste",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "21/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Contribuir para a redução das assimetrias regionais no âmbito do Sistema Nacional de Pós-Graduação (SNPG) por meio do apoio a projetos de formação de recursos humanos de alto nível com foco na consolidação dos Programas de Pós-Graduação (PPGs), nucleação de novas áreas estratégicas, fortalecimento da interiorização da pós-graduação, expansão da produção científica e tecnológica e no fortalecimento das atividades de extensão na região nordeste do Brasil. Adicionalmente, o programa tem como foco o desenvolvimento socioeconômico, estabelecendo e fortalecendo redes entre o setor acadêmico e não acadêmico, promovendo a colaboração e sinergia entre Instituições de Ensino Superior (IES), instituições de pesquisa, setor produtivo empresarial, organizações da sociedade civil e governos locais.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-06-29",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
+        "trecho": "29/06/2026 Edital nº 21/2026 - Programa de Desenvolvimento da Pós-Graduação (PDPG) – Parcerias Estratégicas nos Estados VI – Rede de Pesquisa e Desenvolvimento da Região Nordeste",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": "114861794.40",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2848691_sei_2847430_edital_n__21_2026.pdf/@@display-file/file#page=10",
+        "trecho": "valor global estimado de R$ 114.861.794,40",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2935989_sei_2935908_edital_21_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 21/2026 - Programa de Desenvolvimento da Pós-Graduação (PDPG) – Parcerias Estratégicas nos Estados VI – Rede de Pesquisa e Desenvolvimento da Região Nordeste",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-11-27"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2894158_sei_2893573_edital_n__21_2026.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 21/2026 - Programa de Desenvolvimento da Pós-Graduação (PDPG) – Parcerias Estratégicas nos Estados VI – Rede de Pesquisa e Desenvolvimento da Região Nordeste",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-09-15"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2848691_sei_2847430_edital_n__21_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 21/2026 - Programa de Desenvolvimento da Pós-Graduação (PDPG) – Parcerias Estratégicas nos Estados VI – Rede de Pesquisa e Desenvolvimento da Região Nordeste",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-06-29"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2848691_sei_2847430_edital_n__21_2026.pdf/@@display-file/file",
+        "sha256": "fec970047478fa935f8a56c65d30fa7d5accc27e16720ccf514511d8d92194bc",
+        "paginas": 19,
+        "caracteres": 65440
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+      "titulo": {
+        "valor": "Programa de Doutorado-sanduíche no Exterior (PDSE)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "22/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O PDSE foi instituído em 2011, em substituição ao Doutorado Sanduíche Balcão e ao Programa de Doutorado no País com Estágio no Exterior (PDEE). A alteração visou dar maior agilidade no processo de implementação das bolsas de estágio de doutorando no exterior.\nA Pró-Reitoria de Pós-graduação das IES, ou órgão equivalente, é responsável por divulgar o PDSE, homologar as candidaturas aprovadas pelos programas de pós-graduação elegíveis, divulgar os resultados, realizar o acompanhamento dos bolsistas e egressos, mantendo a CAPES informada sobre o andamento do estágio no exterior e garantindo o cumprimento das normas do PDSE.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-01",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+        "trecho": "01/07/2026 Edital nº 22/2026 - Programa Institucional de Doutorado Sanduíche no Exterior (PDSE)",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2938385_sei_2937522_edital_n__22_2026.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 22/2026 - Programa Institucional de Doutorado Sanduíche no Exterior (PDSE)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2882609_sei___23038-002701_2026_07.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 22/2026 - Programa Institucional de Doutorado Sanduíche no Exterior (PDSE)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-08-21"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2858430_sei_2857160_edital_22_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 22/2026 - Programa Institucional de Doutorado Sanduíche no Exterior (PDSE)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-07-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/sei_2849220_edital_n__22_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 22/2026 - Programa Institucional de Doutorado Sanduíche no Exterior (PDSE)",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-i.pdf/@@display-file/file",
+          "titulo": "Anexo I - Termo de Outorga e Aceite de Bolsa",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-ii.pdf/@@display-file/file",
+          "titulo": "Anexo II - Declaração de Reconhecimento da Fluência Linguística Instituição no Exterior - formaro",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-iii.pdf/@@display-file/file",
+          "titulo": "Anexo III - Declaração de Reconhecimento da Fluência Linguística Instituição Brasileira - formaro",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-iv.pdf/@@display-file/file",
+          "titulo": "Anexo IV - Requisitos de proeficiência em língua estrangeira",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-v.pdf/@@display-file/file",
+          "titulo": "Anexo V - Modelo de carta do coorientador no exterior",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-vi.pdf/@@display-file/file",
+          "titulo": "Anexo VI - Modelo de anuência do orientador para acúmulo de bolsa oua tividade remunerada",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-01"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/sei_2849220_edital_n__22_2026.pdf/@@display-file/file",
+        "sha256": "9cb9ae384fd112741cab73abd3fa857a34b1b9ddfbe11bd6881455e20dc4654f",
+        "paginas": 15,
+        "caracteres": 50110
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+      "titulo": {
+        "valor": "Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "23/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Programa de Desenvolvimento Acadêmico Indígena (PDAI) é uma iniciativa da CAPES destinada a ampliar o acesso, a permanência e a formação de estudantes indígenas na pós-graduação stricto sensu, contribuindo para a redução das desigualdades educacionais e para o fortalecimento da produção científica desenvolvida por pesquisadores indígenas.\nInstituído pela Portaria CAPES nº 150/2026, o Programa integra as políticas públicas voltadas à promoção da equidade, da diversidade e da inclusão no Sistema Nacional de Pós-Graduação (SNPG).",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-03",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+        "trecho": "03/07/2026 Edital nº 23/2026 - Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/resultado___analise_documental.pdf/@@display-file/file",
+          "titulo": "Resultado da Análise Documental das candidaturas submetidas ao Edital CAPES nº 23/2026",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-17"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2905721_sei_2905091_edital_conjunto_n__23_2026___alteracao_iii.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 23/2026 - Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-10-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/manual-de-inscricao-pdai-sicapes.pdf/@@display-file/file",
+          "titulo": "Manual de Inscrição do SICAPES",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-08-27"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/resultado_2881142_pdai_divulgacao_ppgs_bolsas_v-final_13-08-2026.pdf/@@display-file/file",
+          "titulo": "Relação dos Programas de Pós-Graduação (PPGs) - Edital nº 23/2026 - Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-08-21"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2872644_edital_conjunto_23_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 23/2026 - Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-08-06"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2851776_sei_2851450_edital_n__23_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 23/2026 - Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/termo_2850948_modelo_anexo_i_termo_de_adesao_e_responsabilidade_do_ppg___atualizado.docx/@@download/file",
+          "titulo": "Anexo I - Termo de Adesão e Responsabilidade do PPG",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/declaracao_2850964_modelo_anexo_ii_declaracao_de_pertencimento_etnico_indigena___atualizado.docx/@@download/file",
+          "titulo": "Anexo II - Declaração de Pertencimento Étnico Indígena",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/declaracao_2851026_modelo_anexo_iii_autodeclaracao_indigena.docx/@@download/file",
+          "titulo": "Anexo III - Autodeclaração Indígena",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/memorial_2851035_modelo_anexo_iv_modelo_de_memorial.docx/@@download/file",
+          "titulo": "Anexo IV - Modelo de Memorial",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/termo_2851043_modelo_anexo_v_termo_de_compromisso_de_bolsista___mestrado.docx/@@download/file",
+          "titulo": "Anexo V - Termo de Compromisso de Bolsista Mestrado",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/termo_2851058_modelo_anexo_vi_termo_de_compromisso_de_bolsista___doutorado.docx/@@download/file",
+          "titulo": "Anexo VI - Termo de Compromisso de Bolsista Doutorado",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/relatorio_2851063_modelo_relatorio_de_atividades_dos__bolsistas__1_.docx/@@download/file",
+          "titulo": "Anexo VII - Relatório Final de Atividades de Bolsista",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-03"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2851776_sei_2851450_edital_n__23_2026.pdf/@@display-file/file",
+        "sha256": "f87e3509a8df2e64f5d9f1a40e3231ac4fbecd64923a5afc6e4d5fc7a6406ee0",
+        "paginas": 18,
+        "caracteres": 63464
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+      "titulo": {
+        "valor": "Observatório da Educação Especial Inclusiva (Obeduc-EI)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "5/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Observatório da Educação Especial Inclusiva – Obeduc-EI é constituído por rede de instituições públicas de educação superior responsável pela produção de indicadores, pelo monitoramento da implementação e pelo aperfeiçoamento da Política Nacional de Educação Especial Inclusiva (PNEEI). Integrante da Rede Nacional de Educação Especial Inclusiva (Reneei), o Observatório é instituído pela Portaria MEC nº 421, de 15 de maio de 2026, e implementado em parceria pela Capes e pela Secretaria de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão (Secadi/MEC).\nO programa retoma e expande a tradição do Obeduc — Observatório da Educação, programa da Capes que apoia a constituição de redes de pesquisa em educação em todo o país, agora com foco específico na Educação Especial Inclusiva e em sua articulação com as redes de ensino públicas das três esferas de governo.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-03",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+        "trecho": "03/07/2026 Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2939006_edital.pdf/@@display-file/file",
+          "titulo": "Resultado Final da Etapa 2 - Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2928445_sei_2928316_edital_conjunto_5_2026___resultado_preliminar___2__etapa.pdf/@@display-file/file",
+          "titulo": "Resultado Preliminar da Etapa 2 - Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-16"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2920802_edital_conjunto_5_2026___resultado_final.pdf/@@display-file/file",
+          "titulo": "Resultado Final da Etapa 1 - Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2917003_sei_2916874_edital_conjunto_5_2026___resultado_preliminar-1.pdf/@@display-file/file",
+          "titulo": "Resultado Preliminar da Etapa 1 - Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-10-23"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2908701_sei_2908262_edital_conjunto_5_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-10-07"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital-no-5.pdf/@@display-file/file",
+          "titulo": "Edital Conjunto nº 5/2026 - Programa OBEDUC-EI",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-educacao-basica/formulario-de-solicitacao-de-acesso_obeduc_ei.docx/@@download/file",
+          "titulo": "Formulário de Solicitação de Acesso ao SiCapes",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-07-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-iv-alocacao-de-recursos-de-bolsas.docx/@@download/file",
+          "titulo": "Anexo IV - Alocação dos Recursos de Bolsas",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-10"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-educacao-basica/anexo-x.docx/@@download/file",
+          "titulo": "Anexo X - Carta de Apoio à Proposta e à Execução das Atividades Previstas (Instituição Coordenadora)",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-educacao-basica/anexo-xi.docx/@@download/file",
+          "titulo": "Anexo XI - Carta de Apoio à Proposta e à Execução das Atividades Previstas (Instituição Associada)",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/diretoria-de-educacao-basica/anexo-xii.docx/@@download/file",
+          "titulo": "Anexo XII - Carta de Apoio à Proposta e à Execução das Atividades Previstas (Instituição Associada que também figura como Instituição Coordenadora em outra proposta)",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-i-proposta-de-implementacao-do-observatorio-da-educacao-especial-inclusiva.docx/@@download/file",
+          "titulo": "Anexo I - Proposta de Implementação do Observatório da Educação Especial Inclusiva",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-25"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/formulario-de-informacoes-complementares-da-proposta-_anexos-v-a-ix-1.docx/@@download/file",
+          "titulo": "Anexo V — Diversidade da Equipe",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-25"
+        }
+      ],
+      "pdf_lido": null,
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "PDF do edital não pôde ser interpretado: PDF sem texto suficiente em https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital-no-5.pdf/@@display-file/file (0 caracteres em 24 página(s)); provavelmente digitalizado, requer leitura manual ou OCR",
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+      "titulo": {
+        "valor": "Plano Nacional de Formação de Professores da Educação Básica - PARFOR",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "23/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Programa Nacional de Formação de Professores da Educação Básica (Parfor) é uma ação da CAPES que visa contribuir para a adequação da formação inicial dos professores em serviço na rede pública de educação básica por meio da oferta de cursos de licenciatura correspondentes à área em que atuam.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-07-09",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+        "trecho": "09/07/2026 Edital nº 23/2026 - Programa Nacional de Formação de Professores da Educação Básica (PARFOR)",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2924442_sei_2923238_edital_n__23_2026.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 23/2026 - Programa Nacional de Formação de Professores da Educação Básica (PARFOR)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-11-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2875930_edital_23_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração Edital nº 23/2026 - Programa Nacional de Formação de Professores da Educação Básica (PARFOR)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-08-11"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2855421_sei_2854365_edital_n__23_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 23/2026 - Programa Nacional de Formação de Professores da Educação Básica (PARFOR)",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-07-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/formulario-de-solicitacao-de-acesso_parfor.docx/@@download/file",
+          "titulo": "Formulário de Solicitação de Acesso ao SiCapes",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-07-10"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-iii.docx/@@download/file",
+          "titulo": "Anexo III - Formulário de validação do Fórum Estadual Permanente de Apoio à Formação dos Profissionais da Educação Básica",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-10"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-iv.docx/@@download/file",
+          "titulo": "Anexo IV - Declaração de Ciência das Regras de Fomento e Responsabilidade Institucional",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-07-10"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2855421_sei_2854365_edital_n__23_2026.pdf/@@display-file/file",
+        "sha256": "5f89779c52ebaef95ec66300f44296c6bd276ee4ebe712701a0420412538fc71",
+        "paginas": 21,
+        "caracteres": 63631
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
+      "titulo": {
+        "valor": "CAPES/CNJ - Apoio a Pesquisas Judiciárias Constitucionais",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "6/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Edital CAPES/CNJ – Apoio a Pesquisas Judiciárias Constitucionais tem como objetivo principal selecionar e fomentar pesquisas judiciárias de alto impacto no âmbito do Direito. O programa apoia projetos de pesquisa que sejam coordenados por pesquisadores(as) doutores(as) com o intuito de subsidiar o desenvolvimento de estudos jurídicos avançados em temas de interesse estratégico para o Conselho Nacional de Justiça (CNJ). Com isso, o programa busca fortalecer a produção científica aplicada às necessidades do Poder Judiciário e promover uma maior integração e transferência de conhecimento entre a academia e o sistema de justiça.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-08-07",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
+        "trecho": "07/08/2026 Edital Conjunto nº 6/2026 - CAPES/CNJ - Apoio a Pesquisas Judiciárias",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2873621_sei___23038-001405_2026_81.pdf/@@display-file/file",
+          "titulo": "Edital Conjunto nº 6/2026 - CAPES/CNJ - Apoio a Pesquisas Judiciárias",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-08-07"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_i___carta_de_anuencia_do_ppg_participante_edital_capes_cnj.docx/@@download/file",
+          "titulo": "Anexo I - Carta de anuência do PPG Participante",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_ii___parecer_de_homologacao_da_pro_reitoria_edital_capes__cnj.docx/@@download/file",
+          "titulo": "Anexo II - Parecer de Homologação da Pró-Reitoria",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-13"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2936649.pdf/@@display-file/file",
+          "titulo": "Resultado Preliminar - Edital Conjunto nº 6/2026 - CAPES/CNJ - Apoio a Pesquisas Judiciárias",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-30"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2873621_sei___23038-001405_2026_81.pdf/@@display-file/file",
+        "sha256": "879dab3dbbf65af28d881c1e1212428bdbbe7a6bbd202fbd890fb7aabfe5fd3e",
+        "paginas": 14,
+        "caracteres": 46399
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+      "titulo": {
+        "valor": "PCI",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "24/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "A Portaria CAPES nº 120,de 26 de junho de 2023, disciplinou os Projetos de Cooperação entre Instituições para Qualificação de Profissionais de Nível Superior (PCI).\nOs PCI são projetos nacionais ou internacionais que implementam turmas temporárias de mestrado (Minter) e/ou de doutorado (Dinter) podendo ser acadêmicos ou profissionais, conduzidas por uma instituição promotora com programa de pós-graduação stricto sensu (PPG) nacional, nas dependências de uma instituição receptora.\nOs PCI devem ser apresentados e conduzidos por um único programa promotor em nível de mestrado e/ou de doutorado, reconhecido pela Câmara de Educação Superior do Conselho Nacional de Educação (CES/CNE) e homologado pelo ministro de Estado da Educação, cuja nota mínima em ao menos uma Avaliação de Permanência seja 4 (quatro), para mestrado, ou 5 (cinco), para doutorado.\nDentre os propósitos dos PCI, destacam-se a formação de mestres e doutores fora dos centros consolidados de ensino e pesquisa, reduzindo assimetrias regionais, fortalecer grupos de pesquisa, bem como a qualificação de recursos humanos para atuação no mercado de trabalho.\nCada programa promotor poderá cadastrar, concomitantemente, apenas uma turma em nível de mestrado e uma em nível de doutorado na Plataforma Sucupira, podendo submeter novo projeto de nova turma de PCI no mesmo nível quando a anterior tiver sido concluída. Este item deve ser observado também pelas instituições que já possuem Minter ou Dinter em andamento.\nAs solicitações de abertura de PCI devem ser inseridas na Plataforma Sucupira pela Coordenação do Programa promotor e chanceladas pela Pró-Reitoria de Pesquisa e Pós-Graduação ou órgão equivalente da instituição promotora.\nO programa terá até 24 meses (2 anos) para dar início à turma de Minter ou Dinter, a contar da publicação do resultado aprovado pela Capes.\nAlertamos que turmas de PCI que forem oferecidas por instituições de direito público e tenham obrigatoriedade da gratuidade do ensino público, não podem cobrar taxas administrativas dos discentes, como, por exemplo, matrícula e mensalidade.\nDúvidas podem ser dirimidas por meio dos canais de atendimento ao cidadão da CAPES.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-08-14",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci",
+        "trecho": "14/08/2026 Edital nº 24/2026 - Cooperação entre Instituições para",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/planilha_2936528_resultado_final_pci_14_2025.xlsx/@@download/file",
+          "titulo": "Edital nº 24/2026 - Listagem dos projetos PCI aprovados",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
+          "titulo": "Edital nº 24/2026 - Cooperação entre Instituições para",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-08-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_fisico_2876355_pci_anexo_i_cronograma.pdf/@@display-file/file",
+          "titulo": "Anexo I - Cronograma do Edital nº 24/2026 - PCI",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_fisico_2839795_pci_anexo_ii_termo_de_ciencia_promotora.pdf/@@display-file/file",
+          "titulo": "Anexo II - Termo de ciência sobre gratuidade - Instituição",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_fisico_2839797_pci_anexo_iii_termo_de_ciencia_receptora.pdf/@@display-file/file",
+          "titulo": "Anexo III - Termo de ciência sobre gratuidade - Instituição Receptora",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-14"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo_fisico_2860585_anexo_iv___criterios_e_parametros_especificos_das_areas_de_avaliacao_1.pdf/@@display-file/file",
+          "titulo": "Anexo IV - Critérios e parâmetros específicos das áreas",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-08-14"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
+        "sha256": "2eb79b9c8959296e0293255286a55561f515297fb320b166b1a8ba92f916c002",
+        "paginas": 7,
+        "caracteres": 17373
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+      "titulo": {
+        "valor": "Programa de Apoio a Eventos no País (PAEP)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "25/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+        "trecho": "Edital vigente: Edital nº 25/2026 – Edição 2027",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Atenção! As orientações bem como a logomarca da CAPES estão disponíveis através do link: https://www./pt-br/centrais-de-conteudo/logomarca\nO Programa de Apoio a Eventos no País (PAEP) é uma iniciativa da CAPES destinada a apoiar financeiramente a realização, no Brasil, de eventos científicos e tecnológicos de curta duração, de abrangência nacional ou internacional e com relevância para o Sistema Nacional de Pós-Graduação (SNPG).\nO programa contribui para a circulação e a disseminação do conhecimento, para o fortalecimento da pós-graduação brasileira e para a formação de redes de cooperação entre programas de pós-graduação, pesquisadores, docentes e discentes.\nPor meio de editais, a CAPES seleciona propostas de eventos que promovam a formação acadêmica e científica, o intercâmbio de experiências e a aproximação entre instituições e pesquisadores de diferentes regiões do Brasil e de outros países.\nO PAEP tem como principais objetivos:",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-08-28",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-no-pais/paep",
+        "trecho": "28/08/2026 Edital nº 25/2026 - Edição 2027",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2935467_edital_25_2026___paep_resultado_preliminar.pdf/@@display-file/file",
+          "titulo": "Resultado Preliminar - Edital nº 25/2026 - Edição 2027",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-11-27"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2905691_sei_2904757_edital_n__25_2026___edicao_2027___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 25/2026 - Edição 2027",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-10-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2901870_edital_25_2026_paep_alteracao_ii.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 25/2026 - Edição 2027",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-09-25"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2896676_sei_2896323_edital_25_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital nº 25/2026 - Edição 2027",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-09-16"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2886643_sei_2886062_edital_n___25_2026.pdf/@@display-file/file",
+          "titulo": "Edital nº 25/2026 - Edição 2027",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-08-28"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2886643_sei_2886062_edital_n___25_2026.pdf/@@display-file/file",
+        "sha256": "d1b29c2844438a767e691806c4596555df18a619a46b14dd04c5fed1e0001986",
+        "paginas": 15,
+        "caracteres": 42300
+      },
+      "estado_validacao": "INCOMPLETO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+      "titulo": {
+        "valor": "Estudos de Ingressantes das Licenciaturas",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "26/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "O Estudo de Ingressantes das Licenciaturas é uma parceria entre a Coordenação de Aperfeiçoamento de Ensino Superior – CAPES e o Instituto Nacional de Pesquisas Educacionais Anísio Teixeira – INEP, destinado a discentes ingressantes em cursos de licenciatura no primeiro ou no segundo semestre de 2026, vinculados ao Programa Institucional de Bolsa de Iniciação à Docência (Pibid) ou ao Programa Pé-de-Meia Licenciatura.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-29",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/premios/estudos-de-ingressantes-das-licenciaturas",
+        "trecho": "29/09/2026 Edital CAPES/INEP nº 26/2026",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+          "titulo": "Edital CAPES/INEP nº 26/2026",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-09-29"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2906989_sei_2906818_edital_conjunto_n__26_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital CAPES/INEP nº 26/2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-10-05"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2914199_sei_2913074_edital_conjunto_capes_inep_n__26_2026___alteracao.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital CAPES/INEP nº 26/2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-10-19"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+        "sha256": "ae4105f2fb1e209cf300fa3a7ba61d74eecfd57d04fddca28d872d4d508af6c3",
+        "paginas": 18,
+        "caracteres": 55779
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    },
+    {
+      "fonte": "capes",
+      "url_origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programa-de-apoio-a-eventos-no-pais-para-a-educacao-basica-paep-eb",
+      "titulo": {
+        "valor": "Programa de Apoio a Eventos no País para a Educação Básica (PAEP-EB)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programa-de-apoio-a-eventos-no-pais-para-a-educacao-basica-paep-eb",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "27/2026",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programa-de-apoio-a-eventos-no-pais-para-a-educacao-basica-paep-eb",
+        "trecho": null,
+        "observacao": "edital mais recente citado na página do programa; a página não indica qual está vigente"
+      },
+      "descricao": {
+        "valor": "Atenção! A logomarca da CAPES bem como as orientações do seu uso estão disponíveis no link: resolveuid/6a40ec8370f34f8c9bbb4c8a87e89424\nPrograma de Apoio a Eventos no País para a Educação Básica (PAEP-EB) é um programa que concede apoio financeiro à realização de eventos de curta duração no país, de caráter acadêmico, científico, tecnológico ou de extensão universitária, com envolvimento de pesquisadores; docentes e discentes de cursos de licenciatura e de pós-graduação; e de profissionais da rede pública de educação básica.\nO PAEP-EB tem como objetivos específicos:\nPara submissão das propostas, devem ser observados os requisitos relativos aos proponentes, às características do evento, aos critérios e parâmetros de análise técnica e de análise de mérito, ao processo de homologação, à concessão dos recursos financeiros, à utilização dos recursos repassados, ao prazo de vigência e ao procedimento de prestação de contas.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programa-de-apoio-a-eventos-no-pais-para-a-educacao-basica-paep-eb",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-01",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/programa-de-apoio-a-eventos-no-pais-para-a-educacao-basica-paep-eb",
+        "trecho": "01/10/2026 Edital PAEP-EB nº 27/2026",
+        "observacao": "data de publicação do edital no portal (coluna \"Publicação na WEB\")"
+      },
+      "data_inicio_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2942669_sei_2942101_edital_n__27_2026__.pdf/@@display-file/file",
+          "titulo": "Resultado dos Recursos - Edital PAEP-EB nº 27/2026",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-12-09"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/resultados-dos-editais/edital_2938397_edital_27.pdf/@@display-file/file",
+          "titulo": "Resultado da Análise Técnica - Edital PAEP-EB nº 27/2026",
+          "tipo": "RESULTADO",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2930533_sei_2930334_edital_27_2026___alteracao_de_cronograma.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital PAEP-EB nº 27/2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-11-18"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2920795_edital_27_2026___alteracao___site.pdf/@@display-file/file",
+          "titulo": "Alteração - Edital PAEP-EB nº 27/2026",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": "2026-11-03"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2905712_sei_2905378_edital_27_2026.pdf/@@display-file/file",
+          "titulo": "Edital PAEP-EB nº 27/2026",
+          "tipo": "EDITAL",
+          "data_publicacao": "2026-10-01"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexo-i_-modelo-de-orcamento-detalhado-paep-eb-2026.docx/@@download/file",
+          "titulo": "Anexo I - Modelo de Orçamento Detalhado PAEP-EB 2026",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-10-05"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/anexoii_termo-de-ciencia-do-palestrastrante-paep-eb.docx/@@download/file",
+          "titulo": "Anexo II - Termo de Ciência do Palestrante PAEP-EB",
+          "tipo": "ANEXO",
+          "data_publicacao": "2026-10-05"
+        },
+        {
+          "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/termo-de-anuencia-dirigente-maximo-paep-eb_2026.docx/@@download/file",
+          "titulo": "Termo de Anuência Dirigente Máximo",
+          "tipo": "OUTRO",
+          "data_publicacao": "2026-10-05"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2905712_sei_2905378_edital_27_2026.pdf/@@display-file/file",
+        "sha256": "d8ccfffca60e7daeee629836b06a515996282fc23f05d0d442cba1b9d4b5cec2",
+        "paginas": 16,
+        "caracteres": 44244
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo essencial ausente: data_fim_inscricoes",
+        "campo incerto: numero (edital mais recente citado na página do programa; a página não indica qual está vigente)"
+      ]
+    }
+  ],
+  "erros": [],
+  "avisos": [
+    "PDF sem texto suficiente em https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital-no-5.pdf/@@display-file/file (0 caracteres em 24 página(s)); provavelmente digitalizado, requer leitura manual ou OCR"
+  ]
+}

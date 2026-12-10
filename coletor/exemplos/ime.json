@@ -1,0 +1,352 @@
+{
+  "fonte": "ime",
+  "execucao": "20261210T191537",
+  "url_fonte": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/inscricoes",
+  "cadastro": {
+    "nome": "Concursos de admissão ao IME",
+    "url": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/inscricoes",
+    "instituicao": "Instituto Militar de Engenharia",
+    "sigla": "IME",
+    "site_url": "https://www.ime.eb.mil.br/"
+  },
+  "opcoes": {
+    "detalhes": true,
+    "ler_pdf": true
+  },
+  "situacao": "sucesso",
+  "iniciada_em": "2026-12-10T19:17:12-03:00",
+  "concluida_em": "2026-12-10T19:17:18-03:00",
+  "total": 3,
+  "processados": 3,
+  "itens_com_falha": [],
+  "resumo": {
+    "campos": {
+      "titulo": {
+        "encontrado": 3,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "instituicao": {
+        "encontrado": 3,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "numero": {
+        "encontrado": 3,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "descricao": {
+        "encontrado": 3,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_publicacao": {
+        "encontrado": 3,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_inicio_inscricoes": {
+        "encontrado": 3,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_fim_inscricoes": {
+        "encontrado": 2,
+        "incerto": 1,
+        "ausente": 0
+      },
+      "valor_global": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 3
+      }
+    },
+    "estados_validacao": {
+      "PENDENTE": 2,
+      "REQUER_REVISAO": 1
+    }
+  },
+  "editais": [
+    {
+      "fonte": "ime",
+      "url_origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf",
+      "titulo": {
+        "valor": "Concurso de admissão ao IME (Exército Brasileiro) - EDITAL CFG/ATIVA 2026-2027",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/inscricoes",
+        "trecho": "EDITAL CFG/ATIVA 2026-2027",
+        "observacao": "o nome do concurso foi acrescentado pelo coletor"
+      },
+      "instituicao": {
+        "valor": "Instituto Militar de Engenharia (IME)",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/inscricoes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "2/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf#page=1",
+        "trecho": "EDITAL Nº 2, DE 5 DE MAIO DE 2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A abertura das inscrições, no período de 27 de maio a 8 de julho de 2026, para o Concurso de Admissão aos Cursos de Formação e Graduação de Oficiais da Ativa (CACFG/Ativa) do Quadro de Engenheiros Militares, de 2025/2026.",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf#page=1",
+        "trecho": "a abertura das inscrições, no período de 27 de maio a 8 de julho de 2026, para o Concurso de Admissão aos Cursos de Formação e Graduação de Oficiais da Ativa (CACFG/Ativa) do Quadro de Engenheiros Militares, de 2025/2026",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-06",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf#page=1",
+        "trecho": "Publicado em: 06/05/2026",
+        "observacao": "publicação no Diário Oficial da União"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-05-27",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf#page=1",
+        "trecho": "inscrições, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-08",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf#page=1",
+        "trecho": "inscrições, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf",
+          "titulo": "EDITAL CFG/ATIVA 2026-2027",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20ATIVA%202026.pdf",
+        "sha256": "2d0100049607dabb4f74a9fdba1adb97b43eb076f244ef7267b33b755ff96f31",
+        "paginas": 36,
+        "caracteres": 126928
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "ime",
+      "url_origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf",
+      "titulo": {
+        "valor": "Concurso de admissão ao IME (Exército Brasileiro) - EDITAL CFG/RESERVA 2026-2027",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/inscricoes",
+        "trecho": "EDITAL CFG/RESERVA 2026-2027",
+        "observacao": "o nome do concurso foi acrescentado pelo coletor"
+      },
+      "instituicao": {
+        "valor": "Instituto Militar de Engenharia (IME)",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfg-ensino-medio/inscricoes",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "3/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf#page=1",
+        "trecho": "EDITAL Nº 3, DE 5 DE MAIO DE 2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A abertura das inscrições, no período de 27 de maio a 8 de julho de 2026, para o Concurso de Admissão aos Cursos de Formação e Graduação de Oficiais da Reserva (CACFG/ Reserva) do Quadro de Engenheiros Militares, de 2025/2026.",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf#page=1",
+        "trecho": "a abertura das inscrições, no período de 27 de maio a 8 de julho de 2026, para o Concurso de Admissão aos Cursos de Formação e Graduação de Oficiais da Reserva (CACFG/ Reserva) do Quadro de Engenheiros Militares, de 2025/2026",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-06",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf#page=1",
+        "trecho": "Publicado em: 06/05/2026",
+        "observacao": "publicação no Diário Oficial da União"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-05-27",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf#page=1",
+        "trecho": "inscrições, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-08",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf#page=1",
+        "trecho": "inscrições, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": null
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf",
+          "titulo": "EDITAL CFG/RESERVA 2026-2027",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfg/2026-2027/CFG%20RESERVA%202026.pdf",
+        "sha256": "4cba8a330b5059a9839f3d121e6aef6a4a7902fc762bf6ef83a436d863a822c4",
+        "paginas": 36,
+        "caracteres": 128162
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "ime",
+      "url_origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf",
+      "titulo": {
+        "valor": "Concurso de admissão ao IME (Exército Brasileiro) - EDITAL C Form 2026-2027",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfrm/informacoes-cfrm",
+        "trecho": "EDITAL C Form 2026-2027",
+        "observacao": "o nome do concurso foi acrescentado pelo coletor"
+      },
+      "instituicao": {
+        "valor": "Instituto Militar de Engenharia (IME)",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/vestibular-e-concursos/cfrm/informacoes-cfrm",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "4/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf#page=1",
+        "trecho": "EDITAL Nº 4, DE 6 DE MAIO DE 2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A abertura das inscrições para o Concurso de Admissão ao Curso de Formação de Oficiais da Ativa (CA/C Form) do Quadro de Engenheiros Militares de 2026/2027, no período de 27 de maio a 8 de julho de 2026.",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf#page=1",
+        "trecho": "a abertura das inscrições para o Concurso de Admissão ao Curso de Formação de Oficiais da Ativa (CA/C Form) do Quadro de Engenheiros Militares de 2026/2027, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-07",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf#page=1",
+        "trecho": "Publicado em: 07/05/2026",
+        "observacao": "publicação no Diário Oficial da União"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-05-27",
+        "situacao": "encontrado",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf#page=1",
+        "trecho": "inscrições para o Concurso de Admissão ao Curso de Formação de Oficiais da Ativa (CA/C Form) do Quadro de Engenheiros Militares de 2026/2027, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-08",
+        "situacao": "incerto",
+        "origem": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf#page=1",
+        "trecho": "inscrições para o Concurso de Admissão ao Curso de Formação de Oficiais da Ativa (CA/C Form) do Quadro de Engenheiros Militares de 2026/2027, no período de 27 de maio a 8 de julho de 2026",
+        "observacao": "uma alteração do edital não pôde ser lida e pode ter mudado o prazo"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf",
+          "titulo": "EDITAL C Form 2026-2027",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/Adt_001_CACForm2025_2026_DOU_92_19maio26.pdf",
+          "titulo": "Adt 01/2026 - CA C Form 2026-2027",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/MIC_CFRM_2026_PUBLICADO.pdf",
+          "titulo": "Manual de Instruções aos Candidatos - CA C Form 2026-2027",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/PedidosdeIsencaoCACFrm.pdf",
+          "titulo": "Relação dos pedidos de isenção - CA C Form 2026-2027",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/1locais_de_exame_para_site_CFORM2026V1.pdf",
+          "titulo": "Locais de prova - CA CForm 2026-2027",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/NOTA_INFORMATIVA_n1_CFORM_recursos_formulacao_questao.pdf",
+          "titulo": "Nota Informativa nº 01 - CA CForm 2026-2027",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/Resultado_Preliminar_CForm2026.pdf",
+          "titulo": "Resultado Preliminar - CA CForm 2026-2027",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/Relatorio_VAGAS_RESERVADAS_CFOrm26.pdf",
+          "titulo": "Resultado Preliminar - CA CForm 2026-2027 (Vagas reservadas conforme a Lei n° 15.142.)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/CFORM%202026.pdf",
+        "sha256": "be54b4a6f0d6a49c824627e07debc3cff304569b1f092a8ab0a0d54bbd82beae",
+        "paginas": 66,
+        "caracteres": 236176
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "PDF do aditamento não pôde ser lido: PDF sem texto suficiente em https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/Adt_001_CACForm2025_2026_DOU_92_19maio26.pdf (0 caracteres em 2 página(s)); provavelmente digitalizado, requer leitura manual ou OCR",
+        "campo incerto: data_fim_inscricoes (uma alteração do edital não pôde ser lida e pode ter mudado o prazo)"
+      ],
+      "ressalvas": []
+    }
+  ],
+  "erros": [],
+  "avisos": [
+    "PDF sem texto suficiente em https://www.ime.eb.mil.br/images/arquivos/admissao/cfrm/2026-2027/Adt_001_CACForm2025_2026_DOU_92_19maio26.pdf (0 caracteres em 2 página(s)); provavelmente digitalizado, requer leitura manual ou OCR"
+  ]
+}

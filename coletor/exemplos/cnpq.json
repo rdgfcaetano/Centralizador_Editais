@@ -1,9 +1,20 @@
 {
   "fonte": "cnpq",
   "url_fonte": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+  "cadastro": {
+    "nome": "Chamadas abertas",
+    "url": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas",
+    "instituicao": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "sigla": "CNPq",
+    "site_url": "https://www.gov.br/cnpq/pt-br"
+  },
+  "opcoes": {
+    "detalhes": true,
+    "ler_pdf": true
+  },
   "situacao": "sucesso",
-  "iniciada_em": "2026-12-10T12:43:49-03:00",
-  "concluida_em": "2026-12-10T12:44:14-03:00",
+  "iniciada_em": "2026-12-10T13:17:03-03:00",
+  "concluida_em": "2026-12-10T13:17:28-03:00",
   "total": 11,
   "resumo": {
     "campos": {
@@ -117,12 +128,14 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/FAQ_38_2026.pdf",
           "titulo": "FAQ",
-          "tipo": "OUTRO"
+          "tipo": "OUTRO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -197,27 +210,32 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Anexo_I_Criterios_dos_CAs.pdf",
           "titulo": "Anexo I - Critérios para avaliação de Bolsas de Produtividade",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Anexo_I_versao_13_10_20_26_alterado_o_criterio_do_CA-DT.pdf",
           "titulo": "Anexo I - Critérios para avaliação de Bolsas de Produtividade - versão atualizada em 13/10/2026",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Criterios_versao_09112026.pdf",
           "titulo": "Anexo I - Critérios para avaliação de Bolsas de Produtividade - versão atualizada em 09/11/2026",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/FAQ_Chamada_33_2026_Bolsas_de_Produtividade_do_CNPq.pdf",
           "titulo": "FAQ",
-          "tipo": "OUTRO"
+          "tipo": "OUTRO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -294,12 +312,14 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/FAQ_Chamada_ARC_34_2026.pdf",
           "titulo": "FAQ",
-          "tipo": "OUTRO"
+          "tipo": "OUTRO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -374,17 +394,20 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_I___Modelo_Estruturado_de_Proposta.docx",
           "titulo": "ANEXO I - Modelo Estruturado de Proposta",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_II___Termo_de_Compromisso.docx",
           "titulo": "ANEXO II - Termo de Compromisso",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -459,7 +482,8 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -534,27 +558,32 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/Anexo_IIChamada30_2026MAIDAI.docx",
           "titulo": "Anexo II: Plano de Trabalho Programa MAI/DAI",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/Anexo_IIIChamada30_2026MAIDAI.docx",
           "titulo": "Anexo III: Declaração Institucional do Representante MAI/DAI",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/Anexo_IVChamada30_2026MAIDAI.docx",
           "titulo": "Anexo IV: Carta de Concordância da Instituição Parceira",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/FAQ30_2026MAIDAI_2822516ATUALIZADO.pdf",
           "titulo": "FAQ",
-          "tipo": "OUTRO"
+          "tipo": "OUTRO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -631,22 +660,26 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ANEXO_II__Chamada39_2026CNPq_Embrapii_2857730.docx",
           "titulo": "Anexo II",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ANEXO_III_Chamada39_2026CNPQEmbrapii_2857735.docx",
           "titulo": "Anexo III",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/FAQ.pdf",
           "titulo": "FAQ",
-          "tipo": "OUTRO"
+          "tipo": "OUTRO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -721,12 +754,14 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/Retificao1Chamada36_2026_CFBBA.pdf",
           "titulo": "Retificação nº 01",
-          "tipo": "RETIFICACAO"
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -801,32 +836,38 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/FAQ_chamada31_2026_2830387.pdf",
           "titulo": "FAQ",
-          "tipo": "OUTRO"
+          "tipo": "OUTRO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_I_chamada_312026_2830333.xls",
           "titulo": "Anexo I - Formulário de Proposta Institucional",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_II_Chamada31_2026_2828156.docx",
           "titulo": "Anexo II - Documento de indicação do Representante Institucional nomeado pelo(a) Pró- Reitor(a) de Extensão ou cargo equivalente da IES/ICT",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_III___Territorios_Atualizado_2830358._.xls",
           "titulo": "Anexo III - Lista de Territórios Priorizados",
-          "tipo": "ANEXO"
+          "tipo": "ANEXO",
+          "data_publicacao": null
         },
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/SEI_2862080_Retificao01.pdf",
           "titulo": "Retificação 01",
-          "tipo": "RETIFICACAO"
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -903,7 +944,8 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {
@@ -978,7 +1020,8 @@
         {
           "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
           "titulo": "Chamada",
-          "tipo": "EDITAL"
+          "tipo": "EDITAL",
+          "data_publicacao": null
         }
       ],
       "pdf_lido": {

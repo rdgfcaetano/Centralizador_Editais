@@ -3,6 +3,7 @@
 // são fictícios (prefixo "[Teste]" e domínio reservado .invalid) e ilustram registros
 // completos, parciais e mínimos; campos não informados permanecem ausentes.
 import { prisma } from "../src/db.js";
+import { normalizarTitulo, normalizarUrl } from "../src/persistencia/normalizacao.js";
 
 const instituicoes = [
   {
@@ -127,6 +128,9 @@ async function main() {
     await prisma.edital.create({
       data: {
         ...edital,
+        tituloNormalizado: normalizarTitulo(edital.titulo),
+        descricaoNormalizada: edital.descricao ? normalizarTitulo(edital.descricao) : null,
+        urlOrigemNormalizada: normalizarUrl(edital.urlOrigem),
         fonte: { connect: { url: fonteUrl } },
         documentos: { create: documentos },
       },

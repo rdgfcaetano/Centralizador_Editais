@@ -1,0 +1,70 @@
+.formulario {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--esp-2);
+}
+
+.rotulo {
+  font-weight: var(--peso-forte);
+}
+
+.campo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--cor-superficie);
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  box-shadow: var(--sombra);
+  padding: var(--esp-1);
+}
+
+.campo:focus-within {
+  outline: 3px solid var(--cor-foco);
+  outline-offset: 2px;
+}
+
+.icone {
+  flex: none;
+  margin-inline: var(--esp-3) var(--esp-2);
+  color: var(--cor-texto-suave);
+}
+
+.campo input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  font-size: var(--texto-m);
+}
+
+.campo input:focus {
+  outline: none;
+}
+
+.campo input::placeholder {
+  color: var(--cor-texto-suave);
+}
+
+.enviar {
+  flex: none;
+  min-height: 44px;
+  padding-inline: var(--esp-4);
+  border: none;
+  border-radius: var(--raio-pilula);
+  background: var(--cor-marca);
+  color: var(--cor-sobre-marca);
+  font-weight: var(--peso-forte);
+  cursor: pointer;
+}
+
+.enviar:hover {
+  background: var(--cor-marca-forte);
+}
+
+.dica {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}

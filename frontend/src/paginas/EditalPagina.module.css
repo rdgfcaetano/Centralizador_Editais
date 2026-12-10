@@ -1,0 +1,286 @@
+.pagina,
+.esqueleto {
+  display: grid;
+  gap: var(--esp-5);
+}
+
+.esqueleto {
+  gap: var(--esp-3);
+}
+
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-1);
+  justify-self: start;
+  min-height: 44px;
+  font-weight: var(--peso-forte);
+}
+
+.cabecalho {
+  display: grid;
+  gap: var(--esp-3);
+  max-width: 56rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-2);
+  color: var(--cor-texto-suave);
+}
+
+.instituicao {
+  padding: 1px var(--esp-2);
+  border-radius: var(--raio-p);
+  background: var(--cor-marca);
+  color: var(--cor-sobre-marca);
+  font-weight: var(--peso-forte);
+}
+
+.titulo {
+  font-size: var(--texto-xl);
+}
+
+.titulo:focus {
+  outline: none;
+}
+
+.titulo:focus-visible {
+  outline: 3px solid var(--cor-foco);
+}
+
+.grade {
+  display: grid;
+  gap: var(--esp-5);
+}
+
+/* Prazo, estado de validação e o botão da fonte oficial: logo abaixo do título no celular, à direita no desktop. */
+.acao {
+  display: grid;
+  gap: var(--esp-3);
+  align-content: start;
+  padding: var(--esp-4);
+  background: var(--cor-superficie);
+  border: var(--borda);
+  border-radius: var(--raio-g);
+  box-shadow: var(--sombra);
+}
+
+.cta {
+  width: 100%;
+}
+
+.semLink {
+  display: flex;
+  gap: var(--esp-2);
+  padding: var(--esp-3);
+  border: 2px dashed var(--cor-revisao);
+  border-radius: var(--raio-m);
+  background: var(--cor-revisao-fundo);
+  color: var(--cor-revisao);
+  font-weight: var(--peso-forte);
+}
+
+.semLink svg {
+  flex: none;
+  margin-top: 3px;
+}
+
+.aviso,
+.fonte {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}
+
+.principal {
+  display: grid;
+  gap: var(--esp-6);
+  min-width: 0;
+}
+
+.secao {
+  display: grid;
+  gap: var(--esp-3);
+}
+
+.tituloSecao {
+  font-size: var(--texto-l);
+}
+
+.notaSecao {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}
+
+.ficha {
+  display: grid;
+  margin: 0;
+  border: 2px solid var(--cor-divisoria);
+  border-radius: var(--raio-m);
+  background: var(--cor-superficie);
+}
+
+.linhaFicha {
+  display: grid;
+  gap: var(--esp-1);
+  padding: var(--esp-3) var(--esp-4);
+}
+
+.linhaFicha + .linhaFicha {
+  border-top: 2px solid var(--cor-divisoria);
+}
+
+.linhaFicha dt {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}
+
+.linhaFicha dd {
+  margin: 0;
+  font-weight: var(--peso-forte);
+  overflow-wrap: anywhere;
+}
+
+.semValor {
+  color: var(--cor-incerto);
+  font-style: italic;
+}
+
+.linhaFicha dd.semValor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-1);
+}
+
+.motivo {
+  flex-basis: 100%;
+  font-size: var(--texto-s);
+  font-weight: var(--peso-normal);
+  font-style: normal;
+}
+
+/* Trecho que justifica a classificação, em linha própria abaixo do valor. */
+.nota {
+  display: block;
+  font-size: var(--texto-s);
+  font-weight: var(--peso-normal);
+  color: var(--cor-texto-suave);
+}
+
+.descricao {
+  display: grid;
+  gap: var(--esp-3);
+  max-width: var(--largura-leitura);
+}
+
+.pendencias,
+.documentos,
+.historico,
+.duplicatas ul {
+  display: grid;
+  gap: var(--esp-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pendencias li {
+  display: flex;
+  gap: var(--esp-2);
+  padding: var(--esp-3);
+  border: 2px dashed var(--cor-revisao);
+  border-radius: var(--raio-m);
+  background: var(--cor-revisao-fundo);
+  color: var(--cor-revisao);
+  overflow-wrap: anywhere;
+}
+
+.pendencias svg,
+.documentos svg,
+.duplicatas > svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.documentos li {
+  display: flex;
+  gap: var(--esp-3);
+  padding: var(--esp-3);
+  border: 2px solid var(--cor-divisoria);
+  border-radius: var(--raio-m);
+  background: var(--cor-superficie);
+  overflow-wrap: anywhere;
+}
+
+.documentos a {
+  font-weight: var(--peso-forte);
+}
+
+.removido {
+  border-style: dashed;
+  background: var(--cor-superficie-alt);
+}
+
+.infoDocumento {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}
+
+.historico {
+  gap: 0;
+  border-left: 3px solid var(--cor-marca);
+  padding-left: var(--esp-4);
+}
+
+.historico li {
+  display: grid;
+  padding-block: var(--esp-2);
+}
+
+.historico time {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}
+
+.esqueletoHistorico {
+  display: grid;
+  gap: var(--esp-2);
+}
+
+.duplicatas {
+  display: flex;
+  gap: var(--esp-3);
+  padding: var(--esp-4);
+  border: 2px dashed var(--cor-incerto);
+  border-radius: var(--raio-m);
+  background: var(--cor-incerto-fundo);
+}
+
+.duplicatas ul {
+  gap: var(--esp-1);
+  margin-top: var(--esp-2);
+}
+
+@media (min-width: 60rem) {
+  .titulo {
+    font-size: var(--texto-titulo);
+  }
+
+  .grade {
+    grid-template-columns: minmax(0, 1fr) 22rem;
+    align-items: start;
+  }
+
+  .acao {
+    order: 2;
+    position: sticky;
+    top: var(--esp-4);
+  }
+
+  .linhaFicha {
+    grid-template-columns: 14rem minmax(0, 1fr);
+  }
+}

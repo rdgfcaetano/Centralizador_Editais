@@ -1,0 +1,18 @@
+{
+  // Só verificação de tipos (npm run typecheck): o Node executa os arquivos .ts diretamente,
+  // removendo os tipos, por isso só é permitida sintaxe TypeScript que possa ser apagada.
+  "compilerOptions": {
+    "target": "es2024",
+    "module": "nodenext",
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "strict": true,
+    "allowJs": true,
+    "checkJs": false,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}

@@ -1,0 +1,82 @@
+.prazo {
+  display: grid;
+  gap: var(--esp-1);
+  padding: var(--esp-3);
+  border-radius: var(--raio-m);
+}
+
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-2);
+  font-family: var(--fonte-display);
+  font-weight: var(--peso-display);
+  font-size: var(--texto-l);
+  line-height: 1.2;
+}
+
+.titulo svg {
+  flex: none;
+}
+
+.pagina .titulo {
+  font-size: var(--texto-xl);
+}
+
+.confirmado {
+  background: var(--cor-acento);
+  border: var(--borda);
+}
+
+.nao_revisado {
+  background: var(--cor-superficie);
+  border: 2px dashed var(--cor-incerto);
+}
+
+.nao_confirmado {
+  background: var(--cor-incerto-fundo);
+  border: 2px dashed var(--cor-incerto);
+}
+
+.nao_confirmado .titulo {
+  color: var(--cor-incerto);
+}
+
+.detalhe,
+.nota,
+.urgencia {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-1);
+  font-size: var(--texto-s);
+}
+
+.detalhe,
+.nota {
+  color: var(--cor-texto-suave);
+}
+
+.nota {
+  font-size: var(--texto-xs);
+}
+
+.urgencia {
+  font-weight: var(--peso-forte);
+  color: var(--cor-urgente);
+}
+
+/* Urgência confirmada: preenchida. Condicional (data não revisada): só contorno, em tom de possibilidade. */
+.certa {
+  justify-self: start;
+  padding: 2px var(--esp-2);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-urgente-fundo);
+  border: 2px solid var(--cor-urgente);
+}
+
+.condicional {
+  justify-self: start;
+  padding: 2px var(--esp-2);
+  border-radius: var(--raio-pilula);
+  border: 2px dashed var(--cor-urgente);
+}

@@ -1,0 +1,72 @@
+/* Botões e links com aparência de botão, compartilhados pelas páginas. */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--esp-2);
+  min-height: 44px;
+  padding: var(--esp-2) var(--esp-4);
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  font-weight: var(--peso-forte);
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--cor-contorno);
+  transition:
+    transform var(--transicao),
+    box-shadow var(--transicao);
+}
+
+.botao:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--cor-contorno);
+}
+
+.botao:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--cor-contorno);
+}
+
+.botao:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.primario {
+  background: var(--cor-marca);
+  color: var(--cor-sobre-marca);
+}
+
+.primario:hover {
+  background: var(--cor-marca-forte);
+}
+
+.destaque {
+  background: var(--cor-acento);
+  color: var(--cor-texto);
+}
+
+.grande {
+  min-height: 56px;
+  padding: var(--esp-3) var(--esp-5);
+  font-size: var(--texto-l);
+  font-family: var(--fonte-display);
+  font-weight: var(--peso-display);
+}
+
+.texto {
+  border: none;
+  box-shadow: none;
+  background: none;
+  padding-inline: var(--esp-2);
+  color: var(--cor-marca-forte);
+  text-decoration: underline;
+}
+
+.texto:hover,
+.texto:active {
+  transform: none;
+  box-shadow: none;
+}

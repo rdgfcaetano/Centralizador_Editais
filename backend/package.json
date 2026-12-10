@@ -5,20 +5,29 @@
   "description": "API e banco de dados do Centralizador de Editais Científicos",
   "type": "module",
   "scripts": {
-    "start": "node src/server.js",
+    "start": "node src/server.ts",
+    "typecheck": "tsc",
     "test": "node --test",
     "db:generate": "prisma generate",
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "prisma db seed",
     "db:studio": "prisma studio",
+    "coleta:importar": "node scripts/importar-coleta.js",
+    "coleta:historico": "node scripts/historico.js",
+    "editais:classificar": "node scripts/classificar-editais.js",
     "postinstall": "prisma generate"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",
-    "@prisma/client": "7.10.1"
+    "@prisma/client": "7.10.1",
+    "express": "5.3.0",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "prisma": "7.10.1"
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.5",
+    "prisma": "7.10.1",
+    "typescript": "7.0.2"
   }
 }

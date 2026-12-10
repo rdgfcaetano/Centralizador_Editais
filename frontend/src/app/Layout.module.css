@@ -1,0 +1,62 @@
+.cabecalho {
+  background: var(--cor-marca);
+  border-bottom: var(--borda);
+}
+
+.faixa,
+.conteudo,
+.rodape p {
+  width: 100%;
+  max-width: var(--largura-conteudo);
+  margin-inline: auto;
+  padding-inline: var(--esp-4);
+}
+
+.faixa {
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-2);
+  color: var(--cor-sobre-marca);
+  text-decoration: none;
+  font-family: var(--fonte-display);
+  font-weight: var(--peso-display);
+  font-size: var(--texto-l);
+}
+
+.marca:focus-visible {
+  outline-color: var(--cor-acento);
+}
+
+.simbolo {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--raio-p);
+  background: var(--cor-acento);
+  color: var(--cor-texto);
+  border: 2px solid var(--cor-contorno);
+  transform: rotate(-6deg);
+}
+
+.conteudo {
+  padding-block: var(--esp-5) var(--esp-8);
+  min-height: 70vh;
+}
+
+.conteudo:focus {
+  outline: none;
+}
+
+.rodape {
+  border-top: 2px solid var(--cor-divisoria);
+  padding-block: var(--esp-5);
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}

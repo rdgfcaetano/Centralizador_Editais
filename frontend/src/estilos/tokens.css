@@ -1,0 +1,90 @@
+/*
+ * Design tokens: a identidade visual inteira (cores, tipografia, espaçamentos, raios e sombras)
+ * está aqui. Os componentes usam só estas variáveis; para trocar a marca, altere este arquivo.
+ *
+ * Contraste (WCAG AA): todo par texto/fundo abaixo foi conferido com no mínimo 4,5:1
+ * (texto normal) ou 3:1 (bordas e ícones). Ao trocar uma cor, confira o par correspondente.
+ */
+:root {
+  /* Marca */
+  --cor-marca: #5b21e6; /* violeta elétrico; branco sobre ele: 7,5:1 */
+  --cor-marca-forte: #3d0fb0; /* hover e texto de marca sobre fundo claro: 10,5:1 */
+  --cor-marca-suave: #ece4ff;
+  --cor-acento: #d4ff3a; /* limão: só como fundo, com --cor-texto por cima (15,2:1) */
+  --cor-sobre-marca: #ffffff;
+
+  /* Neutros */
+  --cor-fundo: #fff8ef; /* fundo quente da página */
+  --cor-superficie: #ffffff; /* cards e painéis */
+  --cor-superficie-alt: #f4efe7;
+  --cor-texto: #1b1530; /* 16,7:1 sobre --cor-fundo */
+  --cor-texto-suave: #4f4866; /* 8,1:1 sobre --cor-fundo */
+  --cor-contorno: #1b1530; /* bordas "duras" dos cards e botões */
+  --cor-divisoria: #ddd5c8;
+  --cor-foco: #0057ff; /* anel de foco: 5,2:1 sobre --cor-fundo; no cabeçalho violeta usa --cor-acento */
+
+  /* Cor com significado: urgência do prazo (sempre acompanhada de texto e ícone) */
+  --cor-urgente: #b42318; /* 5,4:1 sobre --cor-urgente-fundo */
+  --cor-urgente-fundo: #ffe4dc;
+
+  /* Estado de validação (sempre acompanhado de texto e ícone) */
+  --cor-confirmado: #116329; /* 6,5:1 sobre --cor-confirmado-fundo */
+  --cor-confirmado-fundo: #dcf7e3;
+  --cor-revisao: #7a4100; /* 7,3:1 sobre --cor-revisao-fundo */
+  --cor-revisao-fundo: #fff1d6;
+  --cor-incerto: #4f4866; /* tratamento neutro da incerteza: contorno tracejado */
+  --cor-incerto-fundo: #f4f1f8;
+
+  /* Erro de sistema (falha da API), distinto da urgência do prazo */
+  --cor-erro: #9f1239;
+  --cor-erro-fundo: #ffe4ea;
+
+  /* Tipografia */
+  --fonte-display: "Bricolage Grotesque Variable", "Arial Black", system-ui, sans-serif;
+  --fonte-texto: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --texto-xs: 0.8125rem;
+  --texto-s: 0.9375rem;
+  --texto-m: 1.0625rem;
+  --texto-l: 1.25rem;
+  --texto-xl: clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem);
+  --texto-titulo: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); /* título do edital no detalhe */
+  --texto-2xl: clamp(2rem, 1.4rem + 3vw, 3.4rem);
+  --peso-normal: 400;
+  --peso-forte: 700;
+  --peso-display: 800;
+  --altura-linha: 1.5;
+  --altura-linha-titulo: 1.15;
+
+  /* Espaçamentos (escala de 4 px) */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+
+  /* Raios */
+  --raio-p: 8px;
+  --raio-m: 14px;
+  --raio-g: 22px;
+  --raio-pilula: 999px;
+
+  /* Bordas e sombras ("duras", sem desfoque) */
+  --borda: 2px solid var(--cor-contorno);
+  --sombra: 4px 4px 0 var(--cor-contorno);
+  --sombra-elevada: 6px 6px 0 var(--cor-contorno);
+  --sombra-painel: 0 -4px 0 var(--cor-contorno);
+
+  /* Layout e movimento */
+  --largura-conteudo: 72rem;
+  --largura-leitura: 46rem;
+  --transicao: 150ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transicao: 0ms;
+  }
+}

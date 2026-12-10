@@ -1,0 +1,132 @@
+.abertura {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--esp-3);
+  max-width: var(--largura-leitura);
+  margin-bottom: var(--esp-6);
+}
+
+.chamada {
+  font-size: var(--texto-2xl);
+  letter-spacing: -0.02em;
+}
+
+.subtitulo {
+  font-size: var(--texto-l);
+  color: var(--cor-texto-suave);
+  margin-bottom: var(--esp-2);
+}
+
+.grade {
+  display: grid;
+  gap: var(--esp-5);
+}
+
+/* O painel lateral só aparece no desktop; no celular os filtros ficam no bottom sheet. */
+.lateral {
+  display: none;
+}
+
+.tituloLateral {
+  font-size: var(--texto-l);
+  margin-bottom: var(--esp-4);
+}
+
+.resultados {
+  display: grid;
+  align-content: start;
+  gap: var(--esp-4);
+  min-width: 0;
+}
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+}
+
+.contagem {
+  font-size: var(--texto-xl);
+}
+
+.acoesBarra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-2);
+}
+
+.ordem {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-2);
+  font-size: var(--texto-s);
+  font-weight: var(--peso-forte);
+}
+
+.ordem select {
+  min-height: 44px;
+  padding: var(--esp-1) var(--esp-3);
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie);
+  font-weight: var(--peso-forte);
+  cursor: pointer;
+}
+
+.lista {
+  display: grid;
+  gap: var(--esp-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  transition: opacity var(--transicao);
+}
+
+.lista > li {
+  display: grid;
+}
+
+/* Novos filtros carregando: a lista anterior continua visível, esmaecida. */
+.atualizando {
+  opacity: 0.55;
+}
+
+.mais {
+  display: grid;
+  justify-items: center;
+  gap: var(--esp-3);
+  margin-top: var(--esp-3);
+}
+
+.mostrando {
+  font-size: var(--texto-s);
+  color: var(--cor-texto-suave);
+}
+
+@media (min-width: 40rem) {
+  .lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .grade {
+    grid-template-columns: 17rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .lateral {
+    display: block;
+    position: sticky;
+    top: var(--esp-4);
+    padding: var(--esp-4);
+    background: var(--cor-superficie);
+    border: var(--borda);
+    border-radius: var(--raio-g);
+    max-height: calc(100vh - 2 * var(--esp-4));
+    overflow-y: auto;
+  }
+}

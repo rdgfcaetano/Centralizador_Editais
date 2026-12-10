@@ -69,7 +69,7 @@ Todas as tabelas têm também `criado_em` e `atualizado_em`, omitidos do diagram
 
 ## Fora do modelo inicial
 
-Usuários, perfis, alertas e preferências não fazem parte do MVP e não foram modelados. Também ficaram para quando a coleta real estiver em andamento:
+Usuários, perfis, alertas e preferências não fazem parte do MVP e não foram modelados. Também ficaram para quando a coleta real estiver em andamento (os três itens abaixo foram implementados na Sprint 5; ver [`PERSISTENCIA_SPRINT_5.md`](PERSISTENCIA_SPRINT_5.md)):
 
 - identificação de duplicatas entre coletas (por exemplo, por número oficial do edital ou por `url_origem` dentro da fonte);
 - histórico de alterações de prazo, retificação e situação, que hoje é representado apenas pelos documentos do tipo `RETIFICACAO` e `RESULTADO`;

@@ -41,6 +41,21 @@ class Validar(unittest.TestCase):
         self.assertEqual(resultado.estado_validacao, REQUER_REVISAO)
         self.assertIn("a página e o PDF divergem", resultado.pendencias[0])
 
+    def test_campo_secundario_incerto_vira_pendencia_sem_exigir_revisao(self):
+        resultado = validar(edital(valor_global=Campo(situacao=INCERTO, observacao="valores diferentes")))
+        self.assertEqual(resultado.estado_validacao, PENDENTE)
+        self.assertEqual(resultado.pendencias, ["campo incerto: valor_global (valores diferentes)"])
+
+    def test_ressalva_vira_pendencia_sem_esconder_outro_problema(self):
+        registro = edital()
+        registro.ressalvas.append("prazo da página difere do PDF")
+        self.assertEqual(validar(registro).estado_validacao, PENDENTE)
+        self.assertEqual(registro.pendencias, ["prazo da página difere do PDF"])
+
+        registro = edital(data_fim_inscricoes=Campo())
+        registro.ressalvas.append("prazo da página difere do PDF")
+        self.assertEqual(validar(registro).estado_validacao, INCOMPLETO)
+
     def test_datas_inconsistentes_requerem_revisao(self):
         resultado = validar(edital(data_fim_inscricoes=Campo.encontrado(date(2026, 9, 1), URL)))
         self.assertEqual(resultado.estado_validacao, REQUER_REVISAO)

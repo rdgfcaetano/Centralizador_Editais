@@ -1,0 +1,184 @@
+/* Grupos de filtro (painel lateral no desktop e bottom sheet no celular) e chips em uso. */
+.grupos {
+  display: grid;
+  gap: var(--esp-5);
+}
+
+.tituloGrupo {
+  font-size: var(--texto-m);
+  margin-bottom: var(--esp-2);
+}
+
+.opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-1);
+  min-height: 40px;
+  padding: var(--esp-1) var(--esp-3);
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie);
+  font-size: var(--texto-s);
+  font-weight: var(--peso-forte);
+  cursor: pointer;
+  transition: background-color var(--transicao);
+}
+
+.chip:hover {
+  background: var(--cor-marca-suave);
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--cor-marca);
+  color: var(--cor-sobre-marca);
+}
+
+.contagem {
+  min-width: 1.6em;
+  padding: 0 var(--esp-1);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie-alt);
+  color: var(--cor-texto);
+  font-size: var(--texto-xs);
+  text-align: center;
+}
+
+.chip[aria-pressed="true"] .contagem {
+  background: var(--cor-acento);
+}
+
+/* Filtros em uso */
+.ativos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-2);
+}
+
+.listaAtivos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chipAtivo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-1);
+  min-height: 36px;
+  padding: var(--esp-1) var(--esp-2) var(--esp-1) var(--esp-3);
+  border: 2px solid var(--cor-contorno);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-acento);
+  font-size: var(--texto-s);
+  font-weight: var(--peso-forte);
+  cursor: pointer;
+}
+
+.chipAtivo:hover {
+  background: var(--cor-urgente-fundo);
+}
+
+.limpar {
+  min-height: 36px;
+  padding-inline: var(--esp-2);
+  border: none;
+  background: none;
+  color: var(--cor-marca-forte);
+  font-weight: var(--peso-forte);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Celular: botão + bottom sheet. Some no desktop, onde o painel lateral fica visível. */
+.mobile {
+  display: contents;
+}
+
+.abrirFiltros {
+  min-height: 44px;
+}
+
+.contador {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding-inline: var(--esp-1);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-marca);
+  color: var(--cor-sobre-marca);
+  font-size: var(--texto-xs);
+}
+
+.painel {
+  width: 100%;
+  max-width: 40rem;
+  max-height: 88vh;
+  margin: auto auto 0;
+  padding: 0;
+  border: var(--borda);
+  border-bottom: none;
+  border-radius: var(--raio-g) var(--raio-g) 0 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  box-shadow: var(--sombra-painel);
+}
+
+.painel[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.painel::backdrop {
+  background: rgb(27 21 48 / 0.55);
+}
+
+.cabecalhoPainel,
+.rodapePainel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-3);
+  padding: var(--esp-3) var(--esp-4);
+}
+
+.cabecalhoPainel {
+  border-bottom: 2px solid var(--cor-divisoria);
+}
+
+.corpoPainel {
+  overflow-y: auto;
+  padding: var(--esp-4);
+}
+
+.rodapePainel {
+  border-top: 2px solid var(--cor-divisoria);
+  background: var(--cor-superficie);
+}
+
+.fecharPainel {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--cor-contorno);
+  border-radius: var(--raio-pilula);
+  background: var(--cor-superficie);
+  cursor: pointer;
+}
+
+@media (min-width: 60rem) {
+  .mobile {
+    display: none;
+  }
+}

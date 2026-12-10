@@ -94,9 +94,9 @@ class Conciliar(unittest.TestCase):
         self.assertEqual((campo.situacao, campo.origem), (ENCONTRADO, URL))
         self.assertIn("confirmado no PDF", campo.observacao)
 
-    def test_divergencia_mantem_valor_da_pagina_como_incerto(self):
+    def test_divergencia_mantem_o_valor_da_pagina_e_registra_o_do_pdf(self):
         campo = extracao.conciliar(self.pagina(date(2027, 1, 15)), self.pdf(date(2026, 12, 8)), "o prazo")
-        self.assertEqual((campo.valor, campo.situacao), (date(2027, 1, 15), INCERTO))
+        self.assertEqual((campo.valor, campo.situacao), (date(2027, 1, 15), ENCONTRADO))
         self.assertIn("a página informa 15/01/2027", campo.observacao)
         self.assertIn("informa 08/12/2026", campo.observacao)
 
@@ -121,6 +121,11 @@ class ClassificarDocumento(unittest.TestCase):
             "Errata nº 1 - 13/10/2026": "RETIFICACAO",
             "ANEXO I - Modelo Estruturado de Proposta": "ANEXO",
             "Resultado preliminar": "RESULTADO",
+            "Alteração do Resultado Final do Edital nº 5/2026": "RESULTADO",
+            "Edital nº 17/2026 - Prorrogação": "RETIFICACAO",
+            "Edital nº 13/2026 - Lista de Inscritos": "OUTRO",
+            "Edital nº 17/2026 - Relação das Inscrições Recebidas": "OUTRO",
+            "Edital nº 5/2026 - Termo de Outorga e Aceite de Bolsa": "OUTRO",
             "FAQ": "OUTRO",
             None: "OUTRO",
         }

@@ -1,0 +1,37 @@
+.linha {
+  display: block;
+  border-radius: var(--raio-p);
+  background: var(--cor-superficie-alt);
+  animation: pulsar 1.4s ease-in-out infinite;
+}
+
+.card {
+  display: grid;
+  gap: var(--esp-3);
+  padding: var(--esp-4);
+  background: var(--cor-superficie);
+  border: 2px solid var(--cor-divisoria);
+  border-radius: var(--raio-g);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+}
+
+.chips .linha {
+  border-radius: var(--raio-pilula);
+}
+
+@keyframes pulsar {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .linha {
+    animation: none;
+  }
+}

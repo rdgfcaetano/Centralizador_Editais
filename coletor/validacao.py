@@ -4,14 +4,18 @@
 - Essenciais: sem eles o registro existe, mas não serve ao usuário (por exemplo, sem prazo).
 - Opcionais: podem ficar ausentes sem pendência.
 
-Campos incertos, datas inconsistentes e documentos não interpretados levam a REQUER_REVISAO,
-que prevalece sobre INCOMPLETO. Sem nenhum problema, o edital fica PENDENTE de revisão humana.
+REQUER_REVISAO fica para o que pode levar alguém a perder o prazo ou a ler o edital errado: campo
+incerto, datas inconsistentes e documentos não interpretados. Ele prevalece sobre INCOMPLETO.
+Campos secundários incertos e ressalvas da extração também aparecem nas pendências, mas não mudam
+o estado. Sem problema essencial, o edital fica PENDENTE (extraído, não conferido por uma pessoa).
 """
 
 from modelos import AUSENTE, INCERTO, INCOMPLETO, PENDENTE, REQUER_REVISAO, Edital
 
 OBRIGATORIOS = ("titulo",)
 ESSENCIAIS = ("data_fim_inscricoes",)
+# Incertos, aparecem como "Não confirmado" na interface, e o edital continua utilizável.
+SECUNDARIOS = ("descricao", "data_publicacao", "valor_global")
 
 
 def validar(edital: Edital) -> Edital:
@@ -29,12 +33,13 @@ def validar(edital: Edital) -> Edital:
         campo = getattr(edital, nome)
         if campo.situacao == INCERTO:
             edital.pendencias.append(f"campo incerto: {nome} ({campo.observacao})")
-            revisar = True
+            revisar = revisar or nome not in SECUNDARIOS
 
     for problema in _inconsistencias(edital):
         edital.pendencias.append(problema)
         revisar = True
 
+    edital.pendencias.extend(edital.ressalvas)
     edital.estado_validacao = REQUER_REVISAO if revisar else INCOMPLETO if incompleto else PENDENTE
     return edital
 

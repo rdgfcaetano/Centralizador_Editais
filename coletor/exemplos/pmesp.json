@@ -1,0 +1,755 @@
+{
+  "fonte": "pmesp",
+  "execucao": "20261210T191537",
+  "url_fonte": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+  "cadastro": {
+    "nome": "Concursos da Polícia Militar de São Paulo",
+    "url": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+    "instituicao": "Polícia Militar do Estado de São Paulo",
+    "sigla": "PMESP",
+    "site_url": "https://www.policiamilitar.sp.gov.br/"
+  },
+  "opcoes": {
+    "detalhes": true,
+    "ler_pdf": true
+  },
+  "situacao": "sucesso",
+  "iniciada_em": "2026-12-10T19:16:54-03:00",
+  "concluida_em": "2026-12-10T19:17:10-03:00",
+  "total": 6,
+  "processados": 6,
+  "itens_com_falha": [],
+  "resumo": {
+    "campos": {
+      "titulo": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "instituicao": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "numero": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "descricao": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_publicacao": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_inicio_inscricoes": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_fim_inscricoes": {
+        "encontrado": 6,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "valor_global": {
+        "encontrado": 0,
+        "incerto": 0,
+        "ausente": 6
+      }
+    },
+    "estados_validacao": {
+      "PENDENTE": 6
+    }
+  },
+  "editais": [
+    {
+      "fonte": "pmesp",
+      "url_origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
+      "titulo": {
+        "valor": "Edital DP- 4/321/26 – Concurso para Aluno-Soldado PM",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Polícia Militar do Estado de São Paulo (PMESP)",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "DP-4/321/26",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": "DP- 4/321/26",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Diretoria de Pessoal da Polícia Militar do Estado de São Paulo torna pública a abertura das inscrições para a realização de concurso público e estabelece normas específicas destinadas a selecionar candidatos, do sexo masculino e feminino, visando ao provimento de 2000 (dois mil) cargos de Aluno-Soldado PM, para ingresso no Quadro de Praças (QP).",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-05",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=1",
+        "trecho": "Publicado no DOESP n° 211, de 05/11/26",
+        "observacao": "publicação no Diário Oficial do Estado"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-09",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
+        "trecho": "Início das Inscrições: 09 de novembro de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-07",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf#page=5",
+        "trecho": "inscrições deverão ser realizadas somente pela INTERNET, no site www.vunesp.com.br, no período das 10h00 de 09 de novembro de 2026 às 23h59 de 07 de janeiro de 2027",
+        "observacao": "Atualizado conforme Comunicado nº DP-34/321/26, publicado no DOESP n° 226, de 27/11/26; a página do concurso ainda informa 22/12/2026"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf",
+          "titulo": "Consulte o Edital de Concurso Público",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/10.2.-Minuta-do-Edital-no-DP-4.321.26_-versao-final-.pdf",
+        "sha256": "0be83cd458695cb59a33ff011b10cc2e0d90977acf41af3377a9304adaf4c7d6",
+        "paginas": 84,
+        "caracteres": 184717
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [
+        "prazo do edital difere da página: Atualizado conforme Comunicado nº DP-34/321/26, publicado no DOESP n° 226, de 27/11/26; a página do concurso ainda informa 22/12/2026"
+      ],
+      "ressalvas": [
+        "prazo do edital difere da página: Atualizado conforme Comunicado nº DP-34/321/26, publicado no DOESP n° 226, de 27/11/26; a página do concurso ainda informa 22/12/2026"
+      ]
+    },
+    {
+      "fonte": "pmesp",
+      "url_origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-26-concurso-para-aluno-soldado-pm/",
+      "titulo": {
+        "valor": "Edital DP- 3/321/26 – Concurso para Aluno-Soldado PM",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Polícia Militar do Estado de São Paulo (PMESP)",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "DP-3/321/26",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": "DP- 3/321/26",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Diretoria de Pessoal da Polícia Militar do Estado de São Paulo torna pública a abertura das inscrições para a realização de concurso público e estabelece normas específicas destinadas a selecionar candidatos, do sexo masculino e feminino, visando ao provimento de 2000 (dois mil) cargos de Aluno-Soldado PM, para ingresso no Quadro de Praças (QP).",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-26-concurso-para-aluno-soldado-pm/",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-06-03",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/06/PMES2601_306_20260602183524.pdf.pdf#page=1",
+        "trecho": "Publicado no DOESP nº 105, de 03/06/2026",
+        "observacao": "publicação no Diário Oficial do Estado"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-06-15",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-26-concurso-para-aluno-soldado-pm/",
+        "trecho": "Início das Inscrições: 15 de junho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-08-21",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-26-concurso-para-aluno-soldado-pm/",
+        "trecho": "Término das Inscrições: 21 de agosto de 2026",
+        "observacao": "confirmado no PDF (https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/06/PMES2601_306_20260602183524.pdf.pdf#page=6)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/06/PMES2601_306_20260602183524.pdf.pdf",
+          "titulo": "Consulte o Edital de Concurso Público",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/COMUNICADO-no-DP-565_312_26-Resultado-dos-Recursos.pdf",
+          "titulo": "Resultado dos Recursos de Isenção da Taxa de Inscrição",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/09/DoeCo-124.323.25-Conv.-Ex.-Conhec.-03.26.pdf",
+          "titulo": "Convocação Etapa de Exames de Conhecimentos",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/09/COMUNICADO-No-DP-029_321_26-GABARITO-PRELIMINAR-3-321-26.pdf",
+          "titulo": "Gabarito Preliminar Oficial",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/10/COMUNICADO-No-DP-031_321_26-Gabarito-Definitivo-da-prova-escrita-Edital-3-321-26.pdf",
+          "titulo": "Gabarito Definitivo Oficial",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/Comunicado-DP-156.323.26-Classificacao-Geral-Definitiva-dos-Exames-de-Conhecimentos-Ed-3.321.26.pdf",
+          "titulo": "Classificação Geral Definitiva",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/Comunicado-DP-33.321.26-Cronograma-Geral-Edital-3.321.26.pdf",
+          "titulo": "Cronograma Geral",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/Comunicado-DP-158.323.26-Convocacao-PPI.pdf",
+          "titulo": "Convocação para o PPI",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/Comunicado-DP-157.323.26-Convocacao-TAF-3-26.pdf",
+          "titulo": "Convocação para o TAF",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/06/PMES2601_306_20260602183524.pdf.pdf",
+        "sha256": "fcfd2e3a0176d767787f89b18a1c96eba00e6cc3fd7640af263fa936f413035b",
+        "paginas": 78,
+        "caracteres": 151591
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "pmesp",
+      "url_origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-26-concurso-para-cadete-pm/",
+      "titulo": {
+        "valor": "Edital DP- 2/321/26 – Concurso para Cadete PM",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Polícia Militar do Estado de São Paulo (PMESP)",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "DP-2/321/26",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": "DP- 2/321/26",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Diretoria de Pessoal da Polícia Militar do Estado de São Paulo torna pública a abertura das inscrições para a realização de concurso público e estabelece normas específicas destinadas a selecionar candidatos, do sexo masculino e feminino, visando ao provimento de 200 (duzentos) cargos de Cadete PM, para ingresso no Quadro de Oficiais de Estado-Maior (QOEM).",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-26-concurso-para-cadete-pm/",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-05-22",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/05/8.-Minuta-do-Edital-no-DP-2.321.26-v.8_v.-final-site-PM-e-VUNESP.pdf#page=1",
+        "trecho": "Publicado no DOESP nº 96, de 22/05/2026",
+        "observacao": "publicação no Diário Oficial do Estado"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-06-01",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-26-concurso-para-cadete-pm/",
+        "trecho": "Início das Inscrições: 01 de junho de 2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-07-15",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-26-concurso-para-cadete-pm/",
+        "trecho": "Término das Inscrições: 15 de julho de 2026",
+        "observacao": "confirmado no PDF (https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/05/8.-Minuta-do-Edital-no-DP-2.321.26-v.8_v.-final-site-PM-e-VUNESP.pdf#page=6)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/05/8.-Minuta-do-Edital-no-DP-2.321.26-v.8_v.-final-site-PM-e-VUNESP.pdf",
+          "titulo": "Consulte o Edital de Concurso Público",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/DoeCo-097.323.26-Convocacao-Exames-Conhec.pdf",
+          "titulo": "Convocação para os Exames de Conhecimentos",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/09/COMUNICADO-No-DP-027_321_26.pdf",
+          "titulo": "Gabarito Definitivo Oficial",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/10/COMUNICADO-No-DP-138_323_26.pdf",
+          "titulo": "Classificação Final Definitiva - Exames de Conhecimentos (Parte I e II)",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/10/COMUNICADO-No-DP-139_323_26.pdf",
+          "titulo": "Convocação para PPI",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/10/COMUNICADO-No-DP-140_323_26.pdf",
+          "titulo": "Convocação para o Exame de Aptidão Física (EAF)",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/10/Comunicado-030.321.26-Atualizado-com-as-Retificacoes-004-e-005.321.26.pdf",
+          "titulo": "Cronograma Geral de Etapas (Atualizado com Retificações)",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/05/8.-Minuta-do-Edital-no-DP-2.321.26-v.8_v.-final-site-PM-e-VUNESP.pdf",
+        "sha256": "5af9080ae450d2a6ddd625fbab0cfe5d4dcdadac071d6cc63d0499830fc1f666",
+        "paginas": 89,
+        "caracteres": 169690
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "pmesp",
+      "url_origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-1-321-26-concurso-para-2-ten-med-pm-estagiario/",
+      "titulo": {
+        "valor": "Edital DP-1/321/26 – Concurso para 2° Ten Med PM Estagiário",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Polícia Militar do Estado de São Paulo (PMESP)",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "DP-1/321/26",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": "DP-1/321/26",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Diretoria de Pessoal da Polícia Militar do Estado de São Paulo torna pública a abertura das inscrições para a realização de concurso público e estabelece normas\nespecíficas destinadas a selecionar candidatos, do sexo masculino e feminino, visando ao provimento de 36 (trinta e seis) cargos de 2º Tenente Médico PM Estagiário.\nA prova de conhecimentos está prevista para o dia 14 de junho de 2026, no período da tarde, um domingo, na cidade de São Paulo.",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-1-321-26-concurso-para-2-ten-med-pm-estagiario/",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-03-11",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/03/18.-Minuta-do-Edital-no-DP-1.321.26-QOS_JUN26-v.18_-v.-final-site-PM-e-VUNESP.pdf#page=1",
+        "trecho": "Publicado no DOESP nº 47, de 11/03/2026",
+        "observacao": "publicação no Diário Oficial do Estado"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-03-16",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-1-321-26-concurso-para-2-ten-med-pm-estagiario/",
+        "trecho": "Início das Inscrições: 16/03/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-05-07",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-1-321-26-concurso-para-2-ten-med-pm-estagiario/",
+        "trecho": "Término das Inscrições: 07/05/2026",
+        "observacao": "confirmado no PDF (https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/03/18.-Minuta-do-Edital-no-DP-1.321.26-QOS_JUN26-v.18_-v.-final-site-PM-e-VUNESP.pdf#page=6)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/03/18.-Minuta-do-Edital-no-DP-1.321.26-QOS_JUN26-v.18_-v.-final-site-PM-e-VUNESP.pdf",
+          "titulo": "Consulte o Edital de Concurso Público",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/06/Com-066.323.26-Conv-Local-de-Prova-2o-Medico-Ed.1.321.26.pdf",
+          "titulo": "Convocação - Exame de Conhecimentos",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/07/COMUNICADO-No-DP-019_321_26.pdf",
+          "titulo": "Gabarito Definitivo Oficial",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/CLASSIFICACAO-FINAL-PRELIMINAR-QOS.pdf",
+          "titulo": "Classificação Final Preliminar - Exames de Conhecimentos",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/DoeCo-114.323.26-Convocacao-PPI-Ed.-1.26.pdf",
+          "titulo": "Convocação para PPI",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/DoeCo-113.323.26-Res.-Def.-Esc.-Ed.-1.26.pdf",
+          "titulo": "Classificação Final Definitiva",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/DoeCo-115.323.26-Convocacao-TAF-Ed.-1.26.pdf",
+          "titulo": "Convocação para o Teste de Aptidão Física (TAF)",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/Com-025-321-26-Cronograma-Geral-Ed.-1.321.26-QOS-versao-site.pdf",
+          "titulo": "Cronograma Geral de Etapas",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/08/Com-113.323.26-Resultado-Definitivo-Escolaridade-Ed.-1.26-QOS-Atualizado-conf-Ret-09.323.26-versao-Site.docx.pdf",
+          "titulo": "Resultado Definitivo Escolaridade Retificado",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/03/18.-Minuta-do-Edital-no-DP-1.321.26-QOS_JUN26-v.18_-v.-final-site-PM-e-VUNESP.pdf",
+        "sha256": "5b24afb426ce3b884a43608244df84031726a7588d28519db3dece780480e9ce",
+        "paginas": 84,
+        "caracteres": 181258
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "pmesp",
+      "url_origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-25-concurso-para-2o-ten-pm-musico/",
+      "titulo": {
+        "valor": "Edital DP-3/321/25 – Concurso para 2º Ten PM Músico",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Polícia Militar do Estado de São Paulo (PMESP)",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "DP-3/321/25",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": "DP-3/321/25",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Diretoria de Pessoal da Polícia Militar do Estado de São Paulo torna pública a abertura das inscrições para a realização de concurso público e estabelece normas específicas destinadas a selecionar candidatos, do sexo masculino e feminino, visando ao provimento de 5 (cinco) cargos de 2º Tenente Músico PM Estagiário.",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-25-concurso-para-2o-ten-pm-musico/",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2025-11-26",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/19.1-Minuta-RETIFICADA-do-Edital-no-DP-3.321.25-QOM-v.19_v.-final-site-PM-e-VUNESP.pdf#page=1",
+        "trecho": "Publicado no DOESP nº 233, de 26/11/2025",
+        "observacao": "publicação no Diário Oficial do Estado"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2025-12-01",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-25-concurso-para-2o-ten-pm-musico/",
+        "trecho": "Início das Inscrições: 01 de dezembro de 2025",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-01-12",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-3-321-25-concurso-para-2o-ten-pm-musico/",
+        "trecho": "Término das Inscrições: 12 de janeiro de 2026",
+        "observacao": "confirmado no PDF (https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/19.1-Minuta-RETIFICADA-do-Edital-no-DP-3.321.25-QOM-v.19_v.-final-site-PM-e-VUNESP.pdf#page=5)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/19.1-Minuta-RETIFICADA-do-Edital-no-DP-3.321.25-QOM-v.19_v.-final-site-PM-e-VUNESP.pdf",
+          "titulo": "Consulte o Edital de Concurso Público",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/Retifi_001_321_26_Ed_3_321_25_QOM_2_Ten_Mus_Cap_V_correcao_dos_tempos_de_aplicacao_da_prova_pratica_DOE_n_31.pdf",
+          "titulo": "Retificação do Edital",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/07/3.-Com-18-321-26-Cronograma-Geral-Ed.-3.321.25-QOM-final-Ajustado-VERSAO-SITE-Retificado-pela-Ret-2.321.26.pdf",
+          "titulo": "Cronograma Geral Retificado",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/07/DoeCo-078.323.26-Classificacao-final-Ex-Conhecimentos-Ed.-3.25.pdf",
+          "titulo": "Resultado Definitivo - Prova Objetiva (Parte I, Prova Discursiva e Parte II)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/07/DoeCo-080.323.26-Convocacao-TAF-Ed.3.25.pdf",
+          "titulo": "Convocação para o TAF",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/07/DoeCo-079.323.26-Convocacao-PPI-Ed.-3.25.pdf",
+          "titulo": "Convocação para o PPI",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/07/Ret-002-321-26-Cronograma-Geral-Ed.-3.321.25-QOM-Retificacao-Cronograma-Geral-Psico.pdf",
+          "titulo": "Retificação do Cronograma Geral",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/19.1-Minuta-RETIFICADA-do-Edital-no-DP-3.321.25-QOM-v.19_v.-final-site-PM-e-VUNESP.pdf",
+        "sha256": "615caaa0938b1d3bffd7663471ddeed7f3bbbf0786fd1296986c1a32f066281e",
+        "paginas": 74,
+        "caracteres": 160774
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    },
+    {
+      "fonte": "pmesp",
+      "url_origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-25-concurso-para-sd-pm-2a-classe/",
+      "titulo": {
+        "valor": "Edital DP-2/321/25 – Concurso para Sd PM 2ª Classe",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Polícia Militar do Estado de São Paulo (PMESP)",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "DP-2/321/25",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/portfolio_category/abertos/",
+        "trecho": "DP-2/321/25",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Diretoria de Pessoal da Polícia Militar do Estado de São Paulo torna pública a abertura das inscrições para a realização de concurso público e estabelece normas específicas destinadas a selecionar candidatos visando ao provimento de 2.200 (dois mil e duzentas) cargos de Soldado PM de 2ª Classe do Quadro de Praças de Polícia Militar (QPPM), destinados a candidatos do sexo masculino e feminino.\nOs Exames de Conhecimentos estão previstos para o dia 30 de novembro de 2025, um domingo.",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-25-concurso-para-sd-pm-2a-classe/",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2025-09-03",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/09/15.-Minuta-do-Edital-no-DP-2.321.25_-v.15-v.final-site-PM-e-VUNESP.pdf#page=1",
+        "trecho": "Publicado no DOESP nº 174, de 03/09/2025",
+        "observacao": "publicação no Diário Oficial do Estado"
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2025-09-08",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-25-concurso-para-sd-pm-2a-classe/",
+        "trecho": "Início das Inscrições: 08 de setembro de 2025",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2025-10-23",
+        "situacao": "encontrado",
+        "origem": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-2-321-25-concurso-para-sd-pm-2a-classe/",
+        "trecho": "Término das Inscrições: 23 de outubro de 2025",
+        "observacao": "confirmado no PDF (https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/09/15.-Minuta-do-Edital-no-DP-2.321.25_-v.15-v.final-site-PM-e-VUNESP.pdf#page=5)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/09/15.-Minuta-do-Edital-no-DP-2.321.25_-v.15-v.final-site-PM-e-VUNESP.pdf",
+          "titulo": "Consulte o Edital de Concurso Público",
+          "tipo": "EDITAL",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/11/Ret-9.323.25-Ed-02-25-ConvocExamesConhec.pdf",
+          "titulo": "Retificação do local de aplicação dos Exames de Conhecimentos (Parte I e II), no município de FLORIANÓPOLIS-SC",
+          "tipo": "RETIFICACAO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/11/DoeCo-122.323.25-Convocacao-Prova-Ed2.25.pdf",
+          "titulo": "Convocação para Realização da Prova Escrita e Consulta aos Locais de Prova",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/DoeCo-008.323.26-Escolaridade-Parte-I-E-II-Ed-2.25-5.pdf",
+          "titulo": "Gabarito Definitivo Oficial",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/2.-Comunicado-No-009.323.26-Ed-2.25-Conv-PPI-DOE.pdf",
+          "titulo": "Convocação para Exame de Autodeclaração",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/3.-Comunicado-No-120.312.26-Rec-Adm-Esc-Ed-2.25-DOE.pdf",
+          "titulo": "Resultado dos Recursos contra o Exame de Conhecimentos (Parte I e Parte II)",
+          "tipo": "RESULTADO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/4.-Paginas-de-DoeCo-002.321.26-cronograma-Ed-2.25.pdf",
+          "titulo": "Cronograma Geral de Etapas",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/02/5.-Comunicado-No-10.323.26-Ed-2.25-EAF-Sd-PM-2a-Cl-DOE.pdf",
+          "titulo": "Convocação para a Etapa dos Exames de Aptidão Física",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        },
+        {
+          "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2026/11/Edital-de-Classificacao-2.25.pdf",
+          "titulo": "Classificação Final Definitiva do Edital",
+          "tipo": "OUTRO",
+          "data_publicacao": null
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://concursos.policiamilitar.sp.gov.br/wp-content/uploads/2025/09/15.-Minuta-do-Edital-no-DP-2.321.25_-v.15-v.final-site-PM-e-VUNESP.pdf",
+        "sha256": "8eb1468f44ee4a6162b6ffad0e2c9e90675f60aed155d9f43b5177e9c9c8239f",
+        "paginas": 69,
+        "caracteres": 148630
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": [],
+      "ressalvas": []
+    }
+  ],
+  "erros": [],
+  "avisos": []
+}

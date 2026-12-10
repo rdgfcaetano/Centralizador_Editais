@@ -21,18 +21,28 @@ from bs4 import BeautifulSoup
 
 import extracao
 import validacao
-from modelos import AUSENTE, Campo, Documento, Edital, ResultadoColeta
+from modelos import AUSENTE, CadastroFonte, Campo, Documento, Edital, ResultadoColeta
 from normalizacao import interpretar_data, limpar_texto, limpar_titulo, normalizar_url
 from pdf import ErroPdf, TextoPdf, extrair_texto_pdf
+from processamento import processar_itens
 from rede import Cliente, ErroColeta
 
 log = logging.getLogger(__name__)
 
 NOME = "cnpq"
+# Chamadas e prorrogações saem em qualquer dia útil, e uma coleta faz cerca de 25 requisições.
+INTERVALO_HORAS = 12
 INSTITUICAO = "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)"
 # A ordenação padrão (relevância) repete e omite itens entre páginas; a alfabética é estável.
 URL_LISTAGEM = "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title"
 MAX_PAGINAS = 20
+CADASTRO = CadastroFonte(
+    nome="Chamadas abertas",
+    url="https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas",
+    instituicao="Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    sigla="CNPq",
+    site_url="https://www.gov.br/cnpq/pt-br",
+)
 
 # Parágrafos que não fazem parte da apresentação da chamada.
 _FIM_DA_DESCRICAO = re.compile(r"^(?:Inscri[çc][õo]es|Errata|Retifica)", re.IGNORECASE)
@@ -72,7 +82,7 @@ def extrair_data_publicacao(html: str) -> date | None:
 
 
 def interpretar_pagina(edital: Edital, html: str) -> list[str]:
-    """Preenche o edital com os dados da página da chamada e retorna avisos."""
+    """Preenche o edital com os dados da página da chamada e retorna os problemas de estrutura."""
     url = edital.url_origem
     sopa = BeautifulSoup(html, "html.parser")
     for quebra in sopa.find_all("br"):
@@ -114,11 +124,15 @@ def interpretar_pdf(edital: Edital, pdf: TextoPdf) -> None:
         extracao.extrair_data_pdf(pdf, extracao.PDF_INICIO_INSCRICOES),
         "o início das inscrições",
     )
-    edital.data_fim_inscricoes = extracao.conciliar(
-        edital.data_fim_inscricoes,
-        extracao.extrair_data_pdf(pdf, extracao.PDF_FIM_INSCRICOES),
-        "o fim das inscrições",
-    )
+    fim_no_pdf = extracao.extrair_data_pdf(pdf, extracao.PDF_FIM_INSCRICOES)
+    divergem = extracao.divergencia(edital.data_fim_inscricoes, fim_no_pdf)
+    prorrogado = divergem and edital.data_fim_inscricoes.valor > fim_no_pdf.valor
+    edital.data_fim_inscricoes = extracao.conciliar(edital.data_fim_inscricoes, fim_no_pdf, "o fim das inscrições")
+    if divergem:
+        # O prazo da página vale, mas a diferença fica visível para quem for conferir o edital. Uma
+        # data posterior à do PDF é uma prorrogação normal; uma anterior não tem explicação.
+        destino = edital.ressalvas if prorrogado else edital.pendencias
+        destino.append(f"prazo da página difere do PDF: {edital.data_fim_inscricoes.observacao}")
 
     # O lançamento no Diário Oficial é a data de publicação da chamada; a da página é só um indício.
     lancamento = extracao.extrair_data_pdf(pdf, extracao.PDF_LANCAMENTO)
@@ -147,13 +161,11 @@ def processar(cliente: Cliente, edital: Edital, resultado: ResultadoColeta, ler_
     try:
         html = cliente.obter_html(edital.url_origem)
     except ErroColeta as erro:
-        resultado.erros.append(str(erro))
-        edital.pendencias.append(f"página da chamada não pôde ser lida: {erro}")
+        resultado.registrar_falha(edital, str(erro), f"página da chamada não pôde ser lida: {erro}")
         return
 
-    avisos = interpretar_pagina(edital, html)
-    resultado.avisos.extend(avisos)
-    edital.pendencias.extend(avisos)
+    for problema in interpretar_pagina(edital, html):
+        resultado.registrar_falha(edital, problema, problema)
     if not ler_pdf:
         return
 
@@ -166,8 +178,7 @@ def processar(cliente: Cliente, edital: Edital, resultado: ResultadoColeta, ler_
     try:
         pdf = extrair_texto_pdf(cliente.obter_pdf(principal.url), principal.url)
     except ErroColeta as erro:
-        resultado.erros.append(str(erro))
-        edital.pendencias.append(f"PDF da chamada não pôde ser obtido: {erro}")
+        resultado.registrar_falha(edital, str(erro), f"PDF da chamada não pôde ser obtido: {erro}")
         return
     except ErroPdf as erro:
         resultado.avisos.append(str(erro))
@@ -177,7 +188,7 @@ def processar(cliente: Cliente, edital: Edital, resultado: ResultadoColeta, ler_
 
 
 def coletar(cliente: Cliente, detalhes: bool = True, ler_pdf: bool = True) -> ResultadoColeta:
-    resultado = ResultadoColeta(fonte=NOME, url_fonte=URL_LISTAGEM)
+    resultado = ResultadoColeta(NOME, URL_LISTAGEM, CADASTRO, detalhes=detalhes, ler_pdf=ler_pdf and detalhes)
     vistas: set[str] = set()
     url: str | None = URL_LISTAGEM
     paginas: set[str] = set()
@@ -211,8 +222,7 @@ def coletar(cliente: Cliente, detalhes: bool = True, ler_pdf: bool = True) -> Re
             resultado.editais.append(edital)
 
     if detalhes:
-        for edital in resultado.editais:
-            processar(cliente, edital, resultado, ler_pdf)
+        processar_itens(processar, cliente, resultado, ler_pdf)
 
     for edital in resultado.editais:
         validacao.validar(edital)

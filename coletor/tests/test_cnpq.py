@@ -6,7 +6,7 @@ from fontes import cnpq
 from modelos import AUSENTE, ENCONTRADO, INCERTO, INCOMPLETO, PENDENTE, REQUER_REVISAO, Campo, Edital
 from pdf import extrair_texto_pdf
 from rede import ErroColeta
-from tests.auxiliar import gerar_pdf, pdf_de_chamada
+from tests.auxiliar import ClienteFalso, gerar_pdf, pdf_de_chamada
 
 PAGINA_1 = """
 <div id="results">
@@ -51,22 +51,6 @@ DETALHE = """
 URL_PDF = "https://www.gov.br/cnpq/pt-br/chamadas/a/Chamada_01_2026.pdf"
 
 URL_PAGINA_2 = "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=3"
-
-
-class ClienteFalso:
-    """Responde com conteúdo fixo por URL; URLs ausentes simulam falha de acesso."""
-
-    def __init__(self, paginas):
-        self.paginas = paginas
-        self.acessos = []
-
-    def obter_html(self, url):
-        self.acessos.append(url)
-        if url not in self.paginas:
-            raise ErroColeta(f"HTTP 503 ao acessar {url}")
-        return self.paginas[url]
-
-    obter_pdf = obter_html
 
 
 def edital_da_listagem(url="https://www.gov.br/cnpq/pt-br/chamadas/a"):
@@ -193,10 +177,16 @@ class InterpretarPdf(unittest.TestCase):
         self.assertIn("o PDF traz datas diferentes: 01/10/2026, 05/10/2026", edital.data_publicacao.observacao)
         self.assertIn("a página no portal tem data 07/10/2026", edital.data_publicacao.observacao)
 
-    def test_prazo_divergente_fica_incerto(self):
-        edital = self.interpretar("08/12/2026")
-        self.assertEqual(edital.data_fim_inscricoes.valor, date(2027, 1, 7))
-        self.assertEqual(edital.data_fim_inscricoes.situacao, INCERTO)
+    def test_prazo_divergente_vale_o_da_pagina_com_pendencia(self):
+        # Página depois do PDF: prorrogação. Página antes do PDF: sem explicação, requer revisão.
+        for no_pdf, estado in {"08/12/2026": PENDENTE, "20/01/2027": REQUER_REVISAO}.items():
+            with self.subTest(no_pdf):
+                edital = cnpq.validacao.validar(self.interpretar(no_pdf))
+                self.assertEqual(edital.data_fim_inscricoes.valor, date(2027, 1, 7))
+                self.assertEqual(edital.data_fim_inscricoes.situacao, ENCONTRADO)
+                self.assertIn("prazo da página difere do PDF", edital.pendencias[0])
+                self.assertIn(no_pdf, edital.pendencias[0])
+                self.assertEqual(edital.estado_validacao, estado)
 
 
 class Coletar(unittest.TestCase):
@@ -222,7 +212,11 @@ class Coletar(unittest.TestCase):
         self.assertEqual(
             [e.estado_validacao for e in resultado.editais], [PENDENTE, REQUER_REVISAO, REQUER_REVISAO]
         )
-        self.assertEqual(resultado.erros, [f"HTTP 503 ao acessar {base}d"])
+        self.assertEqual(len(resultado.erros), 2)
+        self.assertIn(f"estrutura inesperada em {base}b", resultado.erros[0])
+        self.assertEqual(resultado.erros[1], f"HTTP 503 ao acessar {base}d")
+        self.assertEqual(resultado.itens_com_falha, [base + "b", base + "d"])
+        self.assertEqual(resultado.processados, 1)
         self.assertTrue(any("repetida" in a for a in resultado.avisos))
         self.assertEqual(resultado.situacao, "parcial")
 
@@ -236,6 +230,35 @@ class Coletar(unittest.TestCase):
         self.assertEqual(edital.estado_validacao, REQUER_REVISAO)
         self.assertIn("digitalizado", edital.pendencias[0])
         self.assertEqual(edital.data_fim_inscricoes.valor, date(2027, 1, 7))  # o dado da página é mantido
+
+    def test_pdf_invalido_mantem_os_dados_da_pagina(self):
+        for nome, conteudo in {"html": b"<html>Erro</html>", "truncado": pdf_de_chamada()[:600]}.items():
+            with self.subTest(nome):
+                cliente = ClienteFalso({cnpq.URL_LISTAGEM: PAGINA_2, self.base + "b": DETALHE, URL_PDF: conteudo})
+                edital = cnpq.coletar(cliente).editais[0]
+                self.assertEqual(edital.estado_validacao, REQUER_REVISAO)
+                self.assertIn("PDF da chamada não pôde ser interpretado", edital.pendencias[0])
+                self.assertIsNone(edital.pdf_lido)
+                self.assertEqual(edital.data_fim_inscricoes.valor, date(2027, 1, 7))
+
+    def test_pagina_alterada_em_todos_os_itens_deixa_a_coleta_parcial(self):
+        novo = "<main><h1>Chamada</h1><p>Inscrições: 07/10/2026 a 07/01/2027</p></main>"
+        cliente = ClienteFalso({cnpq.URL_LISTAGEM: PAGINA_2, self.base + "b": novo, self.base + "d": novo})
+        resultado = cnpq.coletar(cliente)
+        self.assertEqual(resultado.situacao, "parcial")
+        self.assertEqual(resultado.processados, 0)
+        for edital in resultado.editais:
+            self.assertEqual(edital.estado_validacao, REQUER_REVISAO)
+            self.assertEqual(edital.data_fim_inscricoes.situacao, AUSENTE)  # nada é deduzido
+
+    def test_erro_inesperado_em_um_item_nao_interrompe_os_demais(self):
+        cliente = ClienteFalso({cnpq.URL_LISTAGEM: PAGINA_2, self.base + "b": None, self.base + "d": DETALHE})
+        with self.assertLogs("processamento", "ERROR"):
+            resultado = cnpq.coletar(cliente, ler_pdf=False)
+        self.assertEqual(resultado.itens_com_falha, [self.base + "b"])
+        self.assertIn("erro inesperado (TypeError", resultado.erros[0])
+        self.assertEqual(resultado.editais[0].estado_validacao, REQUER_REVISAO)
+        self.assertEqual(resultado.editais[1].estado_validacao, PENDENTE)
 
     def test_sem_detalhes_acessa_apenas_a_listagem(self):
         cliente = ClienteFalso({cnpq.URL_LISTAGEM: PAGINA_2})

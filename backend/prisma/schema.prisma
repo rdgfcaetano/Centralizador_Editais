@@ -1,4 +1,5 @@
 // Modelo de dados inicial (Sprint 2): instituições, fontes, editais e documentos.
+// Sprint 5: chaves de deduplicação, coletas, histórico de alterações e possíveis duplicatas.
 // Campos opcionais (?) representam informações que podem não constar na publicação
 // oficial; nesses casos o valor fica ausente (NULL) em vez de ser presumido.
 
@@ -24,6 +25,21 @@ enum CategoriaEdital {
   OUTRA
 }
 
+// Assunto do edital. TODAS só quando o texto diz que o edital é aberto a qualquer área.
+enum AreaEdital {
+  ARTES
+  DIREITO
+  EDUCACAO
+  EXATAS_ENGENHARIAS
+  HISTORIA
+  HUMANAS_SOCIAIS
+  MEIO_AMBIENTE
+  MILITAR
+  SAUDE
+  TECNOLOGIA
+  TODAS
+}
+
 enum SituacaoEdital {
   ABERTO
   ENCERRADO
@@ -46,6 +62,35 @@ enum TipoDocumento {
   ANEXO
   RESULTADO
   OUTRO
+}
+
+enum SituacaoColeta {
+  SUCESSO
+  PARCIAL
+  FALHA
+}
+
+// Andamento da gravação da coleta no banco (independe de como a coleta em si terminou).
+// Só CONCLUIDA impede importar o mesmo JSON de novo; nos outros casos a coleta é retomada.
+enum SituacaoImportacao {
+  EM_ANDAMENTO // começou e não terminou (o processo foi interrompido) ou está em curso
+  CONCLUIDA // todos os editais foram gravados
+  COM_FALHAS // terminou, mas algum edital não foi gravado (motivos em erros)
+}
+
+enum TipoEvento {
+  CRIADO
+  CAMPO_ALTERADO
+  DOCUMENTO_ADICIONADO
+  DOCUMENTO_ALTERADO // o arquivo na mesma URL mudou (hash diferente)
+  DOCUMENTO_REMOVIDO // deixou de aparecer na página; o registro é mantido
+  DUPLICATA_SINALIZADA
+}
+
+enum SituacaoDuplicata {
+  PENDENTE
+  CONFIRMADA
+  DESCARTADA
 }
 
 model Instituicao {
@@ -76,6 +121,7 @@ model Fonte {
 
   instituicao Instituicao @relation(fields: [instituicaoId], references: [id], onDelete: Restrict)
   editais     Edital[]
+  coletas     Coleta[]
 
   @@index([instituicaoId])
   @@map("fontes")
@@ -97,13 +143,31 @@ model Edital {
   estadoValidacao      EstadoValidacao  @default(PENDENTE) @map("estado_validacao")
   criadoEm             DateTime         @default(now()) @map("criado_em")
   atualizadoEm         DateTime         @updatedAt @map("atualizado_em")
+  numero               String? // número oficial normalizado, como "38/2026"
+  valorGlobal          Decimal?         @map("valor_global") @db.Decimal(15, 2)
+  pendencias           String[]         @default([]) // motivos de revisão da última coleta
+  evidencias           Json? // por campo: situação, URL de origem, trecho e observação da extração
+  // Chaves de comparação calculadas pelo importador (src/persistencia/normalizacao.js).
+  urlOrigemNormalizada String           @map("url_origem_normalizada")
+  tituloNormalizado    String           @map("titulo_normalizado")
+  // Sprint 6: descrição sem acentos nem pontuação, para a busca por palavra-chave da API.
+  descricaoNormalizada String?          @map("descricao_normalizada")
+  // Sprint 10: áreas e categoria são classificadas pelo texto (src/persistencia/classificacao.js).
+  areas                AreaEdital[]     @default([]) // vazio: nenhuma área identificada no texto
+  classificacaoManual  String[]         @default([]) @map("classificacao_manual") // campos ("categoria", "areas") definidos por uma pessoa; a coleta não os altera
 
-  fonte      Fonte       @relation(fields: [fonteId], references: [id], onDelete: Restrict)
-  documentos Documento[]
+  fonte               Fonte               @relation(fields: [fonteId], references: [id], onDelete: Restrict)
+  documentos          Documento[]
+  eventos             EventoEdital[]
+  duplicatasSuspeitas PossivelDuplicata[] @relation("edital")
+  candidatoDe         PossivelDuplicata[] @relation("candidato")
 
+  @@unique([fonteId, urlOrigemNormalizada])
+  @@index([numero])
   @@index([fonteId])
   @@index([situacao])
   @@index([dataFimInscricoes])
+  @@index([areas], type: Gin)
   @@map("editais")
 }
 
@@ -116,9 +180,75 @@ model Documento {
   dataPublicacao DateTime?      @map("data_publicacao") @db.Date
   criadoEm       DateTime       @default(now()) @map("criado_em")
   atualizadoEm   DateTime       @updatedAt @map("atualizado_em")
+  urlNormalizada String?        @map("url_normalizada")
+  sha256         String? // hash do arquivo, quando o coletor o baixou
+  removidoEm     DateTime?      @map("removido_em") // deixou de aparecer na fonte
 
   edital Edital @relation(fields: [editalId], references: [id], onDelete: Cascade)
 
   @@unique([editalId, url])
+  @@index([sha256])
   @@map("documentos")
+}
+
+// Uma execução do coletor para uma fonte, importada no banco.
+model Coleta {
+  id                    Int                @id @default(autoincrement())
+  fonteId               Int                @map("fonte_id")
+  situacao              SituacaoColeta
+  situacaoImportacao    SituacaoImportacao @default(EM_ANDAMENTO) @map("situacao_importacao")
+  iniciadaEm            DateTime           @map("iniciada_em")
+  concluidaEm           DateTime           @map("concluida_em")
+  importadaEm           DateTime           @default(now()) @map("importada_em")
+  arquivo               String? // nome do JSON de origem
+  comDetalhes           Boolean            @map("com_detalhes")
+  total                 Int
+  novos                 Int                @default(0)
+  alterados             Int                @default(0)
+  inalterados           Int                @default(0)
+  duplicatasSinalizadas Int                @default(0) @map("duplicatas_sinalizadas")
+  erros                 String[]           @default([])
+  avisos                String[]           @default([])
+
+  fonte   Fonte          @relation(fields: [fonteId], references: [id], onDelete: Restrict)
+  eventos EventoEdital[]
+
+  @@unique([fonteId, iniciadaEm]) // um JSON corresponde a uma coleta; reimportá-lo retoma a mesma
+  @@map("coletas")
+}
+
+// Histórico do edital: nada é sobrescrito sem um evento com o valor anterior.
+model EventoEdital {
+  id            Int        @id @default(autoincrement())
+  editalId      Int        @map("edital_id")
+  coletaId      Int?       @map("coleta_id")
+  tipo          TipoEvento
+  campo         String? // nome do campo alterado ou URL do documento
+  valorAnterior Json?      @map("valor_anterior")
+  valorNovo     Json?      @map("valor_novo")
+  criadoEm      DateTime   @default(now()) @map("criado_em")
+
+  edital Edital  @relation(fields: [editalId], references: [id], onDelete: Cascade)
+  coleta Coleta? @relation(fields: [coletaId], references: [id], onDelete: SetNull)
+
+  @@index([editalId, criadoEm])
+  @@map("eventos_edital")
+}
+
+// Par de editais que os critérios apontam como possivelmente o mesmo; uma pessoa decide.
+model PossivelDuplicata {
+  id          Int               @id @default(autoincrement())
+  editalId    Int               @map("edital_id") // o registro mais novo
+  candidatoId Int               @map("candidato_id") // o registro já existente
+  criterios   String[] // por exemplo ["numero", "titulo_semelhante:0.86"]
+  situacao    SituacaoDuplicata @default(PENDENTE)
+  criadoEm    DateTime          @default(now()) @map("criado_em")
+  resolvidoEm DateTime?         @map("resolvido_em")
+
+  edital    Edital @relation("edital", fields: [editalId], references: [id], onDelete: Cascade)
+  candidato Edital @relation("candidato", fields: [candidatoId], references: [id], onDelete: Cascade)
+
+  @@unique([editalId, candidatoId])
+  @@index([situacao])
+  @@map("possiveis_duplicatas")
 }
