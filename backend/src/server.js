@@ -1,9 +1,9 @@
-const http = require("node:http");
-const fs = require("node:fs");
-const path = require("node:path");
+import http from "node:http";
+import fs from "node:fs";
+import path from "node:path";
 
 function loadLocalEnv() {
-  const envPath = path.resolve(__dirname, "../../.env");
+  const envPath = path.resolve(import.meta.dirname, "../../.env");
   if (!fs.existsSync(envPath)) return;
 
   for (const line of fs.readFileSync(envPath, "utf8").split(/\r?\n/)) {

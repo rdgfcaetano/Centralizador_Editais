@@ -11,6 +11,9 @@ venv/
 
 # Node.js
 node_modules/
+
+# Prisma Client gerado (recriado por `npm install` ou `npm run db:generate`)
+backend/src/generated/
 npm-debug.log*
 
 # Editors and operating systems

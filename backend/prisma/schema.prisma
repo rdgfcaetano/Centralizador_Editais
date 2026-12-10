@@ -1,0 +1,122 @@
+// Modelo de dados inicial (Sprint 2): instituições, fontes, editais e documentos.
+// Campos opcionais (?) representam informações que podem não constar na publicação
+// oficial; nesses casos o valor fica ausente (NULL) em vez de ser presumido.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum TipoAcessoFonte {
+  HTML
+  API
+  FEED
+}
+
+enum CategoriaEdital {
+  PESQUISA
+  BOLSA
+  FOMENTO
+  OUTRA
+}
+
+enum SituacaoEdital {
+  ABERTO
+  ENCERRADO
+  SUSPENSO
+  CANCELADO
+}
+
+// Indica se os dados do edital foram conferidos com a publicação oficial.
+enum EstadoValidacao {
+  PENDENTE
+  VALIDADO
+  REQUER_REVISAO
+}
+
+enum TipoDocumento {
+  EDITAL
+  RETIFICACAO
+  ANEXO
+  RESULTADO
+  OUTRO
+}
+
+model Instituicao {
+  id           Int      @id @default(autoincrement())
+  nome         String   @unique
+  sigla        String?  @unique
+  uf           String?  @db.Char(2) // preenchida apenas para instituições estaduais
+  siteUrl      String?  @map("site_url")
+  criadoEm     DateTime @default(now()) @map("criado_em")
+  atualizadoEm DateTime @updatedAt @map("atualizado_em")
+
+  fontes Fonte[]
+
+  @@map("instituicoes")
+}
+
+model Fonte {
+  id                  Int             @id @default(autoincrement())
+  instituicaoId       Int             @map("instituicao_id")
+  nome                String
+  url                 String          @unique
+  tipoAcesso          TipoAcessoFonte @default(HTML) @map("tipo_acesso")
+  ativa               Boolean         @default(true)
+  observacoes         String?
+  ultimaVerificacaoEm DateTime?       @map("ultima_verificacao_em")
+  criadoEm            DateTime        @default(now()) @map("criado_em")
+  atualizadoEm        DateTime        @updatedAt @map("atualizado_em")
+
+  instituicao Instituicao @relation(fields: [instituicaoId], references: [id], onDelete: Restrict)
+  editais     Edital[]
+
+  @@index([instituicaoId])
+  @@map("fontes")
+}
+
+// A instituição responsável pelo edital é obtida pela fonte em que ele foi encontrado.
+model Edital {
+  id                   Int              @id @default(autoincrement())
+  fonteId              Int              @map("fonte_id")
+  titulo               String
+  descricao            String?
+  categoria            CategoriaEdital?
+  situacao             SituacaoEdital?
+  dataPublicacao       DateTime?        @map("data_publicacao") @db.Date
+  dataInicioInscricoes DateTime?        @map("data_inicio_inscricoes") @db.Date
+  dataFimInscricoes    DateTime?        @map("data_fim_inscricoes") @db.Date
+  urlOrigem            String           @map("url_origem")
+  ultimaVerificacaoEm  DateTime?        @map("ultima_verificacao_em")
+  estadoValidacao      EstadoValidacao  @default(PENDENTE) @map("estado_validacao")
+  criadoEm             DateTime         @default(now()) @map("criado_em")
+  atualizadoEm         DateTime         @updatedAt @map("atualizado_em")
+
+  fonte      Fonte       @relation(fields: [fonteId], references: [id], onDelete: Restrict)
+  documentos Documento[]
+
+  @@index([fonteId])
+  @@index([situacao])
+  @@index([dataFimInscricoes])
+  @@map("editais")
+}
+
+model Documento {
+  id             Int            @id @default(autoincrement())
+  editalId       Int            @map("edital_id")
+  titulo         String?
+  tipo           TipoDocumento?
+  url            String
+  dataPublicacao DateTime?      @map("data_publicacao") @db.Date
+  criadoEm       DateTime       @default(now()) @map("criado_em")
+  atualizadoEm   DateTime       @updatedAt @map("atualizado_em")
+
+  edital Edital @relation(fields: [editalId], references: [id], onDelete: Cascade)
+
+  @@unique([editalId, url])
+  @@map("documentos")
+}
