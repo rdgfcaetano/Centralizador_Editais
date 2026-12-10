@@ -21,3 +21,7 @@ npm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Resultados e logs locais do coletor (um exemplo versionado fica em coletor/exemplos/)
+coletor/saida/
+coletor/logs/

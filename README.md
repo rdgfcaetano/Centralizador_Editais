@@ -1,6 +1,6 @@
 # Centralizador de Editais Científicos
 
-Projeto para reunir oportunidades científicas publicadas por instituições oficiais, organizar suas informações e manter acesso à publicação de origem. O escopo e as fontes piloto estão em [`documentação/ESCOPO_MVP_SPRINT_1.md`](documentação/ESCOPO_MVP_SPRINT_1.md); o modelo de dados está em [`documentação/MODELO_DADOS_SPRINT_2.md`](documentação/MODELO_DADOS_SPRINT_2.md).
+Projeto para reunir oportunidades científicas publicadas por instituições oficiais, organizar suas informações e manter acesso à publicação de origem. O escopo e as fontes piloto estão em [`documentação/ESCOPO_MVP_SPRINT_1.md`](documentação/ESCOPO_MVP_SPRINT_1.md); o modelo de dados está em [`documentação/MODELO_DADOS_SPRINT_2.md`](documentação/MODELO_DADOS_SPRINT_2.md); o primeiro coletor está descrito em [`documentação/COLETOR_SPRINT_3.md`](documentação/COLETOR_SPRINT_3.md).
 
 ## Requisitos
 
@@ -37,15 +37,26 @@ Projeto para reunir oportunidades científicas publicadas por instituições ofi
    ```
 
 5. Acesse `http://localhost:3000/` no navegador. Para verificar o endpoint de saúde, acesse `http://localhost:3000/health`.
-6. Em outro terminal, na raiz do projeto, execute o script do coletor:
+O backend lê `PORT`, `DATABASE_URL` e, opcionalmente, `DIRECT_URL` do ambiente (ou de `.env`) e usa `3000` como porta padrão.
 
-   ```powershell
-   python coletor/main.py
-   ```
+## Coletor
 
-   No Windows, `py -3 coletor/main.py` também pode ser usado.
+O coletor acessa a página de chamadas abertas do CNPq e grava as publicações encontradas em JSON. Ele é independente do backend e ainda não usa o banco. Na raiz do projeto:
 
-O backend lê `PORT`, `DATABASE_URL` e, opcionalmente, `DIRECT_URL` do ambiente (ou de `.env`) e usa `3000` como porta padrão. O script Python apenas valida a execução do ambiente; ele ainda não coleta fontes.
+```powershell
+python -m pip install -r coletor/requirements.txt
+python coletor/main.py
+python -m unittest discover -s coletor
+```
+
+No Windows, `py -3` pode substituir `python`. Cada execução grava `coletor/saida/cnpq-<data e hora>.json` e acrescenta o andamento a `coletor/logs/coletor.log`; as duas pastas ficam fora do Git. O processo termina com código 1 se a fonte não puder ser coletada. Opções:
+
+| Opção | Uso |
+| --- | --- |
+| `--sem-detalhes` | Lê só a listagem, sem abrir cada chamada (mais rápido; a data de publicação fica ausente) |
+| `--saida PASTA` | Grava o JSON em outra pasta |
+
+Os testes usam HTML de exemplo e não acessam a rede. Um resultado real está em [`coletor/exemplos/cnpq.json`](coletor/exemplos/cnpq.json).
 
 ## Banco de dados
 
@@ -89,11 +100,11 @@ No plano gratuito o banco é suspenso após alguns minutos sem uso e volta sozin
 
 ```text
 backend/       API HTTP mínima em Node.js, schema Prisma e migrations
-coletor/       ponto de entrada inicial em Python
+coletor/       coletor Python (Requests + BeautifulSoup); um módulo por fonte em fontes/
 documentação/  documentação do projeto e decisões do MVP
 frontend/      reservado para a sprint de interface
 ```
 
 ## Próximos passos
 
-A coleta real das fontes piloto começa na Sprint 3. Os pontos do modelo de dados deixados em aberto estão em [`documentação/MODELO_DADOS_SPRINT_2.md`](documentação/MODELO_DADOS_SPRINT_2.md).
+Gravar as publicações coletadas no banco, evitando duplicatas, e acrescentar as demais fontes piloto. As limitações conhecidas do coletor estão em [`documentação/COLETOR_SPRINT_3.md`](documentação/COLETOR_SPRINT_3.md) e os pontos em aberto do modelo de dados em [`documentação/MODELO_DADOS_SPRINT_2.md`](documentação/MODELO_DADOS_SPRINT_2.md).
