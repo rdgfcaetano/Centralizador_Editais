@@ -1,30 +1,41 @@
 """Coletor da página "Chamadas abertas" do CNPq (portal gov.br, Plone).
 
-Estrutura observada em dezembro de 2026 (detalhes em documentação/COLETOR_SPRINT_3.md):
+Estrutura observada em dezembro de 2026 (detalhes em documentação/COLETOR_SPRINT_3.md e
+documentação/EXTRACAO_SPRINT_4.md):
 - cada chamada é um `article` dentro de `#results`, com o link em `h2.tileHeadline a`;
 - a paginação usa `b_start:int` e o link "Próximo" tem a classe `proximo`;
 - a listagem não mostra datas; a página de cada chamada informa "Publicado em" em
-  `.documentPublished .value` (por exemplo, "07/10/2026 10h29").
+  `.documentPublished .value` (por exemplo, "07/10/2026 10h29");
+- o texto da chamada fica em `#parent-fieldname-text`: parágrafos de apresentação, uma lista
+  de links para o PDF da chamada e anexos, e a linha "Inscrições: DD/MM/AAAA a DD/MM/AAAA";
+- o PDF da chamada é digital e traz um cronograma com "Data limite para submissão das
+  propostas" e, em "Recursos Financeiros", o valor global.
 """
 
 import logging
 import re
 from datetime import date
+from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup
 
-from modelos import Publicacao, ResultadoColeta
-from normalizacao import limpar_titulo, normalizar_url
+import extracao
+import validacao
+from modelos import AUSENTE, Campo, Documento, Edital, ResultadoColeta
+from normalizacao import interpretar_data, limpar_texto, limpar_titulo, normalizar_url
+from pdf import ErroPdf, TextoPdf, extrair_texto_pdf
 from rede import Cliente, ErroColeta
 
 log = logging.getLogger(__name__)
 
 NOME = "cnpq"
+INSTITUICAO = "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)"
 # A ordenação padrão (relevância) repete e omite itens entre páginas; a alfabética é estável.
 URL_LISTAGEM = "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title"
 MAX_PAGINAS = 20
 
-_DATA = re.compile(r"(\d{2})/(\d{2})/(\d{4})")
+# Parágrafos que não fazem parte da apresentação da chamada.
+_FIM_DA_DESCRICAO = re.compile(r"^(?:Inscri[çc][õo]es|Errata|Retifica)", re.IGNORECASE)
 
 
 def extrair_listagem(html: str, url_pagina: str) -> tuple[list[tuple[str, str]], str | None, list[str]]:
@@ -57,17 +68,115 @@ def extrair_listagem(html: str, url_pagina: str) -> tuple[list[tuple[str, str]],
 def extrair_data_publicacao(html: str) -> date | None:
     """Data de "Publicado em" da página da chamada, ou None se não constar."""
     valor = BeautifulSoup(html, "html.parser").select_one(".documentPublished .value")
-    encontrada = _DATA.search(valor.get_text()) if valor else None
-    if not encontrada:
-        return None
-    dia, mes, ano = map(int, encontrada.groups())
+    return interpretar_data(valor.get_text()) if valor else None
+
+
+def interpretar_pagina(edital: Edital, html: str) -> list[str]:
+    """Preenche o edital com os dados da página da chamada e retorna avisos."""
+    url = edital.url_origem
+    sopa = BeautifulSoup(html, "html.parser")
+    for quebra in sopa.find_all("br"):
+        quebra.replace_with("\n")
+
+    titulo = limpar_titulo(_texto(sopa.select_one("h1.documentFirstHeading")))
+    if titulo:
+        edital.titulo = Campo.encontrado(titulo, url)
+
+    publicado = sopa.select_one(".documentPublished")
+    data = interpretar_data(_texto(publicado.select_one(".value"))) if publicado else None
+    if data:
+        edital.data_publicacao = Campo.encontrado(
+            data,
+            url,
+            limpar_titulo(publicado.get_text(" ")),
+            "data da página no portal, que pode ser posterior ao lançamento da chamada",
+        )
+
+    corpo = sopa.select_one("#parent-fieldname-text")
+    if corpo is None:
+        return [f"estrutura inesperada em {url}: texto da chamada (#parent-fieldname-text) não encontrado"]
+
+    descricao = _descricao(corpo)
+    if descricao:
+        edital.descricao = Campo.encontrado(descricao, url)
+    edital.data_inicio_inscricoes, edital.data_fim_inscricoes = extracao.extrair_periodo_inscricoes(
+        corpo.get_text(" "), url
+    )
+    edital.documentos = _documentos(corpo, url)
+    return []
+
+
+def interpretar_pdf(edital: Edital, pdf: TextoPdf) -> None:
+    """Completa e confere o edital com o texto do PDF da chamada."""
+    edital.pdf_lido = pdf.referencia
+    edital.data_inicio_inscricoes = extracao.conciliar(
+        edital.data_inicio_inscricoes,
+        extracao.extrair_data_pdf(pdf, extracao.PDF_INICIO_INSCRICOES),
+        "o início das inscrições",
+    )
+    edital.data_fim_inscricoes = extracao.conciliar(
+        edital.data_fim_inscricoes,
+        extracao.extrair_data_pdf(pdf, extracao.PDF_FIM_INSCRICOES),
+        "o fim das inscrições",
+    )
+
+    # O lançamento no Diário Oficial é a data de publicação da chamada; a da página é só um indício.
+    lancamento = extracao.extrair_data_pdf(pdf, extracao.PDF_LANCAMENTO)
+    if lancamento.situacao != AUSENTE:
+        pagina = edital.data_publicacao.valor
+        if pagina and pagina != lancamento.valor:
+            nota = f"a página no portal tem data {pagina:%d/%m/%Y}"
+            # Não apaga o motivo de um lançamento incerto (datas diferentes no PDF).
+            lancamento.observacao = f"{lancamento.observacao}; {nota}" if lancamento.observacao else nota
+        edital.data_publicacao = lancamento
+
+    edital.valor_global = extracao.extrair_valor_global(pdf)
+
+
+def documento_principal(edital: Edital) -> Documento | None:
+    """O PDF da chamada: primeiro documento do tipo EDITAL em PDF."""
+    for documento in edital.documentos:
+        if documento.tipo == "EDITAL" and urlsplit(documento.url).path.lower().endswith(".pdf"):
+            return documento
+    return None
+
+
+def processar(cliente: Cliente, edital: Edital, resultado: ResultadoColeta, ler_pdf: bool) -> None:
+    """Lê a página e, se `ler_pdf`, o PDF da chamada; falhas viram erros da coleta e pendências."""
+    log.info("Detalhes: %s", edital.url_origem)
     try:
-        return date(ano, mes, dia)
-    except ValueError:
-        return None
+        html = cliente.obter_html(edital.url_origem)
+    except ErroColeta as erro:
+        resultado.erros.append(str(erro))
+        edital.pendencias.append(f"página da chamada não pôde ser lida: {erro}")
+        return
+
+    avisos = interpretar_pagina(edital, html)
+    resultado.avisos.extend(avisos)
+    edital.pendencias.extend(avisos)
+    if not ler_pdf:
+        return
+
+    principal = documento_principal(edital)
+    if principal is None:
+        edital.pendencias.append("PDF da chamada não encontrado entre os links da página")
+        return
+
+    log.info("PDF: %s", principal.url)
+    try:
+        pdf = extrair_texto_pdf(cliente.obter_pdf(principal.url), principal.url)
+    except ErroColeta as erro:
+        resultado.erros.append(str(erro))
+        edital.pendencias.append(f"PDF da chamada não pôde ser obtido: {erro}")
+        return
+    except ErroPdf as erro:
+        resultado.avisos.append(str(erro))
+        edital.pendencias.append(f"PDF da chamada não pôde ser interpretado: {erro}")
+        return
+    interpretar_pdf(edital, pdf)
 
 
-def coletar(cliente: Cliente, detalhes: bool = True) -> ResultadoColeta:
+def coletar(cliente: Cliente, detalhes: bool = True, ler_pdf: bool = True) -> ResultadoColeta:
     resultado = ResultadoColeta(fonte=NOME, url_fonte=URL_LISTAGEM)
     vistas: set[str] = set()
     url: str | None = URL_LISTAGEM
@@ -78,14 +187,15 @@ def coletar(cliente: Cliente, detalhes: bool = True) -> ResultadoColeta:
             resultado.avisos.append(f"limite de {MAX_PAGINAS} páginas atingido; listagem interrompida")
             break
         paginas.add(url)
-        log.info("Listagem: %s", url)
+        pagina = url
+        log.info("Listagem: %s", pagina)
         try:
-            itens, url, avisos = extrair_listagem(cliente.obter_html(url), url)
+            itens, url, avisos = extrair_listagem(cliente.obter_html(pagina), pagina)
         except ErroColeta as erro:
             # Sem a primeira página não há coleta; nas seguintes, o que já foi obtido é mantido.
             resultado.erros.append(str(erro))
-            resultado.falhou = not resultado.publicacoes
-            return resultado
+            resultado.falhou = not resultado.editais
+            break
 
         resultado.avisos.extend(avisos)
         for titulo, url_item in itens:
@@ -93,17 +203,60 @@ def coletar(cliente: Cliente, detalhes: bool = True) -> ResultadoColeta:
                 resultado.avisos.append(f"chamada repetida na paginação: {url_item}")
                 continue
             vistas.add(url_item)
-            resultado.publicacoes.append(Publicacao(titulo=titulo, url_origem=url_item))
+            edital = Edital(fonte=NOME, url_origem=url_item, titulo=Campo.encontrado(titulo, pagina))
+            edital.instituicao = Campo.encontrado(
+                INSTITUICAO, URL_LISTAGEM, observacao="definida pela fonte, não extraída do texto"
+            )
+            edital.numero = extracao.extrair_numero(titulo, pagina)
+            resultado.editais.append(edital)
 
     if detalhes:
-        for publicacao in resultado.publicacoes:
-            log.info("Detalhes: %s", publicacao.url_origem)
-            try:
-                publicacao.data_publicacao = extrair_data_publicacao(cliente.obter_html(publicacao.url_origem))
-            except ErroColeta as erro:
-                resultado.erros.append(str(erro))
-                continue
-            if publicacao.data_publicacao is None:
-                resultado.avisos.append(f"data de publicação não encontrada em {publicacao.url_origem}")
+        for edital in resultado.editais:
+            processar(cliente, edital, resultado, ler_pdf)
 
+    for edital in resultado.editais:
+        validacao.validar(edital)
     return resultado
+
+
+def _texto(elemento) -> str | None:
+    return elemento.get_text() if elemento else None
+
+
+def _descricao(corpo) -> str | None:
+    """Parágrafos de apresentação, do início do texto até a lista de documentos."""
+    paragrafos = []
+    for elemento in corpo.find_all(recursive=False):
+        if elemento.name != "p" or elemento.find("a"):
+            break
+        texto = limpar_texto(elemento.get_text())
+        if texto and _FIM_DA_DESCRICAO.match(texto):
+            break
+        if texto:
+            paragrafos.append(texto)
+    return "\n".join(paragrafos) or None
+
+
+def _documentos(corpo, url_pagina: str) -> list[Documento]:
+    """Links para arquivos; links seguidos para o mesmo arquivo têm o título unido.
+
+    A união é para títulos partidos ("Anexo III - Lista de" + "Territórios"); um texto repetido
+    não é acrescentado.
+    """
+    documentos: list[Documento] = []
+    for link in corpo.find_all("a", href=True):
+        url = normalizar_url(link["href"], url_pagina)
+        if not url or not urlsplit(url).path.lower().endswith(extracao.EXTENSOES_DOCUMENTO):
+            continue
+        titulo = limpar_titulo(link.get_text())
+        if documentos and documentos[-1].url == url:
+            anterior = documentos[-1]
+            if titulo and (anterior.titulo or "").casefold() == titulo.casefold():
+                continue
+            anterior.titulo = limpar_titulo(f"{anterior.titulo or ''} {titulo or ''}")
+            anterior.tipo = extracao.classificar_documento(anterior.titulo)
+            continue
+        if any(documento.url == url for documento in documentos):
+            continue
+        documentos.append(Documento(url, titulo, extracao.classificar_documento(titulo)))
+    return documentos

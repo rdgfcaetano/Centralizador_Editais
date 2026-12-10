@@ -2,64 +2,993 @@
   "fonte": "cnpq",
   "url_fonte": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
   "situacao": "sucesso",
-  "iniciada_em": "2026-12-10T12:23:45-03:00",
-  "concluida_em": "2026-12-10T12:23:59-03:00",
+  "iniciada_em": "2026-12-10T12:43:49-03:00",
+  "concluida_em": "2026-12-10T12:44:14-03:00",
   "total": 11,
-  "publicacoes": [
+  "resumo": {
+    "campos": {
+      "titulo": {
+        "encontrado": 11,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "instituicao": {
+        "encontrado": 11,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "numero": {
+        "encontrado": 11,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "descricao": {
+        "encontrado": 11,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_publicacao": {
+        "encontrado": 11,
+        "incerto": 0,
+        "ausente": 0
+      },
+      "data_inicio_inscricoes": {
+        "encontrado": 10,
+        "incerto": 1,
+        "ausente": 0
+      },
+      "data_fim_inscricoes": {
+        "encontrado": 10,
+        "incerto": 1,
+        "ausente": 0
+      },
+      "valor_global": {
+        "encontrado": 9,
+        "incerto": 1,
+        "ausente": 1
+      }
+    },
+    "estados_validacao": {
+      "PENDENTE": 8,
+      "REQUER_REVISAO": 3
+    }
+  },
+  "editais": [
     {
-      "titulo": "CHAMADA CNPq N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
-      "data_publicacao": "2026-11-26"
+      "titulo": {
+        "valor": "CHAMADA CNPq N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "38/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": "N° 38/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) torna pública a presente Chamada, que tem o objetivo de apoiar projetos de pesquisa que visem contribuir para o desenvolvimento científico e tecnológico e para a inovação no País nas temáticas relacionadas à proteção, à prevenção e ao enfrentamento ao feminicídio e às violências de gênero contra as mulheres em toda a sua diversidade.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-26",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf#page=3",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq. 26/11/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-26",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+        "trecho": "Inscrições: 26/11/2026 a 02/03/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-03-02",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+        "trecho": "Inscrições: 26/11/2026 a 02/03/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf#page=3)"
+      },
+      "valor_global": {
+        "valor": "3000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf#page=5",
+        "trecho": "valor global de R$ 3.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/FAQ_38_2026.pdf",
+          "titulo": "FAQ",
+          "tipo": "OUTRO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/Chamada38_2026.pdf",
+        "sha256": "6bbdd705e08ba90ea06a864dbc98ecde355f47224081013074231292fc42f248",
+        "paginas": 23,
+        "caracteres": 39105
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
-      "data_publicacao": "2026-10-07"
+      "titulo": {
+        "valor": "Chamada CNPq nº 33/2026 - Bolsas de Produtividade do CNPq",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "33/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": "nº 33/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O CNPq torna pública a Chamada CNPq nº 33/2026, que tem por objeto conceder bolsas nas seguintes modalidades: Produtividade em Desenvolvimento Tecnológico e Extensão Inovadora (DT), Produtividade em Pesquisa (PQ) e Produtividade em Pesquisa Sênior (PQSr).\nSão objetivos desta chamada:\na) valorizar pesquisadores que possuam produção científica, tecnológica e de inovação de destaque em suas respectivas áreas do conhecimento;\nb) incentivar o aumento da produção científica, tecnológica e de inovação de qualidade;\nc) selecionar projetos de pesquisa que sejam propostos considerando o rigor e o método científico, bem como outros conceitos fundamentais para a produção do conhecimento científico.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-07",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf#page=1",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 07/10/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-07",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+        "trecho": "Inscrições: 07/10/2026 a 07/01/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-07",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+        "trecho": "Inscrições: 07/10/2026 a 07/01/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf#page=2)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf#page=3",
+        "trecho": "valor global estimado de R$23.525.040,00",
+        "observacao": "o PDF cita valores globais diferentes (R$ 23.525.040,00; R$ 425.438.160,00); o total precisa ser conferido"
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Anexo_I_Criterios_dos_CAs.pdf",
+          "titulo": "Anexo I - Critérios para avaliação de Bolsas de Produtividade",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Anexo_I_versao_13_10_20_26_alterado_o_criterio_do_CA-DT.pdf",
+          "titulo": "Anexo I - Critérios para avaliação de Bolsas de Produtividade - versão atualizada em 13/10/2026",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Criterios_versao_09112026.pdf",
+          "titulo": "Anexo I - Critérios para avaliação de Bolsas de Produtividade - versão atualizada em 09/11/2026",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/FAQ_Chamada_33_2026_Bolsas_de_Produtividade_do_CNPq.pdf",
+          "titulo": "FAQ",
+          "tipo": "OUTRO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/Chamada_Produtividade_33_2026.pdf",
+        "sha256": "c00738c73f1bbef10cbea3a680d9948f04cc39985db2b2d64109664281ab5c92",
+        "paginas": 14,
+        "caracteres": 34249
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo incerto: valor_global (o PDF cita valores globais diferentes (R$ 23.525.040,00; R$ 425.438.160,00); o total precisa ser conferido)"
+      ]
     },
     {
-      "titulo": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
-      "data_publicacao": "2026-10-14"
+      "titulo": {
+        "valor": "Chamada CNPq Nº 34/2026 - Auxílio à Promoção de Eventos Científicos, Tecnológicos e/ou de Inovação - ARC",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "34/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": "Nº 34/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O CNPq torna pública a Chamada CNPq nº 34/2026, que tem por objeto apoiar a realização no Brasil de eventos de grande porte, de abrangência mundial, internacional ou nacional, relacionados a ciência, tecnologia e inovação, tais como encontros, congressos e outros similares que visem contribuir significativamente para o desenvolvimento científico e tecnológico e a inovação do País.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-14",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf#page=3",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 14/10/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-14",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+        "trecho": "Inscrições: 14/10/2026 a 04/12/2026",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-04",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+        "trecho": "Inscrições: 14/10/2026 a 04/12/2026",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf#page=3)"
+      },
+      "valor_global": {
+        "valor": "20000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf#page=5",
+        "trecho": "valor global de R$ 20.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/FAQ_Chamada_ARC_34_2026.pdf",
+          "titulo": "FAQ",
+          "tipo": "OUTRO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
+        "sha256": "22800410fdaac4525005bf331de802133a30d0da5f5f5d0e21f7343ca854b841",
+        "paginas": 15,
+        "caracteres": 39919
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
-      "data_publicacao": "2026-12-04"
+      "titulo": {
+        "valor": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "27/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": "Nº 27/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O CNPq torna pública a Chamada CNPq nº 27/2026, que tem por objeto apoiar projetos de Pesquisa, Desenvolvimento e Inovação (PD&I) voltados à identificação, caracterização e dimensionamento de vulnerabilidades locais que ampliam os riscos associados a eventos extremos de tempo e clima, e que visem o desenvolvimento de soluções tecnológicas que aumentem a capacidade de redução de tais vulnerabilidades em infraestruturas críticas, sistemas produtivos, ecossistemas e comunidades face a desastres climáticos, promovendo a integração entre a ciência e as políticas públicas municipais. A iniciativa integra o Programa de Monitoramento e Enfrentamento de Desastres Climáticos – SOS Clima Brasil do FNDCT.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-12-04",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf#page=3",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 04/12/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-12-04",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+        "trecho": "Inscrições: 04/12/2026 a 01/02/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-01",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+        "trecho": "Inscrições: 04/12/2026 a 01/02/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf#page=3)"
+      },
+      "valor_global": {
+        "valor": "150900000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf#page=6",
+        "trecho": "valor global de R$ 150.900.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_I___Modelo_Estruturado_de_Proposta.docx",
+          "titulo": "ANEXO I - Modelo Estruturado de Proposta",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/ANEXO_II___Termo_de_Compromisso.docx",
+          "titulo": "ANEXO II - Termo de Compromisso",
+          "tipo": "ANEXO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+        "sha256": "7d479a64c0f919105acc740226f22894a74a2c25693a1d37f9474c57a41df56d",
+        "paginas": 22,
+        "caracteres": 55009
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
-      "data_publicacao": "2026-11-19"
+      "titulo": {
+        "valor": "Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "23/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": "Nº 23/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O CNPq torna pública a Chamada CNPq/MIR Nº 23/2026 - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras, que tem por objeto fomentar a produção científica a respeito dos processos de formação e reprodução das desigualdades étnico-raciais e de suas implicações para a ciência, a educação e a sociedade brasileiras.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-19",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf#page=2",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 19/11/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-19",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+        "trecho": "Inscrições: 19/11/2026 a 01/03/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-03-01",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+        "trecho": "Inscrições: 19/11/2026 a 01/03/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf#page=2)"
+      },
+      "valor_global": {
+        "valor": "4000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf#page=3",
+        "trecho": "valor global de R$ 4.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
+        "sha256": "2b7977ccfd63d5b47ed58f0a77b4ce4ccc6d1923df8c7148e0d6c7817a7e30f4",
+        "paginas": 14,
+        "caracteres": 33588
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-      "data_publicacao": "2026-08-19"
+      "titulo": {
+        "valor": "Chamada Pública CNPq/CAPES Nº 30/2026 – Programa de Mestrado e Doutorado Acadêmico para Inovação – MAI/DAI",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "30/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+        "trecho": "Nº 30/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A edição de 2026 do Programa de Mestrado e Doutorado para Inovação (MAI/DAI), que estimula a realização de pesquisas de mestrado e doutorado em universidades em parceria com empresas, recebe propostas até o dia 11 de dezembro. A chamada é realizada pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) e conta com a parceria da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES).",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-08-19",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf#page=2",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e nas páginas do CNPq e CAPES 19/08/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-08-19",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+        "trecho": "Inscrições: 19/08/2026 a 11/12/2026",
+        "observacao": "o início das inscrições diverge: a página informa 19/08/2026 e o PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf#page=2) informa 20/08/2026; pode haver retificação"
+      },
+      "data_fim_inscricoes": {
+        "valor": "2026-12-11",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+        "trecho": "Inscrições: 19/08/2026 a 11/12/2026",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf#page=3)"
+      },
+      "valor_global": {
+        "valor": "62440000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf#page=5",
+        "trecho": "valor global de R$ 62.440.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/Anexo_IIChamada30_2026MAIDAI.docx",
+          "titulo": "Anexo II: Plano de Trabalho Programa MAI/DAI",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/Anexo_IIIChamada30_2026MAIDAI.docx",
+          "titulo": "Anexo III: Declaração Institucional do Representante MAI/DAI",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/Anexo_IVChamada30_2026MAIDAI.docx",
+          "titulo": "Anexo IV: Carta de Concordância da Instituição Parceira",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/FAQ30_2026MAIDAI_2822516ATUALIZADO.pdf",
+          "titulo": "FAQ",
+          "tipo": "OUTRO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf",
+        "sha256": "f95afaf25669d08101223fecd2c189ac775c4ec9101a861fbacdc596444d3592",
+        "paginas": 29,
+        "caracteres": 76938
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo incerto: data_inicio_inscricoes (o início das inscrições diverge: a página informa 19/08/2026 e o PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamadapublica30_2026_MAIDAI_2766773.pdf#page=2) informa 20/08/2026; pode haver retificação)"
+      ]
     },
     {
-      "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
-      "data_publicacao": "2026-12-02"
+      "titulo": {
+        "valor": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "39/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+        "trecho": "nº 39/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A Chamada objetiva fortalecer a formação de recursos humanos qualificados e fomentar a pesquisa aplicada, o desenvolvimento tecnológico e a inovação em parceria com o setor empresarial.\nA iniciativa envolve estudantes de mestrado e doutorado em projetos de interesse das empresas, desenvolvidos nas Unidades Embrapii e nos Centros de Competência credenciados pela Embrapii, promovendo a integração entre academia e setor produtivo e estimulando o desenvolvimento de produtos, processos e soluções inovadoras com relevância econômica e social para o País.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-12-02",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf#page=2",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 02/12/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-12-02",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+        "trecho": "Inscrições: 02/12/2026 a 12/02/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf#page=2)"
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-12",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+        "trecho": "Inscrições: 02/12/2026 a 12/02/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf#page=2)"
+      },
+      "valor_global": {
+        "valor": "8875776.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf#page=4",
+        "trecho": "valor global de R$ 8.875.776,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ANEXO_II__Chamada39_2026CNPq_Embrapii_2857730.docx",
+          "titulo": "Anexo II",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ANEXO_III_Chamada39_2026CNPQEmbrapii_2857735.docx",
+          "titulo": "Anexo III",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/FAQ.pdf",
+          "titulo": "FAQ",
+          "tipo": "OUTRO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/ChamadaPblica39_2026CNPqEmbrapii.pdf",
+        "sha256": "095ffc814e34c218108c977e2b4a77aecdc21b1cf9671d9e6125d405187d2189",
+        "paginas": 23,
+        "caracteres": 60256
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
-      "data_publicacao": "2026-11-03"
+      "titulo": {
+        "valor": "Chamada Pública CNPq/MCTI N° 36/2026 - Apoio a cursos de curta duração em biodiversidade, no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "36/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+        "trecho": "N° 36/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A presente Chamada Pública tem por objetivo apoiar a realização de cursos de curta duração na área de biodiversidade, a serem promovidos no âmbito do Centro Franco-Brasileiro de Biodiversidade Amazônica (CFBBA). A iniciativa visa fortalecer as capacidades científica e tecnológica do Brasil e da França, por meio do intercâmbio e da transferência de conhecimentos, do desenvolvimento de projetos conjuntos de pesquisa e da formação e capacitação de recursos humanos em temas de interesse comum aos dois países, considerando suas dimensões ambiental, econômica e social.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-03",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf#page=1",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e página do CNPq na internet 03/11/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-03",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+        "trecho": "Inscrições: 03/11/2026 a 12/02/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-02-12",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+        "trecho": "Inscrições: 03/11/2026 a 12/02/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf#page=1)"
+      },
+      "valor_global": {
+        "valor": "1000000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf#page=1",
+        "trecho": "totalizam até R$ 1.000.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/Retificao1Chamada36_2026_CFBBA.pdf",
+          "titulo": "Retificação nº 01",
+          "tipo": "RETIFICACAO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/copy_of_chamadapublica362026_CFBBA.pdf",
+        "sha256": "4b597f8fb12275dfb5b983d90c9d2dba3f53193ca745e06fde5deb725b063890",
+        "paginas": 3,
+        "caracteres": 29309
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
-      "data_publicacao": "2026-10-26"
+      "titulo": {
+        "valor": "Chamada Pública CNPq/Petrobras nº 31/2026 - Projeto InspirAÇÃO",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "31/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+        "trecho": "nº 31/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "O Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq), em parceria institucional com o Centro de Pesquisas, Desenvolvimento e Inovação Leopoldo Américo Miguez de Mello (Cenpes) e com financiamento da Petrobras, convida Instituição Científica, Tecnológica e de Inovação (ICT) e/ou Instituição de Ensino Superior (IES) a apresentarem propostas para a implementação do Projeto InspirAÇÃO com o objetivo de ampliar a participação de jovens mulheres negras em setores estratégicos da indústria de energia para o desenvolvimento econômico.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-10-26",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf#page=2",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq na internet 26/10/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-10-26",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+        "trecho": "Inscrições: 26/10/2026 a 15/01/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-01-15",
+        "situacao": "incerto",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+        "trecho": "Inscrições: 26/10/2026 a 15/01/2027",
+        "observacao": "o fim das inscrições diverge: a página informa 15/01/2027 e o PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf#page=2) informa 08/12/2026; pode haver retificação"
+      },
+      "valor_global": {
+        "valor": "30240000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf#page=4",
+        "trecho": "valor global de R$ 30.240.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/FAQ_chamada31_2026_2830387.pdf",
+          "titulo": "FAQ",
+          "tipo": "OUTRO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_I_chamada_312026_2830333.xls",
+          "titulo": "Anexo I - Formulário de Proposta Institucional",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_II_Chamada31_2026_2828156.docx",
+          "titulo": "Anexo II - Documento de indicação do Representante Institucional nomeado pelo(a) Pró- Reitor(a) de Extensão ou cargo equivalente da IES/ICT",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/Anexo_III___Territorios_Atualizado_2830358._.xls",
+          "titulo": "Anexo III - Lista de Territórios Priorizados",
+          "tipo": "ANEXO"
+        },
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/SEI_2862080_Retificao01.pdf",
+          "titulo": "Retificação 01",
+          "tipo": "RETIFICACAO"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+        "sha256": "f04302f6080ea33c12d759e3a46755df6b5945ce1ab401cb01bbdc4b1cc75e93",
+        "paginas": 12,
+        "caracteres": 39121
+      },
+      "estado_validacao": "REQUER_REVISAO",
+      "pendencias": [
+        "campo incerto: data_fim_inscricoes (o fim das inscrições diverge: a página informa 15/01/2027 e o PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf#page=2) informa 08/12/2026; pode haver retificação)"
+      ]
     },
     {
-      "titulo": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
-      "data_publicacao": "2026-09-03"
+      "titulo": {
+        "valor": "Chamada Pública MCTI/CNPq/ANR N° 32/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "32/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=5",
+        "trecho": "N° 32/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "Chamada Pública entre o Conselho Nacional de Desenvolvimento Científico e Tecnológico - CNPq e a Agência Nacional de Pesquisa - ANR, tendo por objetivo selecionar projetos de pesquisa conjuntos entre grupos brasileiros e franceses, que visem contribuir para o desenvolvimento científico, tecnológico e a inovação do país.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-09-03",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf#page=1",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 03/09/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-09-03",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        "trecho": "Inscrições: 03/09/2026 a 31/03/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-03-31",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        "trecho": "Inscrições: 03/09/2026 a 31/03/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf#page=1)"
+      },
+      "valor_global": {
+        "valor": null,
+        "situacao": "ausente",
+        "origem": null,
+        "trecho": null,
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/ChamadaPblicaANR322026_2766435.pdf",
+        "sha256": "371176d2cd3bbd29a039bcfeab592ae8f6e5fa294f4cd20e1cf326230931feed",
+        "paginas": 5,
+        "caracteres": 40098
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     },
     {
-      "titulo": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
+      "fonte": "cnpq",
       "url_origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
-      "data_publicacao": "2026-11-11"
+      "titulo": {
+        "valor": "Chamada Pública MCTI/CNPq/CISB/SAAB AB Nº 37/2026 - Cooperação Brasil-Suécia",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "instituicao": {
+        "valor": "Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq)",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title",
+        "trecho": null,
+        "observacao": "definida pela fonte, não extraída do texto"
+      },
+      "numero": {
+        "valor": "37/2026",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/Busca_abertas?sort_on=sortable_title&b_start:int=10",
+        "trecho": "Nº 37/2026",
+        "observacao": null
+      },
+      "descricao": {
+        "valor": "A presente chamada objetiva selecionar candidatos para desenvolver parte de suas pesquisas doutorais ou projeto de pós-doutorado na Suécia em áreas definidas consensualmente entre o CNPq, o CISB e a SAAB AB.",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+        "trecho": null,
+        "observacao": null
+      },
+      "data_publicacao": {
+        "valor": "2026-11-11",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf#page=1",
+        "trecho": "Lançamento da Chamada no Diário Oficial da União e na página do CNPq 11/11/2026",
+        "observacao": null
+      },
+      "data_inicio_inscricoes": {
+        "valor": "2026-11-11",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+        "trecho": "Inscrições: 11/11/2026 a 12/03/2027",
+        "observacao": null
+      },
+      "data_fim_inscricoes": {
+        "valor": "2027-03-12",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+        "trecho": "Inscrições: 11/11/2026 a 12/03/2027",
+        "observacao": "confirmado no PDF (https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf#page=1)"
+      },
+      "valor_global": {
+        "valor": "1500000.00",
+        "situacao": "encontrado",
+        "origem": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf#page=2",
+        "trecho": "valor global de até R$ 1.500.000,00",
+        "observacao": null
+      },
+      "documentos": [
+        {
+          "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
+          "titulo": "Chamada",
+          "tipo": "EDITAL"
+        }
+      ],
+      "pdf_lido": {
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamadapublica372026_2829991.pdf",
+        "sha256": "78ceaa410333bfdf11206df83ffa97df5c58b608ca30fc7837baceab00f964ef",
+        "paginas": 6,
+        "caracteres": 31270
+      },
+      "estado_validacao": "PENDENTE",
+      "pendencias": []
     }
   ],
   "erros": [],

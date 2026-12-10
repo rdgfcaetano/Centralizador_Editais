@@ -1,6 +1,6 @@
 # Centralizador de Editais Científicos
 
-Projeto para reunir oportunidades científicas publicadas por instituições oficiais, organizar suas informações e manter acesso à publicação de origem. O escopo e as fontes piloto estão em [`documentação/ESCOPO_MVP_SPRINT_1.md`](documentação/ESCOPO_MVP_SPRINT_1.md); o modelo de dados está em [`documentação/MODELO_DADOS_SPRINT_2.md`](documentação/MODELO_DADOS_SPRINT_2.md); o primeiro coletor está descrito em [`documentação/COLETOR_SPRINT_3.md`](documentação/COLETOR_SPRINT_3.md).
+Projeto para reunir oportunidades científicas publicadas por instituições oficiais, organizar suas informações e manter acesso à publicação de origem. O escopo e as fontes piloto estão em [`documentação/ESCOPO_MVP_SPRINT_1.md`](documentação/ESCOPO_MVP_SPRINT_1.md); o modelo de dados está em [`documentação/MODELO_DADOS_SPRINT_2.md`](documentação/MODELO_DADOS_SPRINT_2.md); o primeiro coletor está descrito em [`documentação/COLETOR_SPRINT_3.md`](documentação/COLETOR_SPRINT_3.md); a extração e a validação dos editais estão em [`documentação/EXTRACAO_SPRINT_4.md`](documentação/EXTRACAO_SPRINT_4.md).
 
 ## Requisitos
 
@@ -41,7 +41,7 @@ O backend lê `PORT`, `DATABASE_URL` e, opcionalmente, `DIRECT_URL` do ambiente 
 
 ## Coletor
 
-O coletor acessa a página de chamadas abertas do CNPq e grava as publicações encontradas em JSON. Ele é independente do backend e ainda não usa o banco. Na raiz do projeto:
+O coletor acessa a página de chamadas abertas do CNPq, lê a página e o PDF de cada chamada e grava os editais em JSON, no formato comum descrito na documentação da Sprint 4. Cada campo indica se foi encontrado, está ausente ou é incerto, com o trecho e a URL de origem, e cada edital recebe um estado de validação. Ele é independente do backend e ainda não usa o banco. Na raiz do projeto:
 
 ```powershell
 python -m pip install -r coletor/requirements.txt
@@ -53,10 +53,11 @@ No Windows, `py -3` pode substituir `python`. Cada execução grava `coletor/sai
 
 | Opção | Uso |
 | --- | --- |
-| `--sem-detalhes` | Lê só a listagem, sem abrir cada chamada (mais rápido; a data de publicação fica ausente) |
+| `--sem-detalhes` | Lê só a listagem, sem abrir cada chamada (só título, número e link; os editais ficam `INCOMPLETO`) |
+| `--sem-pdf` | Não baixa o PDF das chamadas (sem valor global e sem conferência das datas) |
 | `--saida PASTA` | Grava o JSON em outra pasta |
 
-Os testes usam HTML de exemplo e não acessam a rede. Um resultado real está em [`coletor/exemplos/cnpq.json`](coletor/exemplos/cnpq.json).
+O JSON também traz um `resumo` com quantos editais têm cada campo encontrado, incerto ou ausente. Os testes usam HTML de exemplo e PDFs gerados em memória e não acessam a rede. Um resultado real está em [`coletor/exemplos/cnpq.json`](coletor/exemplos/cnpq.json).
 
 ## Banco de dados
 

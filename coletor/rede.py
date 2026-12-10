@@ -17,6 +17,7 @@ TIMEOUT = (10, 30)  # segundos para conectar e para receber a resposta
 INTERVALO_MINIMO = 1.0  # segundos entre requisições ao mesmo site
 TENTATIVAS = 3
 STATUS_TEMPORARIOS = {429, 500, 502, 503, 504}
+TAMANHO_MAXIMO_PDF = 30 * 2**20  # os editais do CNPq têm menos de 1 MB
 
 
 class ErroColeta(Exception):
@@ -36,14 +37,24 @@ class Cliente:
 
     def obter_html(self, url: str) -> str:
         """Retorna o HTML de `url` ou lança ErroColeta com o motivo."""
+        return self._obter(url, "html").text
+
+    def obter_pdf(self, url: str) -> bytes:
+        """Retorna o conteúdo do PDF em `url` ou lança ErroColeta com o motivo."""
+        resposta = self._obter(url, "pdf")
+        if len(resposta.content) > TAMANHO_MAXIMO_PDF:
+            raise ErroColeta(f"PDF em {url} excede {TAMANHO_MAXIMO_PDF // 2**20} MB")
+        return resposta.content
+
+    def _obter(self, url: str, tipo_esperado: str) -> requests.Response:
         if not self._permitido(url):
             raise ErroColeta(f"robots.txt não permite acessar {url}")
 
         resposta = self._get(url)
         tipo = resposta.headers.get("Content-Type", "")
-        if "html" not in tipo:
+        if tipo_esperado not in tipo:
             raise ErroColeta(f"resposta inesperada de {url}: Content-Type {tipo or 'ausente'}")
-        return resposta.text
+        return resposta
 
     def _get(self, url: str) -> requests.Response:
         for tentativa in range(1, self.tentativas + 1):

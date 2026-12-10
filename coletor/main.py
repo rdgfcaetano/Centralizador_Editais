@@ -1,6 +1,6 @@
-"""Executa a coleta de uma fonte e grava as publicações encontradas em JSON.
+"""Executa a coleta de uma fonte e grava os editais extraídos em JSON.
 
-Uso: python coletor/main.py [--fonte cnpq] [--sem-detalhes] [--saida PASTA]
+Uso: python coletor/main.py [--fonte cnpq] [--sem-detalhes] [--sem-pdf] [--saida PASTA]
 Código de saída: 0 para coleta completa ou parcial, 1 se a fonte não pôde ser coletada.
 """
 
@@ -11,8 +11,9 @@ from datetime import datetime
 from pathlib import Path
 
 from fontes import COLETORES
+from modelos import AUSENTE, INCERTO
 from rede import Cliente
-from saida import salvar_json
+from saida import resumir, salvar_json
 
 PASTA = Path(__file__).resolve().parent
 log = logging.getLogger("coletor")
@@ -35,7 +36,12 @@ def main() -> int:
     parser.add_argument(
         "--sem-detalhes",
         action="store_true",
-        help="não abre a página de cada publicação (mais rápido, sem data de publicação)",
+        help="não abre a página de cada chamada (só título, número e link; implica --sem-pdf)",
+    )
+    parser.add_argument(
+        "--sem-pdf",
+        action="store_true",
+        help="não baixa o PDF de cada chamada (sem valor global e sem conferência das datas)",
     )
     parser.add_argument("--saida", type=Path, default=PASTA / "saida", help="pasta dos arquivos JSON")
     args = parser.parse_args()
@@ -45,7 +51,7 @@ def main() -> int:
     log.info("Iniciando coleta da fonte %s", args.fonte)
 
     try:
-        resultado = COLETORES[args.fonte](Cliente(), detalhes=not args.sem_detalhes)
+        resultado = COLETORES[args.fonte](Cliente(), detalhes=not args.sem_detalhes, ler_pdf=not args.sem_pdf)
     except Exception:
         log.exception("Erro inesperado na coleta da fonte %s", args.fonte)
         return 1
@@ -55,11 +61,17 @@ def main() -> int:
     for erro in resultado.erros:
         log.error(erro)
 
+    resumo = resumir(resultado.editais)
+    for nome, contagem in resumo["campos"].items():
+        if contagem[AUSENTE] or contagem[INCERTO]:
+            log.info("Campo %s: %s", nome, contagem)
+    log.info("Estados de validação: %s", resumo["estados_validacao"])
+
     caminho = salvar_json(resultado, args.saida, inicio, datetime.now().astimezone())
     log.info(
-        "Coleta %s: %d publicação(ões), %d erro(s), %d aviso(s). Resultado em %s",
+        "Coleta %s: %d edital(is), %d erro(s), %d aviso(s). Resultado em %s",
         resultado.situacao,
-        len(resultado.publicacoes),
+        len(resultado.editais),
         len(resultado.erros),
         len(resultado.avisos),
         caminho,

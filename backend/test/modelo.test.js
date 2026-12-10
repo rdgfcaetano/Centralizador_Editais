@@ -88,6 +88,26 @@ test("mantém ausentes os campos desconhecidos", () =>
     assert.equal(edital.estadoValidacao, "PENDENTE");
   }));
 
+test("aceita os estados de validação atribuídos pelo coletor", () =>
+  emTransacao(async (tx) => {
+    const instituicao = await criarInstituicao(tx);
+    const fonte = await tx.fonte.create({
+      data: { instituicaoId: instituicao.id, nome: "Fonte", url: "https://teste.invalid/fonte" },
+    });
+
+    for (const estadoValidacao of ["PENDENTE", "INCOMPLETO", "REQUER_REVISAO"]) {
+      const edital = await tx.edital.create({
+        data: {
+          fonteId: fonte.id,
+          titulo: `Edital ${estadoValidacao}`,
+          urlOrigem: `https://teste.invalid/${estadoValidacao}`,
+          estadoValidacao,
+        },
+      });
+      assert.equal(edital.estadoValidacao, estadoValidacao);
+    }
+  }));
+
 test("impede referências inválidas", async (t) => {
   await t.test("fonte de instituição inexistente", () =>
     emTransacao(async (tx) => {

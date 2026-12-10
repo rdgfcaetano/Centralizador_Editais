@@ -32,10 +32,12 @@ enum SituacaoEdital {
 }
 
 // Indica se os dados do edital foram conferidos com a publicação oficial.
+// O coletor atribui PENDENTE, INCOMPLETO ou REQUER_REVISAO; só uma pessoa marca VALIDADO.
 enum EstadoValidacao {
   PENDENTE
   VALIDADO
   REQUER_REVISAO
+  INCOMPLETO // falta informação essencial, como o prazo de inscrição
 }
 
 enum TipoDocumento {

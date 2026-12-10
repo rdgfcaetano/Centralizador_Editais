@@ -44,6 +44,14 @@ class ObterHtml(unittest.TestCase):
             self.assertEqual(cliente.obter_html(URL), "<p>ok</p>")
         self.assertIsNotNone(get.call_args.kwargs["timeout"])
 
+    def test_retorna_pdf_e_recusa_outro_tipo(self):
+        cliente = ClienteSemRobots()
+        with mock.patch.object(cliente.sessao, "get", return_value=resposta(tipo="application/pdf", texto="%PDF-1.7")):
+            self.assertEqual(cliente.obter_pdf(URL + ".pdf"), b"%PDF-1.7")
+        with mock.patch.object(cliente.sessao, "get", return_value=resposta()):
+            with self.assertRaisesRegex(ErroColeta, "Content-Type text/html"):
+                cliente.obter_pdf(URL + ".pdf")
+
     def test_respeita_robots_txt(self):
         cliente = ClienteSemRobots("User-agent: *\nDisallow: /editais")
         with mock.patch.object(cliente.sessao, "get") as get:

@@ -1,26 +1,90 @@
-"""Estruturas de dados produzidas pelos coletores."""
+"""Formato comum de edital, independente da fonte, e resultado de uma coleta."""
 
 from dataclasses import dataclass, field
 from datetime import date
+from decimal import Decimal
+
+# Situação de cada campo extraído.
+ENCONTRADO = "encontrado"
+AUSENTE = "ausente"  # a fonte não informa ou a extração não reconheceu
+INCERTO = "incerto"  # há indício, mas o valor diverge entre fontes ou é ambíguo
+
+# Estados de validação do edital, os mesmos do enum EstadoValidacao do banco.
+PENDENTE = "PENDENTE"  # dados completos, aguardando revisão humana
+VALIDADO = "VALIDADO"  # conferido por uma pessoa; o coletor nunca atribui este estado
+INCOMPLETO = "INCOMPLETO"  # falta informação essencial
+REQUER_REVISAO = "REQUER_REVISAO"  # valor incerto, inconsistente ou documento não interpretado
 
 
 @dataclass
-class Publicacao:
-    """Publicação candidata a edital, como encontrada na fonte.
+class Campo:
+    """Valor extraído com a referência que permite conferi-lo na fonte.
 
-    Campos ausentes na fonte permanecem None, como no banco de dados.
+    `origem` é a URL lida (em PDFs, com `#page=N`) e `trecho`, o texto que justifica o valor.
     """
 
-    titulo: str
+    valor: str | date | Decimal | None = None
+    situacao: str = AUSENTE
+    origem: str | None = None
+    trecho: str | None = None
+    observacao: str | None = None
+
+    @classmethod
+    def encontrado(cls, valor, origem: str, trecho: str | None = None, observacao: str | None = None):
+        return cls(valor, ENCONTRADO, origem, trecho, observacao)
+
+
+@dataclass
+class Documento:
+    url: str
+    titulo: str | None = None
+    tipo: str | None = None  # EDITAL, RETIFICACAO, ANEXO, RESULTADO ou OUTRO, como no banco
+
+
+@dataclass
+class TextoLido:
+    """Referência ao PDF de onde o texto foi extraído."""
+
+    url: str
+    sha256: str
+    paginas: int
+    caracteres: int
+
+
+@dataclass
+class Edital:
+    fonte: str
     url_origem: str
-    data_publicacao: date | None = None
+    titulo: Campo = field(default_factory=Campo)
+    instituicao: Campo = field(default_factory=Campo)
+    numero: Campo = field(default_factory=Campo)
+    descricao: Campo = field(default_factory=Campo)
+    data_publicacao: Campo = field(default_factory=Campo)
+    data_inicio_inscricoes: Campo = field(default_factory=Campo)
+    data_fim_inscricoes: Campo = field(default_factory=Campo)
+    valor_global: Campo = field(default_factory=Campo)
+    documentos: list[Documento] = field(default_factory=list)
+    pdf_lido: TextoLido | None = None
+    estado_validacao: str = PENDENTE
+    pendencias: list[str] = field(default_factory=list)
+
+    CAMPOS = (
+        "titulo",
+        "instituicao",
+        "numero",
+        "descricao",
+        "data_publicacao",
+        "data_inicio_inscricoes",
+        "data_fim_inscricoes",
+        "valor_global",
+    )
 
 
 @dataclass
 class ResultadoColeta:
     fonte: str
     url_fonte: str
-    publicacoes: list[Publicacao] = field(default_factory=list)
+    editais: list[Edital] = field(default_factory=list)
     erros: list[str] = field(default_factory=list)
     avisos: list[str] = field(default_factory=list)
     falhou: bool = False
