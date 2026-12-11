@@ -12,6 +12,8 @@
     "allowJs": true,
     "checkJs": false,
     "skipLibCheck": true,
+    // A Vercel compila com um tsconfig temporário, fora daqui; sem isto, não encontra os tipos.
+    "typeRoots": ["./node_modules/@types"],
     "types": ["node"]
   },
   "include": ["src/**/*.ts", "test/**/*.ts"]

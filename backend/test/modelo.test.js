@@ -2,7 +2,7 @@
 // Cada caso roda em uma transação desfeita ao final, sem alterar os dados existentes.
 import { after, test } from "node:test";
 import assert from "node:assert/strict";
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 import { normalizarTitulo, normalizarUrl } from "../src/persistencia/normalizacao.js";
 
 class Desfazer extends Error {}

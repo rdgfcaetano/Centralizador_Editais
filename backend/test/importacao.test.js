@@ -7,7 +7,7 @@ import os from "node:os";
 import path from "node:path";
 import { after, before, test } from "node:test";
 import assert from "node:assert/strict";
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 import { atualizarClassificacao, definirClassificacao, voltarAoAutomatico } from "../src/persistencia/classificacao.js";
 import { importarColeta } from "../src/persistencia/importar.js";
 

@@ -1,7 +1,7 @@
 // Consultas de instituições, fontes e coletas, para os filtros da interface e para acompanhar
 // o estado das coletas e da validação dos editais no MVP.
 import type { Coleta, EstadoValidacao, Fonte, Instituicao } from "../../generated/prisma/client.ts";
-import { prisma } from "../../db.js";
+import { prisma } from "../../db.ts";
 
 export function listarInstituicoes() {
   return prisma.instituicao.findMany({

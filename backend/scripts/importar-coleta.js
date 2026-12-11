@@ -4,7 +4,7 @@
 // O coletor chama este script (com --json) ao fim de cada coleta, a menos que receba --sem-banco.
 import fs from "node:fs";
 import path from "node:path";
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 import { descreverErro, importarColeta } from "../src/persistencia/importar.js";
 
 const argumentos = process.argv.slice(2);

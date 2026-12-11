@@ -2,7 +2,7 @@
 // Instituições e fontes são as fontes piloto reais da Sprint 1. Editais e documentos
 // são fictícios (prefixo "[Teste]" e domínio reservado .invalid) e ilustram registros
 // completos, parciais e mínimos; campos não informados permanecem ausentes.
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 import { normalizarTitulo, normalizarUrl } from "../src/persistencia/normalizacao.js";
 
 const instituicoes = [

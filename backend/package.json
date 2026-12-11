@@ -4,6 +4,9 @@
   "private": true,
   "description": "API e banco de dados do Centralizador de Editais Científicos",
   "type": "module",
+  "engines": {
+    "node": ">=22.18 <25"
+  },
   "scripts": {
     "start": "node src/server.ts",
     "typecheck": "tsc",

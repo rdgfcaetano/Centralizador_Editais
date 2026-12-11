@@ -1,6 +1,6 @@
 // Possíveis duplicatas sinalizadas pelo importador, para a revisão humana.
 import type { SituacaoDuplicata } from "../../generated/prisma/enums.ts";
-import { prisma } from "../../db.js";
+import { prisma } from "../../db.ts";
 import type { Pagina } from "./editais.ts";
 
 const EDITAL = { select: { id: true, titulo: true, numero: true, urlOrigem: true, fonteId: true } } as const;

@@ -8,7 +8,7 @@ import { once } from "node:events";
 import type { AddressInfo } from "node:net";
 import type { Server } from "node:http";
 import type { Prisma } from "../src/generated/prisma/client.ts";
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 import { normalizarTitulo, normalizarUrl } from "../src/persistencia/normalizacao.js";
 import { criarApp } from "../src/api/app.ts";
 import { avaliarPrazo, verificacaoDesatualizada } from "../src/api/formatacao.ts";

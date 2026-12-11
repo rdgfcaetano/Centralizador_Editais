@@ -130,6 +130,10 @@ O backend funciona com qualquer PostgreSQL gerenciado. O [Neon](https://neon.tec
 
 No plano gratuito o banco é suspenso após alguns minutos sem uso e volta sozinho na próxima conexão; a primeira consulta depois disso demora um pouco mais. Nunca versione o `.env` com essas credenciais; em serviços de hospedagem, configure `DATABASE_URL` e `DIRECT_URL` como variáveis de ambiente.
 
+### Publicação (Vercel e Supabase)
+
+O passo a passo para publicar a interface e a API na Vercel, com o banco no Supabase, está em [`documentação/DEPLOY.md`](documentação/DEPLOY.md).
+
 ## Estrutura
 
 ```text

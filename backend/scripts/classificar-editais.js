@@ -6,7 +6,7 @@
 //   npm run editais:classificar -- --edital 12 --automatico     desfaz a correção manual
 // NENHUMA deixa o campo vazio. O que for definido aqui não é alterado pelas próximas coletas.
 import { parseArgs } from "node:util";
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 import { AreaEdital, CategoriaEdital } from "../src/generated/prisma/enums.ts";
 import { atualizarClassificacao, definirClassificacao, voltarAoAutomatico } from "../src/persistencia/classificacao.js";
 import { descreverErro } from "../src/persistencia/importar.js";

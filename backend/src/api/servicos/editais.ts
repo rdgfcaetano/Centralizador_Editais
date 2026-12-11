@@ -2,7 +2,7 @@
 // prontos para a resposta JSON. O Prisma já faz o papel de repositório, então não há outra camada.
 import { Prisma } from "../../generated/prisma/client.ts";
 import { AreaEdital, type CategoriaEdital, type EstadoValidacao, type SituacaoEdital } from "../../generated/prisma/enums.ts";
-import { prisma } from "../../db.js";
+import { prisma } from "../../db.ts";
 import { normalizarNumero, normalizarTitulo } from "../../persistencia/normalizacao.js";
 import {
   avaliarPrazo,

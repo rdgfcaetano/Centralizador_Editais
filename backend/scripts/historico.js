@@ -1,7 +1,7 @@
 // Consulta o histórico gravado pelo importador.
 // Uso (em backend/): node scripts/historico.js          últimas coletas e possíveis duplicatas pendentes
 //                    node scripts/historico.js <id>     histórico e documentos de um edital
-import { prisma } from "../src/db.js";
+import { prisma } from "../src/db.ts";
 
 const formatar = (valor) => (valor == null ? "—" : typeof valor === "string" ? valor : JSON.stringify(valor));
 const data = (instante) => instante.toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
